@@ -348,6 +348,24 @@
         "name": "Radio Oxígeno 94.5 FM",
         "logo": "/images/allies/radio-oxigeno.png?v=1",
         "logoAlt": "Radio Oxígeno 94.5 FM logo"
+      },
+      {
+        "id": "j-kitchen-majahual",
+        "name": "J.Kitchen Majahual",
+        "logo": "/images/allies/j-kitchen-majahual.png?v=1",
+        "logoAlt": "J.Kitchen Majahual logo"
+      },
+      {
+        "id": "cardova-kids",
+        "name": "Cardova Kids",
+        "logo": "/images/allies/cardova-kids.png?v=1",
+        "logoAlt": "Cardova Kids logo"
+      },
+      {
+        "id": "maquillarte-cardova",
+        "name": "Maquillarte Cardova",
+        "logo": "/images/allies/maquillarte-cardova.png?v=1",
+        "logoAlt": "Maquillarte Cardova logo"
       }
     ]
   },
