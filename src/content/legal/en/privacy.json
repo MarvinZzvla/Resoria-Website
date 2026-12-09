@@ -5,7 +5,7 @@
     "description": "Resoria privacy policy. How we collect, use and protect personal data when you use our website and software."
   },
   "title": "Privacy Policy",
-  "lastUpdated": "Last updated: June 2026",
+  "lastUpdated": "Last updated: December 2026",
   "intro": "At Resoria («we», «our»), we respect your privacy. This policy explains how we collect, use and protect personal information when you visit our website, request information, purchase licenses or use our software products, including Easy Restaurant and Mi Inventario.",
   "sections": [
     {
@@ -60,7 +60,7 @@
     {
       "title": "9. Cookies and similar technologies",
       "paragraphs": [
-        "Our website may use cookies or similar technologies to improve browsing experience and analyze site usage. You can configure your browser to reject cookies, although some features may be affected."
+        "Our website uses Google Tag Manager to load measurement tools, such as Google Analytics, and understand how the site is used: pages visited, approximate country and traffic source. These tools may use cookies or similar technologies. You can configure your browser to reject cookies, although some features may be affected."
       ]
     },
     {
