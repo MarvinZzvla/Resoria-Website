@@ -1,0 +1,149 @@
+{
+  "rubro": "farmacia",
+  "productos": [
+    {
+      "id": "a1",
+      "nombre": "Acetaminofén 500 mg",
+      "codigo": "ACE-500",
+      "categoria": "Analgésico",
+      "cantidad": 80,
+      "precioCompra": 3,
+      "precioVenta": 8,
+      "icon": "pastilla",
+      "nombreEn": "Acetaminophen 500 mg",
+      "categoriaEn": "Pain relief"
+    },
+    {
+      "id": "a2",
+      "nombre": "Ibuprofeno 400 mg",
+      "codigo": "IBU-400",
+      "categoria": "Analgésico",
+      "cantidad": 60,
+      "precioCompra": 4,
+      "precioVenta": 12,
+      "icon": "pastilla",
+      "nombreEn": "Ibuprofen 400 mg",
+      "categoriaEn": "Pain relief"
+    },
+    {
+      "id": "a3",
+      "nombre": "Amoxicilina 500 mg",
+      "codigo": "AMX-500",
+      "categoria": "Antibiótico",
+      "cantidad": 40,
+      "precioCompra": 70,
+      "precioVenta": 120,
+      "icon": "pastilla",
+      "nombreEn": "Amoxicillin 500 mg",
+      "categoriaEn": "Antibiotic"
+    },
+    {
+      "id": "a4",
+      "nombre": "Suero oral",
+      "codigo": "SUE-01",
+      "categoria": "Cuidado",
+      "cantidad": 36,
+      "precioCompra": 18,
+      "precioVenta": 28,
+      "icon": "botella",
+      "nombreEn": "Oral rehydration",
+      "categoriaEn": "Care"
+    },
+    {
+      "id": "a5",
+      "nombre": "Alcohol 250 ml",
+      "codigo": "ALC-250",
+      "categoria": "Cuidado",
+      "cantidad": 28,
+      "precioCompra": 22,
+      "precioVenta": 35,
+      "icon": "botella",
+      "nombreEn": "Alcohol 250 ml",
+      "categoriaEn": "Care"
+    },
+    {
+      "id": "a6",
+      "nombre": "Jarabe para la tos",
+      "codigo": "JAR-01",
+      "categoria": "Cuidado",
+      "cantidad": 22,
+      "precioCompra": 45,
+      "precioVenta": 75,
+      "icon": "botella",
+      "nombreEn": "Cough syrup",
+      "categoriaEn": "Care"
+    },
+    {
+      "id": "a7",
+      "nombre": "Omeprazol 20 mg",
+      "codigo": "OME-20",
+      "categoria": "Crónico",
+      "cantidad": 50,
+      "precioCompra": 6,
+      "precioVenta": 15,
+      "icon": "pastilla",
+      "nombreEn": "Omeprazole 20 mg",
+      "categoriaEn": "Chronic"
+    },
+    {
+      "id": "a8",
+      "nombre": "Losartán 50 mg",
+      "codigo": "LOS-50",
+      "categoria": "Crónico",
+      "cantidad": 40,
+      "precioCompra": 8,
+      "precioVenta": 18,
+      "icon": "pastilla",
+      "nombreEn": "Losartan 50 mg",
+      "categoriaEn": "Chronic"
+    },
+    {
+      "id": "a9",
+      "nombre": "Venda elástica",
+      "codigo": "VEN-01",
+      "categoria": "Cuidado",
+      "cantidad": 30,
+      "precioCompra": 15,
+      "precioVenta": 28,
+      "icon": "caja",
+      "nombreEn": "Elastic bandage",
+      "categoriaEn": "Care"
+    },
+    {
+      "id": "a10",
+      "nombre": "Curitas",
+      "codigo": "CUR-01",
+      "categoria": "Cuidado",
+      "cantidad": 45,
+      "precioCompra": 12,
+      "precioVenta": 22,
+      "icon": "caja",
+      "nombreEn": "Bandages",
+      "categoriaEn": "Care"
+    },
+    {
+      "id": "a11",
+      "nombre": "Vitamina C",
+      "codigo": "VIT-C",
+      "categoria": "Cuidado",
+      "cantidad": 35,
+      "precioCompra": 20,
+      "precioVenta": 40,
+      "icon": "pastilla",
+      "nombreEn": "Vitamin C",
+      "categoriaEn": "Care"
+    },
+    {
+      "id": "a12",
+      "nombre": "Crema antibiótica",
+      "codigo": "CRE-01",
+      "categoria": "Cuidado",
+      "cantidad": 18,
+      "precioCompra": 35,
+      "precioVenta": 60,
+      "icon": "crema",
+      "nombreEn": "Antibiotic cream",
+      "categoriaEn": "Care"
+    }
+  ]
+}

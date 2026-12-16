@@ -1,0 +1,63 @@
+{
+  "slug": "sistema-para-bodega",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para bodega | Resoria",
+    "description": "Sistema para bodega. Entradas, salidas y lo que realmente quedó guardado."
+  },
+  "title": "Sistema para bodega",
+  "lede": "La bodega se desalinea cuando la mercancía entra por un lado y sale por otro sin un mismo número. Mi Inventario registra la entrada y descuenta la salida para que el conteo no empiece de cero cada semana.",
+  "pains": [
+    {
+      "title": "¿Entra camión y nadie lo anota completo?",
+      "text": "Faltan cajas y el cuaderno dice que el pedido llegó entero."
+    },
+    {
+      "title": "¿La venta de afuera no baja la bodega?",
+      "text": "Mostrador y bodega terminan con dos existencias."
+    },
+    {
+      "title": "¿El conteo mensual siempre sorprende?",
+      "text": "La diferencia se acumula porque la salida no quedó en el momento."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Registro la entrada del pedido?",
+      "a": "Sí. Sumas lo que llegó, con su producto y cantidad."
+    },
+    {
+      "q": "¿La salida descuenta sola?",
+      "a": "La venta baja la existencia al cobrarse."
+    },
+    {
+      "q": "¿Puedo ver qué está por acabarse en bodega?",
+      "a": "Sí. Filtras lo que está bajo antes de volver a comprar."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-bodegas-nicaragua",
+      "label": "Sistema para bodegas en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-supermercado",
+      "label": "Sistema para supermercado"
+    },
+    {
+      "slug": "sistema-para-distribuidora",
+      "label": "Sistema para distribuidora"
+    }
+  ],
+  "alternateSlug": "software-for-warehouse",
+  "whatsappText": "Hola, quiero un sistema para mi bodega",
+  "demo": {
+    "href": "demos/mi-inventario/bodega.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Registra una salida de bodega en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

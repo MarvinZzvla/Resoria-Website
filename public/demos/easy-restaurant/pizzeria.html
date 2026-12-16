@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Demo Easy Restaurant — Pizzería</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="restaurante.css" />
+</head>
+<body>
+  <div id="app"></div>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-card" role="dialog" aria-modal="true">
+      <h2 id="sheet-title"></h2>
+      <div id="sheet-body"></div>
+      <div class="sheet-actions">
+        <button type="button" id="sheet-cancel" class="btn gray">Cancelar</button>
+        <button type="button" id="sheet-ok" class="btn green">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="tour" class="coach" hidden>
+    <div class="shade" id="shade-t"></div>
+    <div class="shade" id="shade-l"></div>
+    <div class="shade" id="shade-r"></div>
+    <div class="shade" id="shade-b"></div>
+    <div class="ring" id="coach-ring"></div>
+    <div class="coach-card" role="dialog" aria-labelledby="tour-title">
+      <p class="step" id="tour-step"></p>
+      <h2 id="tour-title"></h2>
+      <p id="tour-text"></p>
+      <div class="sheet-actions coach-actions">
+        <button type="button" id="tour-skip" class="btn ghost">Saltar tutorial</button>
+        <button type="button" id="tour-next" class="btn blue" hidden>Continuar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.DEMO = {
+      "key": "er-demo:pizzeria",
+      "brand": "Easy Restaurant",
+      "letter": "PZ",
+      "data": "data/pizzeria.json",
+      "exit": "/es/sistema-para-pizzeria/"
+    };
+  </script>
+  <script src="restaurante.js" defer></script>
+</body>
+</html>

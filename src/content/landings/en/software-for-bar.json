@@ -1,0 +1,74 @@
+{
+  "slug": "software-for-bar",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for a bar | Resoria",
+    "description": "Bar software. Open tabs, rounds to the bar, and the bill at the end of the night."
+  },
+  "title": "Software for a bar",
+  "lede": "A bar does not charge dish by dish. The tab stays open and rounds get added until the guest asks for the check. Easy Restaurant keeps that table open and sends the order to the bar.",
+  "pains": [
+    {
+      "title": "Do drinks stay off the tab?",
+      "text": "If the round never hits the table, the bill comes up short."
+    },
+    {
+      "title": "Is the bar working from memory?",
+      "text": "The floor orders and the bar never sees a ticket."
+    },
+    {
+      "title": "Are tabs still open at close?",
+      "text": "Without a list, you cannot tell which check was never paid."
+    }
+  ],
+  "proofTitle": "Easy Restaurant tour",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can a table stay open all night?",
+      "a": "Yes. Add rounds and charge when the guest closes."
+    },
+    {
+      "q": "Does the bar see the floor’s order?",
+      "a": "Yes. The ticket hits the screen instead of staying in the waiter’s head."
+    },
+    {
+      "q": "Does close show what actually came in?",
+      "a": "Yes. You see the sales collected that night."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-bars-nicaragua",
+      "label": "Software for bars in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    },
+    {
+      "slug": "software-for-cafe",
+      "label": "Software for a cafe"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    }
+  ],
+  "alternateSlug": "sistema-para-bar",
+  "whatsappText": "Hi, I want a system for my bar",
+  "demo": {
+    "href": "demos/easy-restaurant/bar.html",
+    "label": "Try it yourself",
+    "text": "Open a bar table and charge drinks in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

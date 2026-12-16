@@ -1,0 +1,66 @@
+{
+  "slug": "software-for-distributors-masatepe",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for distributors in Masatepe | Resoria",
+    "description": "Distributor software in Masatepe. Distribuidora Cristal uses Mi Inventario in the warehouse and at checkout."
+  },
+  "title": "Software for distributors in Masatepe",
+  "lede": "In Masatepe, Distribuidora Cristal keeps stock with Mi Inventario. It is not the Managua case: the video and the example here are from this municipality.",
+  "pains": [
+    {
+      "title": "Does the Masatepe warehouse mix with the day’s sales?",
+      "text": "If the issue is not recorded, the next order leaves short."
+    },
+    {
+      "title": "Does the customer ask and you have to go count?",
+      "text": "The code saves you from opening cases to see if it is there."
+    },
+    {
+      "title": "Do you want the local example?",
+      "text": "Cristal is the distributor on this page."
+    }
+  ],
+  "proofTitle": "A distributor in Masatepe",
+  "videos": [
+    {
+      "videoId": "2zifDAwHaIQ",
+      "title": "Distribuidora Cristal",
+      "caption": "Distribuidora Cristal, in Masatepe.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which distributor in Masatepe uses it?",
+      "a": "Distribuidora Cristal."
+    },
+    {
+      "q": "Is that video from Masatepe?",
+      "a": "Yes. It is Cristal, in Masatepe."
+    },
+    {
+      "q": "Can I separate a wholesale price?",
+      "a": "Yes. The product can carry a counter price and a wholesale price."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-distributor",
+      "label": "Software for a distributor"
+    },
+    {
+      "slug": "software-for-distributors-managua",
+      "label": "Software for distributors in Managua"
+    }
+  ],
+  "alternateSlug": "sistema-para-distribuidoras-masatepe",
+  "whatsappText": "Hi, I want a system for my distributor in Masatepe",
+  "demo": {
+    "href": "demos/mi-inventario/distribuidora.html",
+    "label": "Try it yourself",
+    "text": "Charge a case or a sack from the route. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

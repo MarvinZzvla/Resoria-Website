@@ -1,0 +1,98 @@
+{
+  "slug": "software-for-restaurants-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for restaurants in Nicaragua | Resoria",
+    "description": "Restaurant software in Nicaragua. Already in Masatepe, La Concepción, and Juigalpa. Tickets, kitchen, and checkout."
+  },
+  "title": "Software for restaurants in Nicaragua",
+  "lede": "Easy Restaurant already runs in restaurants across Nicaragua, not in a single city. This page shows venues in Masatepe, La Concepción, and Juigalpa on the same tables, kitchen, and checkout system.",
+  "pains": [
+    {
+      "title": "Do you want something already used in the country?",
+      "text": "Installing a system nobody nearby knows is a hard sell."
+    },
+    {
+      "title": "Is your city outside Managua?",
+      "text": "Support stays on WhatsApp and installation is arranged where the venue is."
+    },
+    {
+      "title": "Do you want real dining rooms before you write?",
+      "text": "There are videos of restaurants already charging with Easy Restaurant."
+    }
+  ],
+  "proofTitle": "Restaurants already using it",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    },
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurant in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurant in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, in La Concepción.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, in Juigalpa.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which cities in Nicaragua already have restaurants on it?",
+      "a": "There are venues in Masatepe, La Concepción, and Juigalpa. Each city has its own page."
+    },
+    {
+      "q": "Do you install outside those cities?",
+      "a": "Yes. We coordinate on WhatsApp and leave it running in your place."
+    },
+    {
+      "q": "Does the system change by department?",
+      "a": "No. Tables, kitchen, and checkout stay the same. You load your own menu."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    },
+    {
+      "slug": "software-for-restaurants-masatepe",
+      "label": "Software for restaurants in Masatepe"
+    },
+    {
+      "slug": "software-for-restaurants-la-concepcion",
+      "label": "Software for restaurants in La Concepción"
+    },
+    {
+      "slug": "software-for-restaurants-juigalpa",
+      "label": "Software for restaurants in Juigalpa"
+    }
+  ],
+  "alternateSlug": "sistema-para-restaurantes-nicaragua",
+  "whatsappText": "Hi, I am looking for restaurant software in Nicaragua. Which cities already use it?",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Try it yourself",
+    "text": "Open a table and charge the check in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

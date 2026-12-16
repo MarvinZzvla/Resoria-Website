@@ -1,0 +1,136 @@
+{
+  "slug": "sistema-de-facturacion-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema de facturación para Nicaragua | Resoria",
+    "description": "Sistema para facturar la venta en tu local en Nicaragua. Ticket o factura del mostrador. No envía la factura a la DGI."
+  },
+  "title": "Sistema de facturación para Nicaragua",
+  "lede": "Facturar en Nicaragua, en esta página, significa cobrar la venta en el local, imprimir el ticket o la factura y dejar el registro del día. No es la factura electrónica de la DGI. El sistema cambia si cobras mesas o si cobras productos.",
+  "pains": [
+    {
+      "title": "¿La factura del cliente sale de un cuaderno?",
+      "text": "Hay que armar el papel a mano, con precios de memoria."
+    },
+    {
+      "title": "¿Restaurante y tienda no facturan igual?",
+      "text": "En la mesa se cobra el consumo. En la tienda se cobra el producto y baja el stock."
+    },
+    {
+      "title": "¿Te pidieron la factura de la DGI?",
+      "text": "Este sistema imprime la factura de la venta en el local. No la envía a la DGI."
+    }
+  ],
+  "proofTitle": "Negocios que ya lo usan en Nicaragua",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    },
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, en La Concepción.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, en Juigalpa.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3O_uIsx7nGU",
+      "title": "Barbershop Benthi",
+      "caption": "Barbershop Benthi, barbería en Masaya.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "t6ayRz5tLOY",
+      "title": "Distribuidora Krizar",
+      "caption": "Distribuidora Krizar, en Managua.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "2zifDAwHaIQ",
+      "title": "Distribuidora Cristal",
+      "caption": "Distribuidora Cristal, en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, tienda de ropa en Boaco.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "oEGwoQrp6fo",
+      "title": "Maquillarte Cardova",
+      "caption": "Maquillarte Cardova, tienda de maquillaje en Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es la factura electrónica de la DGI?",
+      "a": "No. Imprimes el ticket o la factura de la venta. No la enviamos a la DGI."
+    },
+    {
+      "q": "¿Restaurante y tienda usan el mismo sistema?",
+      "a": "No. Easy Restaurant es para comida servida. Mi Inventario es para productos."
+    },
+    {
+      "q": "¿Puedo ver negocios que ya facturan así?",
+      "a": "Sí. En esta página hay videos de restaurantes y de tiendas en Nicaragua."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-mi-negocio",
+      "label": "Sistema para mi negocio"
+    },
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-pulperias-nicaragua",
+      "label": "Sistema para pulperías en Nicaragua"
+    }
+  ],
+  "alternateSlug": "software-for-invoicing",
+  "whatsappText": "Hola, quiero un sistema de facturación para mi negocio en Nicaragua",
+  "choices": [
+    {
+      "productId": "easy-restaurant",
+      "title": "Easy Restaurant",
+      "text": "Para quien cobra mesas: restaurante, cafetería, bar, pizzería o panadería. La cuenta del consumo se arma y se imprime."
+    },
+    {
+      "productId": "mi-inventario",
+      "title": "Mi Inventario",
+      "text": "Para quien cobra productos: pulpería, abarrotería, farmacia, ferretería o tienda. La venta baja el stock y sale la factura del local."
+    }
+  ],
+  "demo": {
+    "href": "demos/mi-inventario/negocio.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una venta en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

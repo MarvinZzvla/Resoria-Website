@@ -1,0 +1,98 @@
+{
+  "slug": "software-for-restaurant",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for a restaurant | Resoria",
+    "description": "Restaurant software: tables, kitchen tickets, and the shift close. Easy Restaurant on your floor."
+  },
+  "title": "Software for a restaurant",
+  "lede": "A restaurant depends on a full dining room and a check that matches the order. Easy Restaurant keeps the ticket on the table, sends it to the kitchen, and closes the shift without a notebook.",
+  "pains": [
+    {
+      "title": "Does the kitchen get a different order?",
+      "text": "The waiter says one dish and the kitchen cooks another. At lunch that becomes a complaint."
+    },
+    {
+      "title": "Does a large table need a split check?",
+      "text": "Splitting plates by hand holds people who are ready to leave."
+    },
+    {
+      "title": "Does the drawer miss the shift?",
+      "text": "Several people charging without one record leave a gap at close."
+    }
+  ],
+  "proofTitle": "Restaurants already using it",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    },
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurant in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurant in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, in La Concepción.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, in Juigalpa.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "If a waiter picks the wrong table, does the kitchen see it?",
+      "a": "The order stays on the table. A correction shows up in the kitchen."
+    },
+    {
+      "q": "Can I split one table’s bill?",
+      "a": "Yes. Charge by person or by dish without rewriting the ticket."
+    },
+    {
+      "q": "Do I know what the shift sold?",
+      "a": "Yes. The close shows the day’s sales, not a total from memory."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-cafe",
+      "label": "Software for a cafe"
+    },
+    {
+      "slug": "software-for-bar",
+      "label": "Software for a bar"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    }
+  ],
+  "alternateSlug": "sistema-para-restaurante",
+  "whatsappText": "Hi, I want a system for my restaurant",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Try it yourself",
+    "text": "Open a table and charge the check in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

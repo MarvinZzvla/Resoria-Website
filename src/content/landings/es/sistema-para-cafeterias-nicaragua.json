@@ -1,0 +1,62 @@
+{
+  "slug": "sistema-para-cafeterias-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para cafeterías en Nicaragua | Resoria",
+    "description": "Sistema para cafeterías en Nicaragua. Instalamos Easy Restaurant en tu barra y en las mesas de adentro."
+  },
+  "title": "Sistema para cafeterías en Nicaragua",
+  "lede": "Si tu cafetería está en Nicaragua, esta página es para instalar Easy Restaurant en el mostrador y, si hay mesas, dejar esas cuentas abiertas aparte del café para llevar.",
+  "pains": [
+    {
+      "title": "¿Tu ciudad no tiene un video de cafetería?",
+      "text": "Igual se instala. No mostramos un restaurante como si fuera tu café."
+    },
+    {
+      "title": "¿Quieres cobro rápido en la mañana?",
+      "text": "La fila del desayuno no espera a que se anote en un papel."
+    },
+    {
+      "title": "¿El soporte queda lejos del local?",
+      "text": "Coordinamos la instalación y el seguimiento por WhatsApp en todo el país."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Lo instalan en cualquier municipio?",
+      "a": "Sí. Coordinamos por WhatsApp y lo dejamos cobrando en la cafetería."
+    },
+    {
+      "q": "¿Es el mismo sistema que el de restaurante?",
+      "a": "Sí, Easy Restaurant. Esta página está escrita para el ritmo de cafetería."
+    },
+    {
+      "q": "¿Puedo empezar solo con barra?",
+      "a": "Sí. Las mesas se agregan cuando las tengas."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-cafeteria",
+      "label": "Sistema para cafetería"
+    }
+  ],
+  "alternateSlug": "software-for-cafes-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi cafetería en Nicaragua",
+  "demo": {
+    "href": "demos/easy-restaurant/cafeteria.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un café o un desayuno en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

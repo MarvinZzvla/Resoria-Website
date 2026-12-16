@@ -1,0 +1,62 @@
+{
+  "slug": "software-for-bars-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for bars in Nicaragua | Resoria",
+    "description": "Bar software for Nicaragua. Open tabs, rounds to the bar, and installation in your venue."
+  },
+  "title": "Software for bars in Nicaragua",
+  "lede": "For bars in Nicaragua that charge by the round and leave the tab open until the end. Easy Restaurant is installed on site; support continues on WhatsApp.",
+  "pains": [
+    {
+      "title": "Is your bar outside a city with a video?",
+      "text": "You do not need a filmed case in the same trade to leave it charging."
+    },
+    {
+      "title": "Are tabs still open at close?",
+      "text": "Without a list in the system, a check can stay unpaid."
+    },
+    {
+      "title": "Do the bar and the floor miss each other?",
+      "text": "The ticket has to hit a screen, not only a shout."
+    }
+  ],
+  "proofTitle": "Easy Restaurant tour",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you install in my city?",
+      "a": "Yes. We arrange the visit or remote start and WhatsApp support."
+    },
+    {
+      "q": "Can a table stay open all night?",
+      "a": "Yes. Add rounds and charge when the guest closes."
+    },
+    {
+      "q": "Is this different from restaurant software?",
+      "a": "It is Easy Restaurant. This page is about bar tabs, not a lunch menu."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-bar",
+      "label": "Software for a bar"
+    }
+  ],
+  "alternateSlug": "sistema-para-bares-nicaragua",
+  "whatsappText": "Hi, I want a system for my bar in Nicaragua",
+  "demo": {
+    "href": "demos/easy-restaurant/bar.html",
+    "label": "Try it yourself",
+    "text": "Open a bar table and charge drinks in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

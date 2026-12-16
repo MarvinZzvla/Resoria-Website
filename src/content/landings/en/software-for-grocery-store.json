@@ -1,0 +1,63 @@
+{
+  "slug": "software-for-grocery-store",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a grocery store | Resoria",
+    "description": "Grocery software. Rice, oil, and soap with a price and a quantity when you charge."
+  },
+  "title": "Software for a grocery store",
+  "lede": "A grocery store buys by the sack and sells by the bag, the pound, or the unit. Mi Inventario stores the price of what you actually charge and lowers that quantity on each sale.",
+  "pains": [
+    {
+      "title": "Does the sack come in and the bag leave with no record?",
+      "text": "The notebook cannot keep up with the shelf."
+    },
+    {
+      "title": "Do sugar or oil run out with the customer in front of you?",
+      "text": "The gap shows up late, when there is nothing left to hand over."
+    },
+    {
+      "title": "Did the staple go up and the register did not?",
+      "text": "Last week’s price gets charged and the margin leaves with that sale."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "I buy the sack and sell the pound. How do I track it?",
+      "a": "Record the unit you sell, with its price. Each sale lowers that quantity."
+    },
+    {
+      "q": "Can oil or soap have a wholesale price?",
+      "a": "Yes. Counter and wholesale sit on the same product."
+    },
+    {
+      "q": "Will I know if sugar is low?",
+      "a": "Yes. You see what to restock before the shelf is empty."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-grocery-stores-nicaragua",
+      "label": "Software for grocery stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-convenience-store",
+      "label": "Software for a convenience store"
+    },
+    {
+      "slug": "software-for-variety-store",
+      "label": "Software for a variety store"
+    }
+  ],
+  "alternateSlug": "sistema-para-abarroteria",
+  "whatsappText": "Hi, I want a system for my grocery store",
+  "demo": {
+    "href": "demos/mi-inventario/abarroteria.html",
+    "label": "Try it yourself",
+    "text": "Charge rice, oil, or soap in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

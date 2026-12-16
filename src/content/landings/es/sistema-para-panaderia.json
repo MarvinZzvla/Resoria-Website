@@ -1,0 +1,74 @@
+{
+  "slug": "sistema-para-panaderia",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para panadería | Resoria",
+    "description": "Sistema para panadería. Piezas, docenas y lo que se come en mesa, cobrado en el mismo turno."
+  },
+  "title": "Sistema para panadería",
+  "lede": "La panadería vende por pieza al amanecer y a veces tiene mesas para café. Easy Restaurant cobra el pan en barra y, si alguien se sienta, abre esa cuenta aparte.",
+  "pains": [
+    {
+      "title": "¿La pieza y la docena se anotan igual?",
+      "text": "Cobrar de memoria el pan suelto deja diferencias chicas que al día suman."
+    },
+    {
+      "title": "¿Lo de la mesa se mezcla con la barra?",
+      "text": "El desayuno sentado no es el mismo ticket que el pan para llevar."
+    },
+    {
+      "title": "¿No sabes qué se acabó a media mañana?",
+      "text": "Sin registro, repones de ojo cuando la vitrina ya está vacía."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirve para cobrar por pieza?",
+      "a": "Sí. Cada pan o porción lleva su precio y se suma en caja."
+    },
+    {
+      "q": "¿Y si también sirvo en mesa?",
+      "a": "La mesa queda abierta. La barra sigue cobrando aparte."
+    },
+    {
+      "q": "¿Veo lo vendido en la mañana?",
+      "a": "El día queda en el cierre, no en un cuaderno de panes."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-panaderias-nicaragua",
+      "label": "Sistema para panaderías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-cafeteria",
+      "label": "Sistema para cafetería"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    }
+  ],
+  "alternateSlug": "software-for-bakery",
+  "whatsappText": "Hola, quiero un sistema para mi panadería",
+  "demo": {
+    "href": "demos/easy-restaurant/panaderia.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra pan o pastelería en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "sistema-para-miscelaneas-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para misceláneas en Nicaragua | Resoria",
+    "description": "Sistema para misceláneas en Nicaragua. Muchos productos, un precio en caja e instalación en tu local."
+  },
+  "title": "Sistema para misceláneas en Nicaragua",
+  "lede": "Las misceláneas en Nicaragua venden de todo un poco. Esta página es para instalar Mi Inventario en ese local, con tus productos, sin pretender que un video de otro rubro sea el tuyo.",
+  "pains": [
+    {
+      "title": "¿Demasiados productos para un cuaderno?",
+      "text": "Lo chico se vende y nadie anota que se acabó."
+    },
+    {
+      "title": "¿Atiendes en un pueblo sin demo cerca?",
+      "text": "La instalación se coordina por WhatsApp en todo el país."
+    },
+    {
+      "title": "¿Dos personas cobran distinto?",
+      "text": "Con el precio en el sistema, caja cobra el mismo número."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Lo dejan en mi miscelánea?",
+      "a": "Sí. Cargamos o te acompañamos a cargar productos y precios."
+    },
+    {
+      "q": "¿Puedo buscar sin código de barras?",
+      "a": "Sí. Por nombre o por código si lo tiene."
+    },
+    {
+      "q": "¿Hay video de miscelánea?",
+      "a": "Todavía no. Por eso no mostramos locales de otro negocio aquí."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-miscelanea",
+      "label": "Sistema para miscelánea"
+    }
+  ],
+  "alternateSlug": "software-for-variety-stores-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi miscelánea en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/miscelanea.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra escolar, higiene o pilas en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

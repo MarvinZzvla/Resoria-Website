@@ -1,0 +1,67 @@
+{
+  "slug": "sistema-para-belleza",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para belleza | Resoria",
+    "description": "Sistema para belleza. Cobras el servicio y descuentas el producto que salió del estante."
+  },
+  "title": "Sistema para belleza",
+  "lede": "Un local de belleza cobra el servicio y, si vende producto, baja esa existencia. El tinte, la crema o el kit no se quedan en la libreta.",
+  "pains": [
+    {
+      "title": "¿El servicio se cobra y el producto se olvida?",
+      "text": "El estante baja y la caja no lo muestra."
+    },
+    {
+      "title": "¿Hay productos parecidos a distinto precio?",
+      "text": "Se cobra el frasco equivocado."
+    },
+    {
+      "title": "¿Buscas la tienda de maquillaje de Boaco?",
+      "text": "Esa es Maquillarte Cardova, y tiene su propia página. El salón no es lo mismo."
+    }
+  ],
+  "proofTitle": "El salón, aparte de la tienda",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Puedo cobrar servicio y producto?",
+      "a": "Sí. El producto vendido baja de existencia."
+    },
+    {
+      "q": "¿Hay un salón filmado?",
+      "a": "No. Maquillarte Cardova, en Boaco, es una tienda de maquillaje."
+    },
+    {
+      "q": "¿Llevo vencimiento en tintes o cremas?",
+      "a": "Sí. Lote y fecha van en el producto que lo necesite."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-belleza-nicaragua",
+      "label": "Sistema para belleza en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-belleza-boaco",
+      "label": "Sistema para belleza en Boaco"
+    },
+    {
+      "slug": "sistema-para-tienda-de-maquillaje",
+      "label": "Sistema para tienda de maquillaje"
+    },
+    {
+      "slug": "sistema-para-barberia",
+      "label": "Sistema para barbería"
+    }
+  ],
+  "alternateSlug": "software-for-beauty-salon",
+  "whatsappText": "Hola, quiero un sistema para mi local de belleza",
+  "demo": {
+    "href": "demos/mi-inventario/belleza.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un servicio de belleza en el navegador. Ves Ventas, Servicios y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

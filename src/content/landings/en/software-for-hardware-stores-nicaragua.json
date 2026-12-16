@@ -1,0 +1,59 @@
+{
+  "slug": "software-for-hardware-stores-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for hardware stores in Nicaragua | Resoria",
+    "description": "Hardware-store software for Nicaragua. We install inventory and checkout in your store, wherever it is."
+  },
+  "title": "Software for hardware stores in Nicaragua",
+  "lede": "If your hardware store is in Nicaragua and there is still no hardware-store video, Mi Inventario is still installed: parts by code, warehouse receipts, and counter sales.",
+  "pains": [
+    {
+      "title": "You do not want a system aimed at a clothing shop?",
+      "text": "Here the focus is the part, the code, and hardware restocking."
+    },
+    {
+      "title": "Is the warehouse behind the counter?",
+      "text": "Receipts are recorded so the counter and the back room share one number."
+    },
+    {
+      "title": "Do you sell in a town with no nearby install to watch?",
+      "text": "Installation is arranged on WhatsApp. It does not depend on a filmed store next door."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Is there a hardware-store video?",
+      "a": "Not yet. This page does not show businesses from another trade."
+    },
+    {
+      "q": "Do you still install it?",
+      "a": "Yes. We leave it charging in your store and support stays on WhatsApp."
+    },
+    {
+      "q": "Does it handle hundreds of references?",
+      "a": "Yes. Each one has a code, a quantity, and prices."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-hardware-store",
+      "label": "Software for a hardware store"
+    },
+    {
+      "slug": "software-for-auto-parts",
+      "label": "Software for auto parts"
+    }
+  ],
+  "alternateSlug": "sistema-para-ferreterias-nicaragua",
+  "whatsappText": "Hi, I want a system for my hardware store in Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/ferreteria.html",
+    "label": "Try it yourself",
+    "text": "Charge a part in the browser. You get Sales, Inventory, and the sales report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

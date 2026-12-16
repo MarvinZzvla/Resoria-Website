@@ -1,0 +1,59 @@
+{
+  "slug": "sistema-para-belleza-boaco",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para belleza en Boaco | Resoria",
+    "description": "Sistema para belleza en Boaco. El salón cobra el servicio. La tienda de maquillaje del pueblo es otra página."
+  },
+  "title": "Sistema para belleza en Boaco",
+  "lede": "En Boaco el salón y la tienda de maquillaje no son el mismo local. Esta página es para el salón. Maquillarte Cardova es la tienda de maquillaje.",
+  "pains": [
+    {
+      "title": "¿El producto del servicio no se anota?",
+      "text": "Sale del estante y el conteo de la semana no lo explica."
+    },
+    {
+      "title": "¿Buscas el video de Maquillarte?",
+      "text": "Está en la página de tienda de maquillaje, no en la del salón."
+    },
+    {
+      "title": "¿El precio del kit cambió?",
+      "text": "Caja tiene que cobrar el de hoy, no el de la libreta."
+    }
+  ],
+  "proofTitle": "El salón en Boaco",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿El video de Maquillarte es de un salón?",
+      "a": "No. Es una tienda de maquillaje y tiene su propia página."
+    },
+    {
+      "q": "¿Hay un salón filmado en Boaco?",
+      "a": "No. Esta página es para instalar el salón, aparte de la tienda."
+    },
+    {
+      "q": "¿Sirve si vendo más producto que servicio?",
+      "a": "Sí. Cada producto que cobras baja de existencia."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-tienda-de-maquillaje",
+      "label": "Sistema para tienda de maquillaje"
+    },
+    {
+      "slug": "sistema-para-belleza",
+      "label": "Sistema para belleza"
+    }
+  ],
+  "alternateSlug": "software-for-beauty-boaco",
+  "whatsappText": "Hola, quiero un sistema para mi local de belleza en Boaco",
+  "demo": {
+    "href": "demos/mi-inventario/belleza.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un servicio de belleza en el navegador. Ves Ventas, Servicios y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

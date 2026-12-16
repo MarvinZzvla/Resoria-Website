@@ -1,0 +1,149 @@
+{
+  "rubro": "negocio",
+  "productos": [
+    {
+      "id": "n1",
+      "nombre": "Arroz 1 lb",
+      "codigo": "ARR-1",
+      "categoria": "Abarrote",
+      "cantidad": 40,
+      "precioCompra": 16,
+      "precioVenta": 22,
+      "icon": "grano",
+      "nombreEn": "Rice 1 lb",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "n2",
+      "nombre": "Aceite 1 L",
+      "codigo": "ACE-1",
+      "categoria": "Abarrote",
+      "cantidad": 20,
+      "precioCompra": 55,
+      "precioVenta": 72,
+      "icon": "botella",
+      "nombreEn": "Oil 1 L",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "n3",
+      "nombre": "Jabón",
+      "codigo": "JAB-01",
+      "categoria": "Higiene",
+      "cantidad": 30,
+      "precioCompra": 12,
+      "precioVenta": 20,
+      "icon": "jabon",
+      "nombreEn": "Soap",
+      "categoriaEn": "Hygiene"
+    },
+    {
+      "id": "n4",
+      "nombre": "Galleta",
+      "codigo": "GAL-01",
+      "categoria": "Abarrote",
+      "cantidad": 36,
+      "precioCompra": 8,
+      "precioVenta": 15,
+      "icon": "dulce",
+      "nombreEn": "Cookie",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "n5",
+      "nombre": "Agua 600 ml",
+      "codigo": "AGU-600",
+      "categoria": "Bebida",
+      "cantidad": 48,
+      "precioCompra": 8,
+      "precioVenta": 15,
+      "icon": "botella",
+      "nombreEn": "Water 600 ml",
+      "categoriaEn": "Drinks"
+    },
+    {
+      "id": "n6",
+      "nombre": "Cuaderno",
+      "codigo": "CUA-01",
+      "categoria": "Escolar",
+      "cantidad": 20,
+      "precioCompra": 18,
+      "precioVenta": 30,
+      "icon": "caja",
+      "nombreEn": "Notebook",
+      "categoriaEn": "School"
+    },
+    {
+      "id": "n7",
+      "nombre": "Leche 1 L",
+      "codigo": "LEC-1",
+      "categoria": "Lácteo",
+      "cantidad": 18,
+      "precioCompra": 28,
+      "precioVenta": 38,
+      "icon": "botella",
+      "nombreEn": "Milk 1 L",
+      "categoriaEn": "Dairy"
+    },
+    {
+      "id": "n8",
+      "nombre": "Detergente",
+      "codigo": "DET-01",
+      "categoria": "Higiene",
+      "cantidad": 16,
+      "precioCompra": 28,
+      "precioVenta": 40,
+      "icon": "jabon",
+      "nombreEn": "Detergent",
+      "categoriaEn": "Hygiene"
+    },
+    {
+      "id": "n9",
+      "nombre": "Huevos 12",
+      "codigo": "HUE-12",
+      "categoria": "Abarrote",
+      "cantidad": 14,
+      "precioCompra": 55,
+      "precioVenta": 70,
+      "icon": "caja",
+      "nombreEn": "Eggs, 12",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "n10",
+      "nombre": "Café",
+      "codigo": "CAF-01",
+      "categoria": "Abarrote",
+      "cantidad": 12,
+      "precioCompra": 45,
+      "precioVenta": 65,
+      "icon": "bolsa",
+      "nombreEn": "Coffee",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "n11",
+      "nombre": "Pasta dental",
+      "codigo": "PAS-D",
+      "categoria": "Higiene",
+      "cantidad": 14,
+      "precioCompra": 25,
+      "precioVenta": 40,
+      "icon": "crema",
+      "nombreEn": "Toothpaste",
+      "categoriaEn": "Hygiene"
+    },
+    {
+      "id": "n12",
+      "nombre": "Gaseosa 500 ml",
+      "codigo": "GAS-500",
+      "categoria": "Bebida",
+      "cantidad": 30,
+      "precioCompra": 16,
+      "precioVenta": 25,
+      "icon": "botella",
+      "nombreEn": "Soda 500 ml",
+      "categoriaEn": "Drinks"
+    }
+  ]
+}

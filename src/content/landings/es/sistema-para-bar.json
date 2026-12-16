@@ -1,0 +1,74 @@
+{
+  "slug": "sistema-para-bar",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para bar | Resoria",
+    "description": "Sistema para bar. Mesas abiertas, rondas a la barra y cobro al final de la noche."
+  },
+  "title": "Sistema para bar",
+  "lede": "En un bar la cuenta no se cobra plato por plato: se abre y se le suman rondas hasta que el cliente pide la cuenta. Easy Restaurant deja esa mesa abierta y manda el pedido a la barra.",
+  "pains": [
+    {
+      "title": "¿Se quedan tragos fuera de la cuenta?",
+      "text": "Si la ronda no se anota en la mesa, al cobro falta dinero."
+    },
+    {
+      "title": "¿La barra prepara de memoria?",
+      "text": "El salón pide y la barra no tiene la comanda a la vista."
+    },
+    {
+      "title": "¿Varias mesas siguen abiertas al cierre?",
+      "text": "Sin un listado, no se sabe cuál cuenta quedó sin cobrar."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo dejar la mesa abierta toda la noche?",
+      "a": "Sí. Sumas rondas y cobras cuando el cliente cierra."
+    },
+    {
+      "q": "¿La barra ve el pedido del salón?",
+      "a": "Sí. La comanda llega a la pantalla, no se queda en la cabeza del mesero."
+    },
+    {
+      "q": "¿El cierre muestra lo que sí entró?",
+      "a": "Sí. Ves las ventas cobradas de esa noche."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-bares-nicaragua",
+      "label": "Sistema para bares en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    },
+    {
+      "slug": "sistema-para-cafeteria",
+      "label": "Sistema para cafetería"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    }
+  ],
+  "alternateSlug": "software-for-bar",
+  "whatsappText": "Hola, quiero un sistema para mi bar",
+  "demo": {
+    "href": "demos/easy-restaurant/bar.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa del bar y cobra tragos o cervezas en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "sistema-para-farmacia",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para farmacia | Resoria",
+    "description": "Sistema para farmacia. Existencia, vencimiento y precio de mostrador en cada venta."
+  },
+  "title": "Sistema para farmacia",
+  "lede": "En una farmacia el mostrador no puede vender de memoria: el producto baja, la fecha importa y el precio tiene que ser el de hoy. Mi Inventario registra esa salida en el momento de cobrar.",
+  "pains": [
+    {
+      "title": "¿El estante y la caja no coinciden?",
+      "text": "Se vende una caja y el cuaderno sigue diciendo que hay."
+    },
+    {
+      "title": "¿Hay producto por vencer detrás de otro?",
+      "text": "Sin fecha registrada, te enteras cuando el cliente lo devuelve."
+    },
+    {
+      "title": "¿El precio del antibiótico cambió y caja no?",
+      "text": "Cobrar el precio viejo se come el margen de esa venta."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Puedo marcar vencimiento?",
+      "a": "Sí. Registras lote y fecha, y ves qué se acerca."
+    },
+    {
+      "q": "¿La venta baja la existencia al cobrar?",
+      "a": "Sí. No hace falta un conteo aparte para esa salida."
+    },
+    {
+      "q": "¿Sirve con código de barras?",
+      "a": "Sí. Pasas el código o buscas por nombre."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-farmacias-nicaragua",
+      "label": "Sistema para farmacias en Nicaragua"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    },
+    {
+      "slug": "sistema-para-mi-negocio",
+      "label": "Sistema para mi negocio"
+    }
+  ],
+  "alternateSlug": "software-for-pharmacy",
+  "whatsappText": "Hola, quiero un sistema para mi farmacia",
+  "demo": {
+    "href": "demos/mi-inventario/farmacia.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un medicamento en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

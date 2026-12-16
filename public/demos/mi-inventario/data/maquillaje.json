@@ -1,0 +1,149 @@
+{
+  "rubro": "maquillaje",
+  "productos": [
+    {
+      "id": "mq1",
+      "nombre": "Base líquida",
+      "codigo": "BAS-01",
+      "categoria": "Rostro",
+      "cantidad": 18,
+      "precioCompra": 180,
+      "precioVenta": 320,
+      "icon": "crema",
+      "nombreEn": "Liquid foundation",
+      "categoriaEn": "Face"
+    },
+    {
+      "id": "mq2",
+      "nombre": "Corrector",
+      "codigo": "COR-01",
+      "categoria": "Rostro",
+      "cantidad": 22,
+      "precioCompra": 90,
+      "precioVenta": 160,
+      "icon": "crema",
+      "nombreEn": "Concealer",
+      "categoriaEn": "Face"
+    },
+    {
+      "id": "mq3",
+      "nombre": "Polvo compacto",
+      "codigo": "POL-01",
+      "categoria": "Rostro",
+      "cantidad": 16,
+      "precioCompra": 140,
+      "precioVenta": 250,
+      "icon": "caja",
+      "nombreEn": "Compact powder",
+      "categoriaEn": "Face"
+    },
+    {
+      "id": "mq4",
+      "nombre": "Rubor",
+      "codigo": "RUB-01",
+      "categoria": "Rostro",
+      "cantidad": 14,
+      "precioCompra": 110,
+      "precioVenta": 200,
+      "icon": "color",
+      "nombreEn": "Blush",
+      "categoriaEn": "Face"
+    },
+    {
+      "id": "mq5",
+      "nombre": "Iluminador",
+      "codigo": "ILU-01",
+      "categoria": "Rostro",
+      "cantidad": 12,
+      "precioCompra": 150,
+      "precioVenta": 280,
+      "icon": "color",
+      "nombreEn": "Highlighter",
+      "categoriaEn": "Face"
+    },
+    {
+      "id": "mq6",
+      "nombre": "Paleta de sombras",
+      "codigo": "SOM-01",
+      "categoria": "Ojos",
+      "cantidad": 10,
+      "precioCompra": 220,
+      "precioVenta": 420,
+      "icon": "caja",
+      "nombreEn": "Eyeshadow palette",
+      "categoriaEn": "Eyes"
+    },
+    {
+      "id": "mq7",
+      "nombre": "Delineador",
+      "codigo": "DEL-01",
+      "categoria": "Ojos",
+      "cantidad": 24,
+      "precioCompra": 60,
+      "precioVenta": 120,
+      "icon": "brocha",
+      "nombreEn": "Eyeliner",
+      "categoriaEn": "Eyes"
+    },
+    {
+      "id": "mq8",
+      "nombre": "Máscara de pestañas",
+      "codigo": "MAS-01",
+      "categoria": "Ojos",
+      "cantidad": 20,
+      "precioCompra": 80,
+      "precioVenta": 160,
+      "icon": "crema",
+      "nombreEn": "Mascara",
+      "categoriaEn": "Eyes"
+    },
+    {
+      "id": "mq9",
+      "nombre": "Labial",
+      "codigo": "LAB-01",
+      "categoria": "Labios",
+      "cantidad": 30,
+      "precioCompra": 70,
+      "precioVenta": 140,
+      "icon": "color",
+      "nombreEn": "Lipstick",
+      "categoriaEn": "Lips"
+    },
+    {
+      "id": "mq10",
+      "nombre": "Brillo labial",
+      "codigo": "BRI-01",
+      "categoria": "Labios",
+      "cantidad": 18,
+      "precioCompra": 55,
+      "precioVenta": 110,
+      "icon": "crema",
+      "nombreEn": "Lip gloss",
+      "categoriaEn": "Lips"
+    },
+    {
+      "id": "mq11",
+      "nombre": "Set de brochas",
+      "codigo": "BRO-S",
+      "categoria": "Accesorio",
+      "cantidad": 8,
+      "precioCompra": 180,
+      "precioVenta": 350,
+      "icon": "brocha",
+      "nombreEn": "Brush set",
+      "categoriaEn": "Accessory"
+    },
+    {
+      "id": "mq12",
+      "nombre": "Esponja",
+      "codigo": "ESP-01",
+      "categoria": "Accesorio",
+      "cantidad": 26,
+      "precioCompra": 25,
+      "precioVenta": 50,
+      "icon": "caja",
+      "nombreEn": "Sponge",
+      "categoriaEn": "Accessory"
+    }
+  ]
+}

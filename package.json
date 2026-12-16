@@ -9,10 +9,12 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "demo:restaurant": "vite build --config demos/easy-restaurant/vite.config.js"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",
+    "@dnd-kit/dom": "^0.5.4",
     "@tailwindcss/vite": "^4.3.1",
     "astro": "^6.4.8",
     "tailwindcss": "^4.3.1"

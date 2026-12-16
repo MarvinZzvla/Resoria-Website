@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProductDetailPage from '../../../components/ProductDetailPage.astro';
 import { getContent } from '../../../lib/content';
 import { getProductDetail, productSlugs } from '../../../lib/product-details';
+import { productWhatsAppMessage } from '../../../lib/whatsapp-message';
 
 export function getStaticPaths() {
   return productSlugs.map((slug) => ({ params: { slug } }));
@@ -23,6 +24,7 @@ if (!product) {
 
 const canonicalPath = `/en/productos/${slug}/`;
 const alternatePath = `/es/productos/${slug}/`;
+const whatsappText = productWhatsAppMessage('en', product.id);
 ---
 
 <BaseLayout
@@ -31,6 +33,7 @@ const alternatePath = `/es/productos/${slug}/`;
   canonicalPath={canonicalPath}
   alternatePath={alternatePath}
   hideHeader={true}
+  whatsappText={whatsappText}
 >
   <ProductDetailPage
     product={product}

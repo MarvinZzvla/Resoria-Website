@@ -1,0 +1,149 @@
+{
+  "rubro": "miscelanea",
+  "productos": [
+    {
+      "id": "m1",
+      "nombre": "Cuaderno 100 hojas",
+      "codigo": "CUA-100",
+      "categoria": "Escolar",
+      "cantidad": 40,
+      "precioCompra": 18,
+      "precioVenta": 30,
+      "icon": "caja",
+      "nombreEn": "100-sheet notebook",
+      "categoriaEn": "School"
+    },
+    {
+      "id": "m2",
+      "nombre": "Lápiz",
+      "codigo": "LAP-01",
+      "categoria": "Escolar",
+      "cantidad": 80,
+      "precioCompra": 3,
+      "precioVenta": 6,
+      "icon": "caja",
+      "nombreEn": "Pencil",
+      "categoriaEn": "School"
+    },
+    {
+      "id": "m3",
+      "nombre": "Borrador",
+      "codigo": "BOR-01",
+      "categoria": "Escolar",
+      "cantidad": 40,
+      "precioCompra": 4,
+      "precioVenta": 8,
+      "icon": "caja",
+      "nombreEn": "Eraser",
+      "categoriaEn": "School"
+    },
+    {
+      "id": "m4",
+      "nombre": "Marcador",
+      "codigo": "MAR-01",
+      "categoria": "Escolar",
+      "cantidad": 30,
+      "precioCompra": 8,
+      "precioVenta": 15,
+      "icon": "caja",
+      "nombreEn": "Marker",
+      "categoriaEn": "School"
+    },
+    {
+      "id": "m5",
+      "nombre": "Pilas AA par",
+      "codigo": "PIL-AA",
+      "categoria": "Varios",
+      "cantidad": 36,
+      "precioCompra": 20,
+      "precioVenta": 35,
+      "icon": "caja",
+      "nombreEn": "AA batteries, pair",
+      "categoriaEn": "General"
+    },
+    {
+      "id": "m6",
+      "nombre": "Jabón de baño",
+      "codigo": "JAB-01",
+      "categoria": "Higiene",
+      "cantidad": 30,
+      "precioCompra": 12,
+      "precioVenta": 20,
+      "icon": "jabon",
+      "nombreEn": "Bar soap",
+      "categoriaEn": "Hygiene"
+    },
+    {
+      "id": "m7",
+      "nombre": "Pasta dental",
+      "codigo": "PAS-D",
+      "categoria": "Higiene",
+      "cantidad": 24,
+      "precioCompra": 25,
+      "precioVenta": 40,
+      "icon": "crema",
+      "nombreEn": "Toothpaste",
+      "categoriaEn": "Hygiene"
+    },
+    {
+      "id": "m8",
+      "nombre": "Chicle",
+      "codigo": "CHI-01",
+      "categoria": "Varios",
+      "cantidad": 50,
+      "precioCompra": 2,
+      "precioVenta": 5,
+      "icon": "dulce",
+      "nombreEn": "Gum",
+      "categoriaEn": "General"
+    },
+    {
+      "id": "m9",
+      "nombre": "Encendedor",
+      "codigo": "ENC-01",
+      "categoria": "Varios",
+      "cantidad": 20,
+      "precioCompra": 8,
+      "precioVenta": 15,
+      "icon": "caja",
+      "nombreEn": "Lighter",
+      "categoriaEn": "General"
+    },
+    {
+      "id": "m10",
+      "nombre": "Cinta adhesiva",
+      "codigo": "CIN-01",
+      "categoria": "Escolar",
+      "cantidad": 18,
+      "precioCompra": 12,
+      "precioVenta": 22,
+      "icon": "caja",
+      "nombreEn": "Adhesive tape",
+      "categoriaEn": "School"
+    },
+    {
+      "id": "m11",
+      "nombre": "Pegamento escolar",
+      "codigo": "PEG-01",
+      "categoria": "Escolar",
+      "cantidad": 22,
+      "precioCompra": 10,
+      "precioVenta": 18,
+      "icon": "botella",
+      "nombreEn": "School glue",
+      "categoriaEn": "School"
+    },
+    {
+      "id": "m12",
+      "nombre": "Candela",
+      "codigo": "CAN-01",
+      "categoria": "Varios",
+      "cantidad": 40,
+      "precioCompra": 5,
+      "precioVenta": 10,
+      "icon": "caja",
+      "nombreEn": "Candle",
+      "categoriaEn": "General"
+    }
+  ]
+}

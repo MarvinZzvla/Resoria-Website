@@ -1,0 +1,70 @@
+{
+  "slug": "sistema-para-tienda-de-ropa",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para tienda de ropa | Resoria",
+    "description": "Sistema para tienda de ropa. Talla, precio y existencia por prenda al cobrar."
+  },
+  "title": "Sistema para tienda de ropa",
+  "lede": "Una tienda de ropa no puede contar prendas el domingo. Mi Inventario baja la pieza vendida y guarda el precio. Cardova Kids, en Boaco, ya lo hace.",
+  "pains": [
+    {
+      "title": "¿La talla se vendió y sigue en el perchero de la cabeza?",
+      "text": "Sin registro, ofreces una talla que ya salió."
+    },
+    {
+      "title": "¿Temporada y el precio viejo conviven?",
+      "text": "La prenda rebajada se cobra al precio anterior."
+    },
+    {
+      "title": "¿Quieres ver una tienda, no una distribuidora?",
+      "text": "Cardova Kids es el caso de ropa. Boaco tiene su propia página."
+    }
+  ],
+  "proofTitle": "Una tienda de ropa en Boaco",
+  "videos": [
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, tienda de ropa en Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cada prenda baja al venderse?",
+      "a": "Sí. La existencia de esa pieza se descuenta en caja."
+    },
+    {
+      "q": "¿Hay una tienda de ropa?",
+      "a": "Sí. Cardova Kids, en Boaco, es un ejemplo."
+    },
+    {
+      "q": "¿Puedo cambiar precios de temporada?",
+      "a": "Sí. Actualizas el precio y caja cobra el nuevo."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-tiendas-de-ropa-nicaragua",
+      "label": "Sistema para tiendas de ropa en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-tiendas-de-ropa-boaco",
+      "label": "Sistema para tiendas de ropa en Boaco"
+    },
+    {
+      "slug": "sistema-para-belleza",
+      "label": "Sistema para belleza"
+    }
+  ],
+  "alternateSlug": "software-for-clothing-store",
+  "whatsappText": "Hola, quiero un sistema para mi tienda de ropa",
+  "demo": {
+    "href": "demos/mi-inventario/ropa.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una prenda en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

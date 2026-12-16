@@ -1,0 +1,66 @@
+{
+  "slug": "software-for-distributors-managua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for distributors in Managua | Resoria",
+    "description": "Distributor software in Managua. Distribuidora Krizar uses Mi Inventario for issues and stock."
+  },
+  "title": "Software for distributors in Managua",
+  "lede": "In Managua, Distribuidora Krizar already records issues with Mi Inventario. The load does not stay on a loose sheet: the sale deducts what left the warehouse.",
+  "pains": [
+    {
+      "title": "In Managua, does the route leave early?",
+      "text": "If the load never hit the system, the return will not match."
+    },
+    {
+      "title": "Do several invoices touch the same product?",
+      "text": "Without one stock count, you oversell."
+    },
+    {
+      "title": "Do you want a Managua distributor?",
+      "text": "Krizar is the video on this page."
+    }
+  ],
+  "proofTitle": "A distributor in Managua",
+  "videos": [
+    {
+      "videoId": "t6ayRz5tLOY",
+      "title": "Distribuidora Krizar",
+      "caption": "Distribuidora Krizar, in Managua.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which distributor in Managua uses it?",
+      "a": "Distribuidora Krizar."
+    },
+    {
+      "q": "Is the video from Managua?",
+      "a": "Yes. It is Krizar."
+    },
+    {
+      "q": "Does it fit a smaller warehouse?",
+      "a": "Yes. Receipts, issues, and quantity are the same jobs."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-distributor",
+      "label": "Software for a distributor"
+    },
+    {
+      "slug": "software-for-distributors-masatepe",
+      "label": "Software for distributors in Masatepe"
+    }
+  ],
+  "alternateSlug": "sistema-para-distribuidoras-managua",
+  "whatsappText": "Hi, I want a system for my distributor in Managua",
+  "demo": {
+    "href": "demos/mi-inventario/distribuidora.html",
+    "label": "Try it yourself",
+    "text": "Charge a case or a sack from the route. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

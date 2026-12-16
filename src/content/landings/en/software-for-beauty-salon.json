@@ -1,0 +1,67 @@
+{
+  "slug": "software-for-beauty-salon",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a beauty salon | Resoria",
+    "description": "Beauty-salon software. Charge the service and deduct the product that left the shelf."
+  },
+  "title": "Software for a beauty salon",
+  "lede": "A beauty salon charges the appointment and, when a bottle leaves the shelf, that stock drops too. Dye, cream, and kits should not live in a notebook.",
+  "pains": [
+    {
+      "title": "Is the service charged and the product forgotten?",
+      "text": "The shelf drops and the register never shows it."
+    },
+    {
+      "title": "Are similar products priced differently?",
+      "text": "The wrong bottle gets charged."
+    },
+    {
+      "title": "Looking for the makeup store in Boaco?",
+      "text": "That is Maquillarte Cardova, on its own page. A salon is a different trade."
+    }
+  ],
+  "proofTitle": "The salon, separate from the store",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Can I charge a service and a product?",
+      "a": "Yes. The product you sell leaves stock."
+    },
+    {
+      "q": "Is there a filmed salon?",
+      "a": "No. Maquillarte Cardova, in Boaco, is a makeup store."
+    },
+    {
+      "q": "Can I track expiration on dye or cream?",
+      "a": "Yes. Lot and date go on the product that needs them."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-beauty-salons-nicaragua",
+      "label": "Software for beauty salons in Nicaragua"
+    },
+    {
+      "slug": "software-for-beauty-boaco",
+      "label": "Software for beauty in Boaco"
+    },
+    {
+      "slug": "software-for-makeup-store",
+      "label": "Software for a makeup store"
+    },
+    {
+      "slug": "software-for-barbershop",
+      "label": "Software for a barbershop"
+    }
+  ],
+  "alternateSlug": "sistema-para-belleza",
+  "whatsappText": "Hi, I want a system for my beauty salon",
+  "demo": {
+    "href": "demos/mi-inventario/belleza.html",
+    "label": "Try it yourself",
+    "text": "Charge a beauty service in the browser. You get Sales, Services, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

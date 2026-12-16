@@ -1,0 +1,72 @@
+{
+  "slug": "software-for-restaurants-masatepe",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for restaurants in Masatepe | Resoria",
+    "description": "Restaurant software in Masatepe. Portico and Flor de Pochote use Easy Restaurant for tables, kitchen, and checkout."
+  },
+  "title": "Software for restaurants in Masatepe",
+  "lede": "Masatepe fills up on weekends. Portico and Flor de Pochote already send the ticket to the kitchen with Easy Restaurant instead of shouting the order across the room.",
+  "pains": [
+    {
+      "title": "Do Saturday tables stack up?",
+      "text": "Two orders at once do not arrive the same way on paper."
+    },
+    {
+      "title": "Does a group check take too long?",
+      "text": "Adding plates by hand leaves people standing at the door."
+    },
+    {
+      "title": "Do you want to see it in a Masatepe dining room?",
+      "text": "Portico and Flor de Pochote are the videos on this page."
+    }
+  ],
+  "proofTitle": "Two restaurants in Masatepe",
+  "videos": [
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurant in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurant in Masatepe.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which restaurants in Masatepe use it?",
+      "a": "Portico and Flor de Pochote."
+    },
+    {
+      "q": "Are those videos from town?",
+      "a": "Yes. Both are venues in Masatepe."
+    },
+    {
+      "q": "Does it fit a smaller room than theirs?",
+      "a": "Yes. You load your tables and dishes. The flow is the same."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    }
+  ],
+  "alternateSlug": "sistema-para-restaurantes-masatepe",
+  "whatsappText": "Hi, I want a system for my restaurant in Masatepe",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Try it yourself",
+    "text": "Open a table and charge the check in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

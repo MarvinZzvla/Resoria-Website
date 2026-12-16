@@ -1,0 +1,63 @@
+{
+  "slug": "software-for-warehouse",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a warehouse | Resoria",
+    "description": "Warehouse software. Receipts, issues, and what is actually still stored."
+  },
+  "title": "Software for a warehouse",
+  "lede": "A warehouse drifts when goods come in one door and leave another without a shared number. Mi Inventario records the receipt and deducts the issue so the count does not restart from zero every week.",
+  "pains": [
+    {
+      "title": "Does a truck arrive and nobody records it fully?",
+      "text": "Cases are missing and the notebook says the order arrived complete."
+    },
+    {
+      "title": "Does the front sale miss the warehouse?",
+      "text": "Counter and warehouse end up with two quantities."
+    },
+    {
+      "title": "Does the monthly count always surprise you?",
+      "text": "The gap grows because the issue was not recorded at the time."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Can I record an incoming order?",
+      "a": "Yes. You add what arrived, with product and quantity."
+    },
+    {
+      "q": "Does an issue deduct on its own?",
+      "a": "The sale lowers stock when it is charged."
+    },
+    {
+      "q": "Can I see what is about to run out?",
+      "a": "Yes. You filter what is low before you buy again."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-warehouses-nicaragua",
+      "label": "Software for warehouses in Nicaragua"
+    },
+    {
+      "slug": "software-for-supermarket",
+      "label": "Software for a supermarket"
+    },
+    {
+      "slug": "software-for-distributor",
+      "label": "Software for a distributor"
+    }
+  ],
+  "alternateSlug": "sistema-para-bodega",
+  "whatsappText": "Hi, I want a system for my warehouse",
+  "demo": {
+    "href": "demos/mi-inventario/bodega.html",
+    "label": "Try it yourself",
+    "text": "Record a warehouse sale in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

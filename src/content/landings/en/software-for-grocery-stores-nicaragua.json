@@ -1,0 +1,55 @@
+{
+  "slug": "software-for-grocery-stores-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for grocery stores in Nicaragua | Resoria",
+    "description": "Grocery software for Nicaragua. We install inventory and checkout with your staples and prices."
+  },
+  "title": "Software for grocery stores in Nicaragua",
+  "lede": "If your grocery store is in Nicaragua, Mi Inventario is installed with the rice, oil, and soap you already sell. You do not need a filmed case in the same trade to leave it charging.",
+  "pains": [
+    {
+      "title": "Do you buy by the sack and sell by the bag in more than one town?",
+      "text": "The program is the same; your products and prices change."
+    },
+    {
+      "title": "Do you want to restock before the shelf is empty?",
+      "text": "You see what is low and order from the distributor in time."
+    },
+    {
+      "title": "Is there no filmed grocery case?",
+      "text": "That is why this page does not show a barbershop or a clothing store."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Do you install in my city?",
+      "a": "Yes. We coordinate on WhatsApp and leave it running."
+    },
+    {
+      "q": "Can I keep a wholesale price?",
+      "a": "Yes. Counter and wholesale sit on the same product."
+    },
+    {
+      "q": "Is this different from the general grocery page?",
+      "a": "Yes. Here the focus is installation and coverage in Nicaragua."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-grocery-store",
+      "label": "Software for a grocery store"
+    }
+  ],
+  "alternateSlug": "sistema-para-abarroterias-nicaragua",
+  "whatsappText": "Hi, I want a system for my grocery store in Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/abarroteria.html",
+    "label": "Try it yourself",
+    "text": "Charge rice, oil, or soap in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

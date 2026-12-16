@@ -1,0 +1,717 @@
+{
+  "mesas": [
+    {
+      "id": 1,
+      "number": 1,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    }
+  ],
+  "joined": {
+    "8": 3
+  },
+  "billing": [
+    5
+  ],
+  "categorias": [
+    "Café",
+    "Desayuno",
+    "Repostería",
+    "Bebida"
+  ],
+  "productos": [
+    {
+      "id": "p1",
+      "nombre": "Café americano",
+      "categoria": "Café",
+      "precio": 45,
+      "stock": 40,
+      "minimo": 10,
+      "costo": 12,
+      "nombreEn": "Americano",
+      "categoriaEn": "Coffee"
+    },
+    {
+      "id": "p2",
+      "nombre": "Capuchino",
+      "categoria": "Café",
+      "precio": 65,
+      "stock": 28,
+      "minimo": 8,
+      "costo": 18,
+      "nombreEn": "Cappuccino",
+      "categoriaEn": "Coffee"
+    },
+    {
+      "id": "p3",
+      "nombre": "Latte",
+      "categoria": "Café",
+      "precio": 70,
+      "stock": 22,
+      "minimo": 8,
+      "costo": 20,
+      "nombreEn": "Latte",
+      "categoriaEn": "Coffee"
+    },
+    {
+      "id": "p4",
+      "nombre": "Espresso",
+      "categoria": "Café",
+      "precio": 40,
+      "stock": 35,
+      "minimo": 10,
+      "costo": 10,
+      "nombreEn": "Espresso",
+      "categoriaEn": "Coffee"
+    },
+    {
+      "id": "p5",
+      "nombre": "Desayuno típico",
+      "categoria": "Desayuno",
+      "precio": 120,
+      "stock": 18,
+      "minimo": 6,
+      "costo": 45,
+      "nombreEn": "Typical breakfast",
+      "categoriaEn": "Breakfast"
+    },
+    {
+      "id": "p6",
+      "nombre": "Tostadas con huevo",
+      "categoria": "Desayuno",
+      "precio": 85,
+      "stock": 20,
+      "minimo": 6,
+      "costo": 30,
+      "nombreEn": "Toast with eggs",
+      "categoriaEn": "Breakfast"
+    },
+    {
+      "id": "p7",
+      "nombre": "Omelette",
+      "categoria": "Desayuno",
+      "precio": 95,
+      "stock": 14,
+      "minimo": 5,
+      "costo": 35,
+      "nombreEn": "Omelette",
+      "categoriaEn": "Breakfast"
+    },
+    {
+      "id": "p8",
+      "nombre": "Croissant",
+      "categoria": "Repostería",
+      "precio": 55,
+      "stock": 16,
+      "minimo": 6,
+      "costo": 20,
+      "nombreEn": "Croissant",
+      "categoriaEn": "Pastry"
+    },
+    {
+      "id": "p9",
+      "nombre": "Brownie",
+      "categoria": "Repostería",
+      "precio": 60,
+      "stock": 12,
+      "minimo": 4,
+      "costo": 22,
+      "nombreEn": "Brownie",
+      "categoriaEn": "Pastry"
+    },
+    {
+      "id": "p10",
+      "nombre": "Cheesecake",
+      "categoria": "Repostería",
+      "precio": 90,
+      "stock": 8,
+      "minimo": 4,
+      "costo": 35,
+      "nombreEn": "Cheesecake",
+      "categoriaEn": "Pastry"
+    },
+    {
+      "id": "p11",
+      "nombre": "Jugo natural",
+      "categoria": "Bebida",
+      "precio": 50,
+      "stock": 24,
+      "minimo": 8,
+      "costo": 18,
+      "nombreEn": "Fresh juice",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p12",
+      "nombre": "Té chai",
+      "categoria": "Bebida",
+      "precio": 48,
+      "stock": 0,
+      "minimo": 6,
+      "costo": 15,
+      "nombreEn": "Chai tea",
+      "categoriaEn": "Drink"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "e1",
+      "nombre": "Ana",
+      "rol": "Mesera",
+      "activo": true,
+      "salario": 9000,
+      "tipoSalario": "mensual",
+      "rolEn": "Waitress"
+    },
+    {
+      "id": "e2",
+      "nombre": "Luis",
+      "rol": "Barista",
+      "activo": true,
+      "salario": 11000,
+      "tipoSalario": "mensual",
+      "rolEn": "Barista"
+    },
+    {
+      "id": "e3",
+      "nombre": "María",
+      "rol": "Caja",
+      "activo": true,
+      "salario": 450,
+      "tipoSalario": "diario",
+      "rolEn": "Cashier"
+    }
+  ],
+  "asistencias": [
+    {
+      "empleadoId": "e1",
+      "dia": 1,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "entrada": "08:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 3,
+      "libre": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 4,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "entrada": "08:15",
+      "salida": "16:00",
+      "horas": 7.75,
+      "extras": 0,
+      "descuento": 0.25
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 10,
+      "entrada": "08:00",
+      "salida": "16:30",
+      "horas": 8,
+      "extras": 0.5,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 1,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 2,
+      "entrada": "07:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 2,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 7,
+      "libre": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 11,
+      "entrada": "07:20",
+      "salida": "15:00",
+      "horas": 7.67,
+      "extras": 0,
+      "descuento": 0.33
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 1,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 2,
+      "entrada": "09:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 6,
+      "libre": true
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 12,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    }
+  ],
+  "gastosEmpleado": [
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "descripcion": "Adelanto de salario",
+      "monto": 800
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "descripcion": "Uniforme",
+      "monto": 180
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "descripcion": "Adelanto de salario",
+      "monto": 1200
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "descripcion": "Almuerzo",
+      "monto": 150
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "descripcion": "Adelanto de salario",
+      "monto": 400
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "descripcion": "Transporte",
+      "monto": 80
+    }
+  ],
+  "cupones": [
+    {
+      "codigo": "MESA10",
+      "tipo": "porcentaje",
+      "valor": 10,
+      "usado": false
+    }
+  ],
+  "ordenes": [
+    {
+      "id": "o1",
+      "mesaId": 1,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i1",
+          "nombre": "Capuchino",
+          "precio": 65,
+          "qty": 2,
+          "note": "",
+          "delivered": false
+        },
+        {
+          "id": "i2",
+          "nombre": "Croissant",
+          "precio": 55,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "mesaId": 3,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i3",
+          "nombre": "Desayuno típico",
+          "precio": 120,
+          "qty": 1,
+          "note": "Sin cebolla",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "mesaId": 8,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i4",
+          "nombre": "Latte",
+          "precio": 70,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "mesaId": 5,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i5",
+          "nombre": "Cheesecake",
+          "precio": 90,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        },
+        {
+          "id": "i6",
+          "nombre": "Café americano",
+          "precio": 45,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    }
+  ],
+  "ventas": [
+    {
+      "id": "v1",
+      "mesa": 2,
+      "total": 130,
+      "metodo": "Efectivo",
+      "desc": "Capuchino, Croissant",
+      "items": [
+        {
+          "nombre": "Capuchino",
+          "precio": 65,
+          "qty": 1
+        },
+        {
+          "nombre": "Croissant",
+          "precio": 55,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "mesa": 4,
+      "total": 120,
+      "metodo": "Tarjeta",
+      "desc": "Desayuno típico",
+      "items": [
+        {
+          "nombre": "Desayuno típico",
+          "precio": 120,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "dias": 1,
+      "mesa": 1,
+      "total": 185,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Latte",
+          "precio": 70,
+          "qty": 1
+        },
+        {
+          "nombre": "Brownie",
+          "precio": 60,
+          "qty": 1
+        },
+        {
+          "nombre": "Café americano",
+          "precio": 45,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "dias": 3,
+      "mesa": 6,
+      "total": 160,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Omelette",
+          "precio": 95,
+          "qty": 1
+        },
+        {
+          "nombre": "Capuchino",
+          "precio": 65,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "dias": 6,
+      "mesa": 3,
+      "total": 180,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Cheesecake",
+          "precio": 90,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "dias": 9,
+      "mesa": 5,
+      "total": 215,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Desayuno típico",
+          "precio": 120,
+          "qty": 1
+        },
+        {
+          "nombre": "Jugo natural",
+          "precio": 50,
+          "qty": 1
+        },
+        {
+          "nombre": "Café americano",
+          "precio": 45,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "dias": 12,
+      "mesa": 2,
+      "total": 70,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Latte",
+          "precio": 70,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "dias": 16,
+      "mesa": 7,
+      "total": 205,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Tostadas con huevo",
+          "precio": 85,
+          "qty": 1
+        },
+        {
+          "nombre": "Capuchino",
+          "precio": 65,
+          "qty": 1
+        },
+        {
+          "nombre": "Croissant",
+          "precio": 55,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "dias": 20,
+      "mesa": 4,
+      "total": 150,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Brownie",
+          "precio": 60,
+          "qty": 1
+        },
+        {
+          "nombre": "Cheesecake",
+          "precio": 90,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "dias": 24,
+      "mesa": 1,
+      "total": 240,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Desayuno típico",
+          "precio": 120,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "dias": 28,
+      "mesa": 3,
+      "total": 65,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Capuchino",
+          "precio": 65,
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "caja": {
+    "open": true,
+    "opening": 800
+  },
+  "categoriasEn": [
+    "Coffee",
+    "Breakfast",
+    "Pastry",
+    "Drink"
+  ]
+}

@@ -12,7 +12,10 @@
     "licenses": "Plans",
     "success": "Success stories",
     "contact": "Buy",
-    "langSwitch": "ES"
+    "langSwitch": "ES",
+    "systems": "Systems",
+    "systemsGeneral": "General",
+    "systemsNicaragua": "Nicaragua"
   },
   "hero": {
     "headlinePrefix": "System for your",
@@ -84,7 +87,7 @@
       "id": "mi-inventario",
       "name": "Mi Inventario",
       "tagline": "Full control of your stock",
-      "description": "Manage products, stock in/out, and low-stock alerts. Perfect for shops, warehouses, and stores.",
+      "description": "Manage products, lots, expiration dates, wholesale prices, stock in/out and low-stock alerts. Perfect for shops, warehouses and stores.",
       "logo": "/logos/mi-inventario-pro.png",
       "logoAlt": "Mi Inventario logo — inventory management software",
       "accent": "emerald",
@@ -93,7 +96,7 @@
         {
           "id": "saas",
           "name": "Monthly payment",
-          "price": "$20",
+          "price": "$35",
           "period": "USD / month",
           "popular": true,
           "features": [

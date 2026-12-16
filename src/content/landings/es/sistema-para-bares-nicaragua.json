@@ -1,0 +1,62 @@
+{
+  "slug": "sistema-para-bares-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para bares en Nicaragua | Resoria",
+    "description": "Sistema para bares en Nicaragua. Mesas abiertas, rondas a la barra e instalación en tu local."
+  },
+  "title": "Sistema para bares en Nicaragua",
+  "lede": "Para bares en Nicaragua que cobran por ronda y dejan la mesa abierta hasta el final. Easy Restaurant se instala en el local; el acompañamiento sigue por WhatsApp.",
+  "pains": [
+    {
+      "title": "¿Tu bar no está en una ciudad con video?",
+      "text": "No hace falta un caso filmado del mismo rubro para dejarlo cobrando."
+    },
+    {
+      "title": "¿Varias mesas abiertas al cierre?",
+      "text": "Sin un listado en el sistema, alguna cuenta se queda sin cobrar."
+    },
+    {
+      "title": "¿La barra y el salón no se entienden?",
+      "text": "La comanda tiene que llegar a pantalla, no solo de viva voz."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Instalan en mi ciudad?",
+      "a": "Sí. Coordinamos la visita o el arranque remoto y el soporte por WhatsApp."
+    },
+    {
+      "q": "¿Puedo dejar la mesa abierta toda la noche?",
+      "a": "Sí. Sumas rondas y cobras cuando el cliente cierra."
+    },
+    {
+      "q": "¿Es distinto al sistema de restaurante?",
+      "a": "Es Easy Restaurant. Esta página habla del cobro de bar, no de un menú de almuerzo."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-bar",
+      "label": "Sistema para bar"
+    }
+  ],
+  "alternateSlug": "software-for-bars-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi bar en Nicaragua",
+  "demo": {
+    "href": "demos/easy-restaurant/bar.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa del bar y cobra tragos o cervezas en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

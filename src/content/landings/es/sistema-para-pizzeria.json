@@ -1,0 +1,74 @@
+{
+  "slug": "sistema-para-pizzeria",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para pizzería | Resoria",
+    "description": "Sistema para pizzería. Tamaño, extras y si la pizza es de mesa o para llevar, en la misma comanda."
+  },
+  "title": "Sistema para pizzería",
+  "lede": "Una pizzería mezcla mesa y para llevar. Easy Restaurant anota el tamaño, lo que va encima y si esa orden se come ahí o sale en caja.",
+  "pains": [
+    {
+      "title": "¿El tamaño o el extra se pierde?",
+      "text": "Mitad y mitad o un ingrediente de más no cabe bien en un papel mojado."
+    },
+    {
+      "title": "¿Para llevar y mesa se cruzan?",
+      "text": "La pizza que espera en caja no es la misma que la de la mesa 4."
+    },
+    {
+      "title": "¿La cocina no sabe cuál sale primero?",
+      "text": "Sin orden en pantalla, sale la que gritaron último."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo anotar tamaño y extras?",
+      "a": "Sí. La comanda lleva el detalle que cocina tiene que ver."
+    },
+    {
+      "q": "¿Separo para llevar de la mesa?",
+      "a": "Sí. Cada orden queda marcada con su destino."
+    },
+    {
+      "q": "¿Cocina ve cuál sigue?",
+      "a": "Sí. La pantalla muestra la cola, no un montón de papeles."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-pizzerias-nicaragua",
+      "label": "Sistema para pizzerías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    },
+    {
+      "slug": "sistema-para-bar",
+      "label": "Sistema para bar"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    }
+  ],
+  "alternateSlug": "software-for-pizzeria",
+  "whatsappText": "Hola, quiero un sistema para mi pizzería",
+  "demo": {
+    "href": "demos/easy-restaurant/pizzeria.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Pide una pizza y cobra la mesa en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

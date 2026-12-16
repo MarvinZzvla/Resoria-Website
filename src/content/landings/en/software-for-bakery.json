@@ -1,0 +1,74 @@
+{
+  "slug": "software-for-bakery",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for a bakery | Resoria",
+    "description": "Bakery software. Pieces, dozens, and a table check, in the same shift."
+  },
+  "title": "Software for a bakery",
+  "lede": "A bakery sells by the piece at dawn and sometimes has tables for coffee. Easy Restaurant rings the bread at the counter and opens a separate check if someone sits down.",
+  "pains": [
+    {
+      "title": "Are a single piece and a dozen written the same way?",
+      "text": "Charging loose bread from memory leaves small gaps that add up by noon."
+    },
+    {
+      "title": "Does the table mix with the counter?",
+      "text": "A seated breakfast is not the same ticket as bread to go."
+    },
+    {
+      "title": "Do you notice what ran out mid-morning?",
+      "text": "Without a record, you restock by eye after the case is empty."
+    }
+  ],
+  "proofTitle": "Easy Restaurant tour",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I charge by the piece?",
+      "a": "Yes. Each bread or portion has a price and lands in the register."
+    },
+    {
+      "q": "What if I also serve tables?",
+      "a": "The table stays open. The counter keeps charging on its own."
+    },
+    {
+      "q": "Can I see the morning sales?",
+      "a": "The day sits in the close, not in a bread notebook."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-bakeries-nicaragua",
+      "label": "Software for bakeries in Nicaragua"
+    },
+    {
+      "slug": "software-for-cafe",
+      "label": "Software for a cafe"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    }
+  ],
+  "alternateSlug": "sistema-para-panaderia",
+  "whatsappText": "Hi, I want a system for my bakery",
+  "demo": {
+    "href": "demos/easy-restaurant/panaderia.html",
+    "label": "Try it yourself",
+    "text": "Charge bread or pastry in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "sistema-para-supermercado",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para supermercado | Resoria",
+    "description": "Sistema para supermercado. Varias cajas, código de barras y existencia compartida."
+  },
+  "title": "Sistema para supermercado",
+  "lede": "Un supermercado no se lleva como una pulpería de un mostrador. Mi Inventario cobra con código, baja la existencia y deja ver qué hay que reponer en pasillo, no solo lo que se acabó en una caja.",
+  "pains": [
+    {
+      "title": "¿Dos cajas venden el mismo producto?",
+      "text": "Si cada quien anota aparte, el stock se duplica o desaparece."
+    },
+    {
+      "title": "¿El pasillo se vacía y compras tarde?",
+      "text": "Sin alerta, el hueco se ve cuando el cliente ya dio la vuelta."
+    },
+    {
+      "title": "¿El precio de góndola y el de caja no son el mismo?",
+      "text": "La diferencia se discute en el pasillo, con la fila mirando."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Aguanta muchos productos?",
+      "a": "Sí. Cada uno tiene código, precios y cantidad."
+    },
+    {
+      "q": "¿Varias personas pueden cobrar?",
+      "a": "Sí. La venta queda en el sistema y la existencia es la misma."
+    },
+    {
+      "q": "¿Hay precio de mayoreo además del de sala?",
+      "a": "Sí, en el producto que lo necesite."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-supermercados-nicaragua",
+      "label": "Sistema para supermercados en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-bodega",
+      "label": "Sistema para bodega"
+    },
+    {
+      "slug": "sistema-para-abarroteria",
+      "label": "Sistema para abarrotería"
+    }
+  ],
+  "alternateSlug": "software-for-supermarket",
+  "whatsappText": "Hola, quiero un sistema para mi supermercado",
+  "demo": {
+    "href": "demos/mi-inventario/supermercado.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra en caja como en el supermercado. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

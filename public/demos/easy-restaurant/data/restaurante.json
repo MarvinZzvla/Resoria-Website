@@ -1,0 +1,717 @@
+{
+  "mesas": [
+    {
+      "id": 1,
+      "number": 1,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    }
+  ],
+  "joined": {
+    "8": 3
+  },
+  "billing": [
+    5
+  ],
+  "categorias": [
+    "Entrada",
+    "Plato",
+    "Bebida",
+    "Postre"
+  ],
+  "productos": [
+    {
+      "id": "p1",
+      "nombre": "Nachos",
+      "categoria": "Entrada",
+      "precio": 180,
+      "stock": 24,
+      "minimo": 8,
+      "costo": 70,
+      "nombreEn": "Nachos",
+      "categoriaEn": "Starter"
+    },
+    {
+      "id": "p2",
+      "nombre": "Sopa del día",
+      "categoria": "Entrada",
+      "precio": 120,
+      "stock": 14,
+      "minimo": 6,
+      "costo": 40,
+      "nombreEn": "Soup of the day",
+      "categoriaEn": "Starter"
+    },
+    {
+      "id": "p3",
+      "nombre": "Pollo a la plancha",
+      "categoria": "Plato",
+      "precio": 280,
+      "stock": 18,
+      "minimo": 6,
+      "costo": 110,
+      "nombreEn": "Grilled chicken",
+      "categoriaEn": "Main"
+    },
+    {
+      "id": "p4",
+      "nombre": "Carne asada",
+      "categoria": "Plato",
+      "precio": 340,
+      "stock": 9,
+      "minimo": 5,
+      "costo": 160,
+      "nombreEn": "Grilled steak",
+      "categoriaEn": "Main"
+    },
+    {
+      "id": "p5",
+      "nombre": "Pescado frito",
+      "categoria": "Plato",
+      "precio": 320,
+      "stock": 4,
+      "minimo": 6,
+      "costo": 140,
+      "nombreEn": "Fried fish",
+      "categoriaEn": "Main"
+    },
+    {
+      "id": "p6",
+      "nombre": "Casado",
+      "categoria": "Plato",
+      "precio": 220,
+      "stock": 30,
+      "minimo": 10,
+      "costo": 80,
+      "nombreEn": "Casado plate",
+      "categoriaEn": "Main"
+    },
+    {
+      "id": "p7",
+      "nombre": "Refresco",
+      "categoria": "Bebida",
+      "precio": 40,
+      "stock": 48,
+      "minimo": 12,
+      "costo": 12,
+      "nombreEn": "Soft drink",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p8",
+      "nombre": "Agua",
+      "categoria": "Bebida",
+      "precio": 25,
+      "stock": 60,
+      "minimo": 12,
+      "costo": 8,
+      "nombreEn": "Water",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p9",
+      "nombre": "Cerveza",
+      "categoria": "Bebida",
+      "precio": 60,
+      "stock": 20,
+      "minimo": 8,
+      "costo": 28,
+      "nombreEn": "Beer",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p10",
+      "nombre": "Tres leches",
+      "categoria": "Postre",
+      "precio": 90,
+      "stock": 11,
+      "minimo": 4,
+      "costo": 35,
+      "nombreEn": "Tres leches",
+      "categoriaEn": "Dessert"
+    },
+    {
+      "id": "p11",
+      "nombre": "Flan",
+      "categoria": "Postre",
+      "precio": 80,
+      "stock": 3,
+      "minimo": 6,
+      "costo": 30,
+      "nombreEn": "Flan",
+      "categoriaEn": "Dessert"
+    },
+    {
+      "id": "p12",
+      "nombre": "Café",
+      "categoria": "Bebida",
+      "precio": 35,
+      "stock": 0,
+      "minimo": 8,
+      "costo": 10,
+      "nombreEn": "Coffee",
+      "categoriaEn": "Drink"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "e1",
+      "nombre": "Ana",
+      "rol": "Mesera",
+      "activo": true,
+      "salario": 9000,
+      "tipoSalario": "mensual",
+      "rolEn": "Waitress"
+    },
+    {
+      "id": "e2",
+      "nombre": "Luis",
+      "rol": "Cocina",
+      "activo": true,
+      "salario": 11000,
+      "tipoSalario": "mensual",
+      "rolEn": "Kitchen"
+    },
+    {
+      "id": "e3",
+      "nombre": "María",
+      "rol": "Caja",
+      "activo": true,
+      "salario": 450,
+      "tipoSalario": "diario",
+      "rolEn": "Cashier"
+    }
+  ],
+  "asistencias": [
+    {
+      "empleadoId": "e1",
+      "dia": 1,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "entrada": "08:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 3,
+      "libre": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 4,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "entrada": "08:15",
+      "salida": "16:00",
+      "horas": 7.75,
+      "extras": 0,
+      "descuento": 0.25
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 10,
+      "entrada": "08:00",
+      "salida": "16:30",
+      "horas": 8,
+      "extras": 0.5,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 1,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 2,
+      "entrada": "07:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 2,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 7,
+      "libre": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 11,
+      "entrada": "07:20",
+      "salida": "15:00",
+      "horas": 7.67,
+      "extras": 0,
+      "descuento": 0.33
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 1,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 2,
+      "entrada": "09:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 6,
+      "libre": true
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 12,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    }
+  ],
+  "gastosEmpleado": [
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "descripcion": "Adelanto de salario",
+      "monto": 800
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "descripcion": "Uniforme",
+      "monto": 180
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "descripcion": "Adelanto de salario",
+      "monto": 1200
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "descripcion": "Almuerzo",
+      "monto": 150
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "descripcion": "Adelanto de salario",
+      "monto": 400
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "descripcion": "Transporte",
+      "monto": 80
+    }
+  ],
+  "cupones": [
+    {
+      "codigo": "MESA10",
+      "tipo": "porcentaje",
+      "valor": 10,
+      "usado": false
+    }
+  ],
+  "ordenes": [
+    {
+      "id": "o1",
+      "mesaId": 1,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i1",
+          "nombre": "Casado",
+          "precio": 220,
+          "qty": 2,
+          "note": "",
+          "delivered": false
+        },
+        {
+          "id": "i2",
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "mesaId": 3,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i3",
+          "nombre": "Carne asada",
+          "precio": 340,
+          "qty": 1,
+          "note": "Término medio",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "mesaId": 8,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i4",
+          "nombre": "Cerveza",
+          "precio": 60,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "mesaId": 5,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i5",
+          "nombre": "Pescado frito",
+          "precio": 320,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        },
+        {
+          "id": "i6",
+          "nombre": "Agua",
+          "precio": 25,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    }
+  ],
+  "ventas": [
+    {
+      "id": "v1",
+      "mesa": 2,
+      "total": 360,
+      "metodo": "Efectivo",
+      "desc": "Pollo a la plancha, Refresco",
+      "items": [
+        {
+          "nombre": "Pollo a la plancha",
+          "precio": 280,
+          "qty": 1
+        },
+        {
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "mesa": 4,
+      "total": 220,
+      "metodo": "Tarjeta",
+      "desc": "Casado",
+      "items": [
+        {
+          "nombre": "Casado",
+          "precio": 220,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "dias": 1,
+      "mesa": 1,
+      "total": 520,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Casado",
+          "precio": 220,
+          "qty": 2
+        },
+        {
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "dias": 3,
+      "mesa": 6,
+      "total": 400,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Carne asada",
+          "precio": 340,
+          "qty": 1
+        },
+        {
+          "nombre": "Cerveza",
+          "precio": 60,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "dias": 6,
+      "mesa": 3,
+      "total": 640,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Pescado frito",
+          "precio": 320,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "dias": 9,
+      "mesa": 5,
+      "total": 450,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Nachos",
+          "precio": 180,
+          "qty": 1
+        },
+        {
+          "nombre": "Casado",
+          "precio": 220,
+          "qty": 1
+        },
+        {
+          "nombre": "Agua",
+          "precio": 25,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "dias": 12,
+      "mesa": 2,
+      "total": 280,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Pollo a la plancha",
+          "precio": 280,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "dias": 16,
+      "mesa": 7,
+      "total": 560,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Carne asada",
+          "precio": 340,
+          "qty": 1
+        },
+        {
+          "nombre": "Casado",
+          "precio": 220,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "dias": 20,
+      "mesa": 4,
+      "total": 205,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Tres leches",
+          "precio": 90,
+          "qty": 1
+        },
+        {
+          "nombre": "Flan",
+          "precio": 80,
+          "qty": 1
+        },
+        {
+          "nombre": "Café",
+          "precio": 35,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "dias": 24,
+      "mesa": 1,
+      "total": 720,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Pollo a la plancha",
+          "precio": 280,
+          "qty": 2
+        },
+        {
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 4
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "dias": 28,
+      "mesa": 3,
+      "total": 340,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Carne asada",
+          "precio": 340,
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "caja": {
+    "open": true,
+    "opening": 800
+  },
+  "categoriasEn": [
+    "Starter",
+    "Main",
+    "Drink",
+    "Dessert"
+  ]
+}

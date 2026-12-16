@@ -1,0 +1,62 @@
+{
+  "slug": "sistema-para-pizzerias-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para pizzerías en Nicaragua | Resoria",
+    "description": "Sistema para pizzerías en Nicaragua. Mesa o para llevar, tamaño y extras en la comanda."
+  },
+  "title": "Sistema para pizzerías en Nicaragua",
+  "lede": "Si tu pizzería está en Nicaragua, Easy Restaurant anota tamaño, extras y si la orden es de mesa o para llevar. Lo instalamos en el local y el soporte sigue por WhatsApp.",
+  "pains": [
+    {
+      "title": "¿Mesa y para llevar se cruzan en hora pico?",
+      "text": "Sin marcar el destino, cocina saca primero lo que gritaron más fuerte."
+    },
+    {
+      "title": "¿El extra se pierde en el papel?",
+      "text": "Mitad y mitad o un queso de más no sobrevive a una comanda mojada."
+    },
+    {
+      "title": "¿Quieres instalación en tu ciudad?",
+      "text": "Coordinamos por WhatsApp sin importar el departamento."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Lo dejan funcionando en mi pizzería?",
+      "a": "Sí. Instalamos y te acompañamos por WhatsApp."
+    },
+    {
+      "q": "¿Puedo marcar para llevar aparte de la mesa?",
+      "a": "Sí. Cada orden lleva su destino."
+    },
+    {
+      "q": "¿Hay un video de pizzería?",
+      "a": "Todavía no. Por eso aquí solo mostramos el recorrido del sistema, no un local de otro rubro."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-pizzeria",
+      "label": "Sistema para pizzería"
+    }
+  ],
+  "alternateSlug": "software-for-pizzerias-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi pizzería en Nicaragua",
+  "demo": {
+    "href": "demos/easy-restaurant/pizzeria.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Pide una pizza y cobra la mesa en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "rubro": "bodega",
+  "productos": [
+    {
+      "id": "w1",
+      "nombre": "Arroz saco 100 lb",
+      "codigo": "ARR-100",
+      "categoria": "Grano",
+      "cantidad": 40,
+      "precioCompra": 1100,
+      "precioVenta": 1450,
+      "icon": "grano",
+      "nombreEn": "Rice sack 100 lb",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "w2",
+      "nombre": "Frijol saco",
+      "codigo": "FRI-S",
+      "categoria": "Grano",
+      "cantidad": 24,
+      "precioCompra": 1400,
+      "precioVenta": 1750,
+      "icon": "grano",
+      "nombreEn": "Bean sack",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "w3",
+      "nombre": "Azúcar saco",
+      "codigo": "AZU-S",
+      "categoria": "Grano",
+      "cantidad": 30,
+      "precioCompra": 900,
+      "precioVenta": 1150,
+      "icon": "grano",
+      "nombreEn": "Sugar sack",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "w4",
+      "nombre": "Aceite caja 12",
+      "codigo": "ACE-12",
+      "categoria": "Abarrote",
+      "cantidad": 18,
+      "precioCompra": 620,
+      "precioVenta": 780,
+      "icon": "caja",
+      "nombreEn": "Oil case of 12",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "w5",
+      "nombre": "Harina saco",
+      "codigo": "HAR-S",
+      "categoria": "Abarrote",
+      "cantidad": 16,
+      "precioCompra": 700,
+      "precioVenta": 880,
+      "icon": "bolsa",
+      "nombreEn": "Flour sack",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "w6",
+      "nombre": "Jabón bulto",
+      "codigo": "JAB-B",
+      "categoria": "Limpieza",
+      "cantidad": 20,
+      "precioCompra": 480,
+      "precioVenta": 620,
+      "icon": "jabon",
+      "nombreEn": "Soap bundle",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "w7",
+      "nombre": "Detergente caja",
+      "codigo": "DET-C",
+      "categoria": "Limpieza",
+      "cantidad": 14,
+      "precioCompra": 520,
+      "precioVenta": 680,
+      "icon": "caja",
+      "nombreEn": "Detergent case",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "w8",
+      "nombre": "Pasta caja",
+      "codigo": "PAS-C",
+      "categoria": "Abarrote",
+      "cantidad": 22,
+      "precioCompra": 360,
+      "precioVenta": 460,
+      "icon": "caja",
+      "nombreEn": "Pasta case",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "w9",
+      "nombre": "Sal saco",
+      "codigo": "SAL-S",
+      "categoria": "Abarrote",
+      "cantidad": 18,
+      "precioCompra": 280,
+      "precioVenta": 360,
+      "icon": "bolsa",
+      "nombreEn": "Salt sack",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "w10",
+      "nombre": "Café saco",
+      "codigo": "CAF-S",
+      "categoria": "Abarrote",
+      "cantidad": 10,
+      "precioCompra": 1800,
+      "precioVenta": 2300,
+      "icon": "bolsa",
+      "nombreEn": "Coffee sack",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "w11",
+      "nombre": "Leche caja 24",
+      "codigo": "LEC-24",
+      "categoria": "Abarrote",
+      "cantidad": 12,
+      "precioCompra": 900,
+      "precioVenta": 1150,
+      "icon": "caja",
+      "nombreEn": "Milk case of 24",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "w12",
+      "nombre": "Galleta caja",
+      "codigo": "GAL-C",
+      "categoria": "Abarrote",
+      "cantidad": 20,
+      "precioCompra": 320,
+      "precioVenta": 420,
+      "icon": "caja",
+      "nombreEn": "Cookie case",
+      "categoriaEn": "Groceries"
+    }
+  ]
+}

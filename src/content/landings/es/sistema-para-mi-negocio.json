@@ -1,0 +1,140 @@
+{
+  "slug": "sistema-para-mi-negocio",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para mi negocio | Resoria",
+    "description": "Sistema para tu negocio: Easy Restaurant si cobras mesas, Mi Inventario si vendes productos."
+  },
+  "title": "Sistema para mi negocio",
+  "lede": "Si todavía no sabes cuál sistema te toca, aquí están las dos vías. Una cobra lo que se sirve en mesa. La otra cobra el producto y baja la existencia.",
+  "pains": [
+    {
+      "title": "¿Comida y tienda no se administran igual?",
+      "text": "La mesa acumula un consumo. El estante descuenta una pieza."
+    },
+    {
+      "title": "¿Quieres ver precios de las dos antes de escribir?",
+      "text": "Cada sistema tiene pago mensual y pago único."
+    },
+    {
+      "title": "¿Quieres casos, no un demo vacío?",
+      "text": "En esta página están los videos de restaurantes y de negocios que ya usan Mi Inventario."
+    }
+  ],
+  "proofTitle": "Negocios que ya lo usan",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    },
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, en La Concepción.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, en Juigalpa.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3O_uIsx7nGU",
+      "title": "Barbershop Benthi",
+      "caption": "Barbershop Benthi, barbería en Masaya.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "t6ayRz5tLOY",
+      "title": "Distribuidora Krizar",
+      "caption": "Distribuidora Krizar, en Managua.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "2zifDAwHaIQ",
+      "title": "Distribuidora Cristal",
+      "caption": "Distribuidora Cristal, en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, tienda de ropa en Boaco.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "oEGwoQrp6fo",
+      "title": "Maquillarte Cardova",
+      "caption": "Maquillarte Cardova, tienda de maquillaje en Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuál elijo si tengo restaurante?",
+      "a": "Easy Restaurant. Mesas, cocina y caja."
+    },
+    {
+      "q": "¿Y si vendo productos?",
+      "a": "Mi Inventario. Precio, existencia y factura de la venta en el local."
+    },
+    {
+      "q": "¿Puedo escribir sin haber elegido?",
+      "a": "Sí. Cuéntanos qué vendes y te decimos cuál corresponde."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-mi-negocio-nicaragua",
+      "label": "Sistema para mi negocio en Nicaragua"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    },
+    {
+      "slug": "sistema-para-pulperia",
+      "label": "Sistema para pulpería"
+    }
+  ],
+  "alternateSlug": "software-for-my-business",
+  "whatsappText": "Hola, quiero un sistema para mi negocio",
+  "choices": [
+    {
+      "productId": "easy-restaurant",
+      "title": "Easy Restaurant",
+      "text": "Para quien cobra mesas: restaurante, cafetería, bar, pizzería o panadería. La cuenta del consumo se arma y se imprime."
+    },
+    {
+      "productId": "mi-inventario",
+      "title": "Mi Inventario",
+      "text": "Para quien cobra productos: pulpería, abarrotería, farmacia, ferretería o tienda. La venta baja el stock y sale la factura del local."
+    }
+  ],
+  "demo": {
+    "href": "demos/mi-inventario/negocio.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una venta en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

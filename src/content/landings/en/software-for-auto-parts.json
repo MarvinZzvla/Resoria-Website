@@ -1,0 +1,63 @@
+{
+  "slug": "software-for-auto-parts",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for auto parts | Resoria",
+    "description": "Auto-parts software. Each part with a code, a quantity, and a price at the counter."
+  },
+  "title": "Software for auto parts",
+  "lede": "An auto-parts shop loses the sale when nobody knows if that part is there. Mi Inventario stores the code, the quantity, and the price so the counter can answer without opening boxes.",
+  "pains": [
+    {
+      "title": "Is the part in stock and nobody can find it?",
+      "text": "The customer leaves while you search the shelf."
+    },
+    {
+      "title": "Do two similar codes get confused?",
+      "text": "You charge one part and hand over another."
+    },
+    {
+      "title": "Do you reorder the part you remember, not the one that sold?",
+      "text": "What actually left never makes the next order."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Does each part get its own code?",
+      "a": "Yes. Code, quantity, and prices sit on the item."
+    },
+    {
+      "q": "Can I keep a shop price and a counter price?",
+      "a": "Yes. Wholesale and counter can live on the same product."
+    },
+    {
+      "q": "Does the sale lower that part?",
+      "a": "Yes. Charging it drops the quantity on that code."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-auto-parts-nicaragua",
+      "label": "Software for auto parts in Nicaragua"
+    },
+    {
+      "slug": "software-for-hardware-store",
+      "label": "Software for a hardware store"
+    },
+    {
+      "slug": "software-for-distributor",
+      "label": "Software for a distributor"
+    }
+  ],
+  "alternateSlug": "sistema-para-repuestos",
+  "whatsappText": "Hi, I want a system for my auto parts shop",
+  "demo": {
+    "href": "demos/mi-inventario/repuestos.html",
+    "label": "Try it yourself",
+    "text": "Find a part and charge it in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

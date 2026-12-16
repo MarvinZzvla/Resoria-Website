@@ -1,0 +1,149 @@
+{
+  "rubro": "distribuidora",
+  "productos": [
+    {
+      "id": "d1",
+      "nombre": "Arroz saco 100 lb",
+      "codigo": "ARR-100",
+      "categoria": "Grano",
+      "cantidad": 50,
+      "precioCompra": 1100,
+      "precioVenta": 1400,
+      "icon": "grano",
+      "nombreEn": "Rice sack 100 lb",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "d2",
+      "nombre": "Aceite caja 12",
+      "codigo": "ACE-12",
+      "categoria": "Abarrote",
+      "cantidad": 24,
+      "precioCompra": 600,
+      "precioVenta": 760,
+      "icon": "caja",
+      "nombreEn": "Oil case of 12",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "d3",
+      "nombre": "Gaseosa caja 24",
+      "codigo": "GAS-24",
+      "categoria": "Bebida",
+      "cantidad": 30,
+      "precioCompra": 280,
+      "precioVenta": 380,
+      "icon": "caja",
+      "nombreEn": "Soda case of 24",
+      "categoriaEn": "Drinks"
+    },
+    {
+      "id": "d4",
+      "nombre": "Agua caja 12",
+      "codigo": "AGU-12",
+      "categoria": "Bebida",
+      "cantidad": 28,
+      "precioCompra": 140,
+      "precioVenta": 190,
+      "icon": "caja",
+      "nombreEn": "Water case of 12",
+      "categoriaEn": "Drinks"
+    },
+    {
+      "id": "d5",
+      "nombre": "Jabón bulto",
+      "codigo": "JAB-B",
+      "categoria": "Limpieza",
+      "cantidad": 20,
+      "precioCompra": 460,
+      "precioVenta": 600,
+      "icon": "jabon",
+      "nombreEn": "Soap bundle",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "d6",
+      "nombre": "Leche caja 24",
+      "codigo": "LEC-24",
+      "categoria": "Abarrote",
+      "cantidad": 16,
+      "precioCompra": 880,
+      "precioVenta": 1100,
+      "icon": "caja",
+      "nombreEn": "Milk case of 24",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "d7",
+      "nombre": "Galleta caja",
+      "codigo": "GAL-C",
+      "categoria": "Abarrote",
+      "cantidad": 22,
+      "precioCompra": 300,
+      "precioVenta": 400,
+      "icon": "caja",
+      "nombreEn": "Cookie case",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "d8",
+      "nombre": "Detergente caja",
+      "codigo": "DET-C",
+      "categoria": "Limpieza",
+      "cantidad": 18,
+      "precioCompra": 500,
+      "precioVenta": 650,
+      "icon": "caja",
+      "nombreEn": "Detergent case",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "d9",
+      "nombre": "Azúcar saco",
+      "codigo": "AZU-S",
+      "categoria": "Grano",
+      "cantidad": 20,
+      "precioCompra": 880,
+      "precioVenta": 1120,
+      "icon": "grano",
+      "nombreEn": "Sugar sack",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "d10",
+      "nombre": "Atún caja 48",
+      "codigo": "ATU-48",
+      "categoria": "Abarrote",
+      "cantidad": 12,
+      "precioCompra": 1100,
+      "precioVenta": 1400,
+      "icon": "lata",
+      "nombreEn": "Tuna case of 48",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "d11",
+      "nombre": "Frijol saco",
+      "codigo": "FRI-S",
+      "categoria": "Grano",
+      "cantidad": 16,
+      "precioCompra": 1350,
+      "precioVenta": 1680,
+      "icon": "grano",
+      "nombreEn": "Bean sack",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "d12",
+      "nombre": "Papel higiénico caja",
+      "codigo": "PAP-C",
+      "categoria": "Limpieza",
+      "cantidad": 14,
+      "precioCompra": 420,
+      "precioVenta": 560,
+      "icon": "caja",
+      "nombreEn": "Toilet paper case",
+      "categoriaEn": "Cleaning"
+    }
+  ]
+}

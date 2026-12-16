@@ -2,7 +2,7 @@
   "slug": "easy-restaurant",
   "seo": {
     "title": "Easy Restaurant — Software para restaurantes | Resoria",
-    "description": "Conoce Easy Restaurant: gestión de mesas, pedidos, cocina y caja. Capturas, tutoriales y casos de éxito."
+    "description": "Conoce Easy Restaurant: gestión de mesas, pedidos, cocina y caja. Demo, tutoriales y casos de éxito."
   },
   "heroGif": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJyNWZ4MnU1bjZ3ZDRzcnNtYzE0M3FqMWRnZmdkcGM1ZG1vd21udCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wRLi2I7Hgyds1YaEkA/giphy.gif",
   "backLabel": "Volver a productos",
@@ -61,58 +61,33 @@
     ]
   },
   "howItWorks": {
-    "title": "¿Cómo funciona?",
+    "title": "Cómo funciona",
     "steps": [
       {
-        "title": "1. Toma el pedido",
-        "description": "El mesero registra la orden desde tablet o PC. Se envía al instante a cocina y barra.",
-        "image": "https://images.unsplash.com/photo-1556740758-90de374c12d4?w=600&auto=format&fit=crop",
-        "imageAlt": "Mesero tomando un pedido con tablet en restaurante"
+        "title": "Tomas el pedido",
+        "description": "Desde la tablet o la computadora. Queda guardado con la mesa y se envía al instante a cocina y barra."
       },
       {
-        "title": "2. Cocina en tiempo real",
-        "description": "La cocina ve los pedidos en pantalla, prioriza platos y marca cuando están listos.",
-        "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&auto=format&fit=crop",
-        "imageAlt": "Cocina de restaurante preparando pedidos en tiempo real"
+        "title": "Cocina lo ve",
+        "description": "La pantalla muestra qué sigue. Priorizan platos y marcan cuando están listos."
       },
       {
-        "title": "3. Cobra y cierra",
-        "description": "Genera la cuenta, divide pagos, imprime ticket y actualiza el inventario básico del día.",
-        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&auto=format&fit=crop",
-        "imageAlt": "Cobro en terminal punto de venta"
-      },
-      {
-        "title": "4. Reportes al cierre",
-        "description": "Consulta ventas del día, productos más vendidos y rendimiento por turno.",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop",
-        "imageAlt": "Pantalla con reportes y métricas de ventas"
+        "title": "Cobras y cierras",
+        "description": "Generas la cuenta, divides pagos e imprimes el ticket. Al final del día ves las ventas."
       }
     ]
+  },
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa y cobra la cuenta en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
   },
   "preview": {
     "title": "Echa un vistazo",
     "videoId": "BhGQILKiVBk",
     "videoTitle": "Un vistazo a Easy Restaurant"
-  },
-  "screenshots": {
-    "title": "Capturas de pantalla",
-    "items": [
-      {
-        "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop",
-        "alt": "Panel de control de ventas de Easy Restaurant",
-        "caption": "Panel principal con ventas del día"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop",
-        "alt": "Vista de pedidos activos en Easy Restaurant",
-        "caption": "Pedidos activos y estado de mesas"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&auto=format&fit=crop",
-        "alt": "Gestión de menú en Easy Restaurant",
-        "caption": "Menú y categorías de productos"
-      }
-    ]
   },
   "tutorials": {
     "title": "Tutoriales",

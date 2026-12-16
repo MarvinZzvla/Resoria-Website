@@ -1,0 +1,66 @@
+{
+  "slug": "sistema-para-distribuidoras-managua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para distribuidoras en Managua | Resoria",
+    "description": "Sistema para distribuidoras en Managua. Distribuidora Krizar usa Mi Inventario para salidas y stock."
+  },
+  "title": "Sistema para distribuidoras en Managua",
+  "lede": "En Managua, Distribuidora Krizar ya registra sus salidas con Mi Inventario. La carga no se queda en una hoja suelta: la venta descuenta lo que salió de bodega.",
+  "pains": [
+    {
+      "title": "¿En Managua la ruta sale temprano?",
+      "text": "Si la carga no quedó en el sistema, el regreso no cuadra."
+    },
+    {
+      "title": "¿Varias facturas tocan el mismo producto?",
+      "text": "Sin un stock único, se vende de más."
+    },
+    {
+      "title": "¿Quieres ver una distribuidora de Managua?",
+      "text": "Krizar es el video de esta página."
+    }
+  ],
+  "proofTitle": "Una distribuidora en Managua",
+  "videos": [
+    {
+      "videoId": "t6ayRz5tLOY",
+      "title": "Distribuidora Krizar",
+      "caption": "Distribuidora Krizar, en Managua.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué distribuidora de Managua lo usa?",
+      "a": "Distribuidora Krizar."
+    },
+    {
+      "q": "¿El video es de Managua?",
+      "a": "Sí. Es de Krizar."
+    },
+    {
+      "q": "¿Sirve si mi bodega es más chica?",
+      "a": "Sí. Entradas, salidas y existencia son las mismas tareas."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-distribuidora",
+      "label": "Sistema para distribuidora"
+    },
+    {
+      "slug": "sistema-para-distribuidoras-masatepe",
+      "label": "Sistema para distribuidoras en Masatepe"
+    }
+  ],
+  "alternateSlug": "software-for-distributors-managua",
+  "whatsappText": "Hola, quiero un sistema para mi distribuidora en Managua",
+  "demo": {
+    "href": "demos/mi-inventario/distribuidora.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una caja o un saco de la ruta. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

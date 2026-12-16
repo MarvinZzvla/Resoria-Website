@@ -1,0 +1,59 @@
+{
+  "slug": "software-for-beauty-salons-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for beauty salons in Nicaragua | Resoria",
+    "description": "Beauty-salon software for Nicaragua. Charge the service and deduct the product. A makeup store is a different trade."
+  },
+  "title": "Software for beauty salons in Nicaragua",
+  "lede": "For salons in Nicaragua that charge the service and the product on the shelf. Installation is arranged on WhatsApp in the city you serve.",
+  "pains": [
+    {
+      "title": "Does the product used in a service go unrecorded?",
+      "text": "It leaves the shelf and the weekly count cannot explain it."
+    },
+    {
+      "title": "Is there no salon video near you?",
+      "text": "It can still be installed. The filmed case in Boaco is a makeup store, not a salon."
+    },
+    {
+      "title": "Did the kit price change?",
+      "text": "The register has to charge today’s price."
+    }
+  ],
+  "proofTitle": "Salons in Nicaragua",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Is there a filmed salon in Nicaragua?",
+      "a": "No. In Boaco, Maquillarte Cardova is a makeup store."
+    },
+    {
+      "q": "Do you install in my city?",
+      "a": "Yes. We coordinate on WhatsApp."
+    },
+    {
+      "q": "Can I track expiration on dye?",
+      "a": "Yes. Lot and date go on the product that needs them."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-beauty-salon",
+      "label": "Software for a beauty salon"
+    },
+    {
+      "slug": "software-for-beauty-boaco",
+      "label": "Software for beauty in Boaco"
+    }
+  ],
+  "alternateSlug": "sistema-para-belleza-nicaragua",
+  "whatsappText": "Hi, I want a system for my beauty salon in Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/belleza.html",
+    "label": "Try it yourself",
+    "text": "Charge a beauty service in the browser. You get Sales, Services, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "software-for-makeup-store",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a makeup store | Resoria",
+    "description": "Makeup-store software. Foundation, lipstick, and brushes leave stock when you charge."
+  },
+  "title": "Software for a makeup store",
+  "lede": "A makeup store charges the product on the shelf, not a salon service. Mi Inventario deducts the foundation, lipstick, or brush at the sale. Maquillarte Cardova, in Boaco, already runs that way.",
+  "pains": [
+    {
+      "title": "Did the shade sell and stay on the count?",
+      "text": "You offer a lipstick or foundation that already left the shelf."
+    },
+    {
+      "title": "Are two sizes charged as one price?",
+      "text": "The mini and the full size cannot live as a single product."
+    },
+    {
+      "title": "Do you want the store, not a salon?",
+      "text": "Maquillarte Cardova is the case. The video is that makeup store in Boaco."
+    }
+  ],
+  "proofTitle": "A makeup store in Boaco",
+  "videos": [
+    {
+      "videoId": "oEGwoQrp6fo",
+      "title": "Maquillarte Cardova",
+      "caption": "Maquillarte Cardova, makeup store in Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does each product leave stock when it sells?",
+      "a": "Yes. That item’s quantity drops at the register."
+    },
+    {
+      "q": "Is there a makeup store to see?",
+      "a": "Yes. Maquillarte Cardova, in Boaco, is the example."
+    },
+    {
+      "q": "Does it fit if I also sell brushes and sponges?",
+      "a": "Yes. Tools and cosmetics share the inventory, each with its own price."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-clothing-store",
+      "label": "Software for a clothing store"
+    },
+    {
+      "slug": "software-for-beauty-salon",
+      "label": "Software for a beauty salon"
+    }
+  ],
+  "alternateSlug": "sistema-para-tienda-de-maquillaje",
+  "whatsappText": "Hi, I want a system for my makeup store",
+  "demo": {
+    "href": "demos/mi-inventario/maquillaje.html",
+    "label": "Try it yourself",
+    "text": "Charge a foundation or a lipstick in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

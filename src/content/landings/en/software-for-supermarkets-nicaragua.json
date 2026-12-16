@@ -1,0 +1,55 @@
+{
+  "slug": "software-for-supermarkets-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for supermarkets in Nicaragua | Resoria",
+    "description": "Supermarket software for Nicaragua. Several registers, barcodes, and shared stock."
+  },
+  "title": "Software for supermarkets in Nicaragua",
+  "lede": "For supermarkets in Nicaragua that need more than one cashier and one shared stock. Mi Inventario is installed with your products; WhatsApp support continues after go-live.",
+  "pains": [
+    {
+      "title": "Do two registers sell the same product?",
+      "text": "Without one stock count, quantity doubles or vanishes."
+    },
+    {
+      "title": "Does the aisle empty before you reorder?",
+      "text": "You see what is low before the customer walks past."
+    },
+    {
+      "title": "Do you want coverage in your city?",
+      "text": "We arrange installation wherever the store is."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Does it work with several people charging?",
+      "a": "Yes. The sale stays in the system and stock is shared."
+    },
+    {
+      "q": "Do you install in Nicaragua?",
+      "a": "Yes. In the supermarket you name."
+    },
+    {
+      "q": "Is there a supermarket video?",
+      "a": "Not yet. This page does not fill in with another trade’s videos."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-supermarket",
+      "label": "Software for a supermarket"
+    }
+  ],
+  "alternateSlug": "sistema-para-supermercados-nicaragua",
+  "whatsappText": "Hi, I want a system for my supermarket in Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/supermercado.html",
+    "label": "Try it yourself",
+    "text": "Charge at the supermarket register. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

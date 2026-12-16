@@ -1,0 +1,74 @@
+{
+  "slug": "sistema-para-cafeteria",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para cafetería | Resoria",
+    "description": "Sistema para cafetería. Cobras en barra, anotas la mesa de adentro y ves el cierre de la mañana."
+  },
+  "title": "Sistema para cafetería",
+  "lede": "En una cafetería el ritmo es de barra: café, repostería y alguna mesa adentro. Easy Restaurant cobra el mostrador y, si hay mesa, deja esa cuenta abierta aparte.",
+  "pains": [
+    {
+      "title": "¿La fila de la mañana no espera?",
+      "text": "Anotar en papel con gente en la barra hace más lenta la caja."
+    },
+    {
+      "title": "¿La mesa de adentro se mezcla con el mostrador?",
+      "text": "El café para llevar y la cuenta de la mesa no deberían ir en el mismo papel."
+    },
+    {
+      "title": "¿No sabes qué se vendió antes del mediodía?",
+      "text": "Sin cierre, el turno de la mañana se pierde en el del almuerzo."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Sirve si casi todo se cobra en barra?",
+      "a": "Sí. El mostrador es la venta rápida y la mesa queda aparte cuando la hay."
+    },
+    {
+      "q": "¿Puedo cargar un menú corto?",
+      "a": "Sí. Café, desayuno y lo que vendas, con su precio."
+    },
+    {
+      "q": "¿El cierre separa la mañana?",
+      "a": "Ves las ventas del día. El turno queda registrado al cobrar."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-cafeterias-nicaragua",
+      "label": "Sistema para cafeterías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    },
+    {
+      "slug": "sistema-para-panaderia",
+      "label": "Sistema para panadería"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    }
+  ],
+  "alternateSlug": "software-for-cafe",
+  "whatsappText": "Hola, quiero un sistema para mi cafetería",
+  "demo": {
+    "href": "demos/easy-restaurant/cafeteria.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un café o un desayuno en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

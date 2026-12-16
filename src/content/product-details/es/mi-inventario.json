@@ -2,7 +2,7 @@
   "slug": "mi-inventario",
   "seo": {
     "title": "Mi Inventario — Software de inventario | Resoria",
-    "description": "Conoce Mi Inventario: control de stock, alertas y reportes. Capturas, tutoriales y casos de éxito."
+    "description": "Conoce Mi Inventario: stock, lotes, vencimientos, precios de mayoreo y caja. Demo y casos de éxito."
   },
   "heroGif": "https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif",
   "backLabel": "Volver a productos",
@@ -10,7 +10,7 @@
     "title": "¿Qué es Mi Inventario?",
     "paragraphs": [
       "Mi Inventario es un sistema para controlar el stock de tu tienda, bodega, ferretería o farmacia con precisión.",
-      "Registra entradas y salidas, recibe alertas de stock bajo y genera reportes para saber qué reponer y cuándo. Funciona en local o en la nube según la modalidad que elijas."
+      "Registra entradas y salidas, lotes, fechas de vencimiento y precios de mostrador o mayoreo. Recibe alertas de stock bajo y genera reportes para saber qué reponer y cuándo. Funciona en local o en la nube según la modalidad que elijas."
     ]
   },
   "whoIsItFor": {
@@ -35,8 +35,8 @@
         "imageAlt": "Estante de tienda con pocos productos restantes"
       },
       {
-        "title": "Menos pérdidas y mermas",
-        "description": "Detecta diferencias, productos lentos y exceso de stock antes de que cuesten dinero.",
+        "title": "Lotes, vencimientos y mayoreo",
+        "description": "Cada producto puede llevar lote, fecha de vencimiento y precio de mayorista además del de mostrador.",
         "image": "https://images.unsplash.com/photo-1578574577316-4bf89dbc7d88?w=600&auto=format&fit=crop",
         "imageAlt": "Trabajador revisando inventario en bodega"
       },
@@ -61,73 +61,28 @@
     ]
   },
   "howItWorks": {
-    "title": "¿Cómo funciona?",
+    "title": "Cómo funciona",
     "steps": [
       {
-        "title": "1. Registra productos",
-        "description": "Carga tu catálogo con códigos, categorías, precios y niveles mínimos de stock.",
-        "image": "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=600&auto=format&fit=crop",
-        "imageAlt": "Productos organizados en estantería de tienda"
+        "title": "Registras el producto",
+        "description": "Nombre, precios, cantidad, lote y vencimiento. Puedes usar el código de barras."
       },
       {
-        "title": "2. Entradas y salidas",
-        "description": "Documenta compras, ventas y ajustes. El stock se actualiza automáticamente.",
-        "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&auto=format&fit=crop",
-        "imageAlt": "Mercancía entrando y saliendo de un almacén"
+        "title": "Vendes y el stock baja",
+        "description": "La venta queda en caja y la existencia se descuenta en el momento."
       },
       {
-        "title": "3. Alertas inteligentes",
-        "description": "Recibe avisos cuando un producto está por agotarse o supera el stock ideal.",
-        "image": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=600&auto=format&fit=crop",
-        "imageAlt": "Estante con pocos productos indicando stock bajo"
-      },
-      {
-        "title": "4. Reportes y decisiones",
-        "description": "Analiza movimientos, productos más vendidos y valor total del inventario.",
-        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop",
-        "imageAlt": "Panel con reportes de inventario y ventas"
+        "title": "Ves qué reponer",
+        "description": "Miras lo que está bajo o por vencer y compras eso, no todo el estante."
       }
     ]
   },
-  "screenshots": {
-    "title": "Capturas de pantalla",
-    "items": [
-      {
-        "src": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=900&auto=format&fit=crop",
-        "alt": "Vista de almacén en Mi Inventario",
-        "caption": "Listado de productos en stock"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&auto=format&fit=crop",
-        "alt": "Reportes de inventario en Mi Inventario",
-        "caption": "Reportes y movimientos del mes"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=900&auto=format&fit=crop",
-        "alt": "Alertas de stock bajo en Mi Inventario",
-        "caption": "Alertas de reposición automáticas"
-      }
-    ]
-  },
-  "tutorials": {
-    "title": "Tutoriales",
-    "items": [
-      {
-        "videoId": "dQw4w9WgXcQ",
-        "title": "Configurar tu inventario inicial",
-        "duration": "7 min"
-      },
-      {
-        "videoId": "dQw4w9WgXcQ",
-        "title": "Entradas, salidas y ajustes",
-        "duration": "6 min"
-      },
-      {
-        "videoId": "dQw4w9WgXcQ",
-        "title": "Reportes y alertas de stock",
-        "duration": "5 min"
-      }
-    ]
+  "demo": {
+    "href": "demos/mi-inventario/negocio.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una venta en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
   },
   "successStories": {
     "title": "Historias de éxito",

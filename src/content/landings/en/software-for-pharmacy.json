@@ -1,0 +1,63 @@
+{
+  "slug": "software-for-pharmacy",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a pharmacy | Resoria",
+    "description": "Pharmacy software. Stock, expiration, and the counter price on every sale."
+  },
+  "title": "Software for a pharmacy",
+  "lede": "A pharmacy cannot sell from memory: the box leaves, the date matters, and today’s price has to be the one charged. Mi Inventario records that sale as it is rung up.",
+  "pains": [
+    {
+      "title": "Do the shelf and the register disagree?",
+      "text": "A box is sold and the notebook still says it is there."
+    },
+    {
+      "title": "Is something expiring behind another box?",
+      "text": "Without a date, you find out when the customer brings it back."
+    },
+    {
+      "title": "Did the antibiotic price change and the register did not?",
+      "text": "Charging the old price eats that sale’s margin."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Can I track expiration?",
+      "a": "Yes. You record lot and date, and see what is getting close."
+    },
+    {
+      "q": "Does the sale lower stock when you charge?",
+      "a": "Yes. That exit does not need a separate count."
+    },
+    {
+      "q": "Does barcode work?",
+      "a": "Yes. Scan the code or search by name."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-pharmacies-nicaragua",
+      "label": "Software for pharmacies in Nicaragua"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    },
+    {
+      "slug": "software-for-my-business",
+      "label": "Software for my business"
+    }
+  ],
+  "alternateSlug": "sistema-para-farmacia",
+  "whatsappText": "Hi, I want a system for my pharmacy",
+  "demo": {
+    "href": "demos/mi-inventario/farmacia.html",
+    "label": "Try it yourself",
+    "text": "Charge a medicine in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

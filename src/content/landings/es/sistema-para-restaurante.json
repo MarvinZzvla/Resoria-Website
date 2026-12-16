@@ -1,0 +1,98 @@
+{
+  "slug": "sistema-para-restaurante",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para restaurante | Resoria",
+    "description": "Sistema para restaurante: mesas, comanda a cocina y caja del turno. Easy Restaurant en tu salón."
+  },
+  "title": "Sistema para restaurante",
+  "lede": "Un restaurante vive de la mesa llena y de la cuenta bien cobrada. Easy Restaurant deja el pedido pegado a la mesa, lo manda a cocina y cierra el turno sin sumar en un cuaderno.",
+  "pains": [
+    {
+      "title": "¿La comanda llega distinta a cocina?",
+      "text": "El mesero dice una cosa y la cocina prepara otra. En hora de almuerzo eso se vuelve queja."
+    },
+    {
+      "title": "¿Una mesa grande se parte la cuenta?",
+      "text": "Dividir platos a mano atrasa a quien ya quiere irse."
+    },
+    {
+      "title": "¿El turno cierra y no cuadra la caja?",
+      "text": "Varios meseros cobrando sin un mismo registro dejan un hueco al final."
+    }
+  ],
+  "proofTitle": "Restaurantes que ya lo usan",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    },
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, en La Concepción.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, en Juigalpa.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿La cocina ve si el mesero se equivocó de mesa?",
+      "a": "El pedido queda con la mesa. Si se corrige, cocina ve el cambio."
+    },
+    {
+      "q": "¿Puedo dividir la cuenta de una mesa?",
+      "a": "Sí. Cobras por persona o por plato sin rehacer el papel."
+    },
+    {
+      "q": "¿Al cerrar sé cuánto vendió el turno?",
+      "a": "Sí. El cierre muestra las ventas del día, no una suma de memoria."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-cafeteria",
+      "label": "Sistema para cafetería"
+    },
+    {
+      "slug": "sistema-para-bar",
+      "label": "Sistema para bar"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    }
+  ],
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa y cobra la cuenta en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  },
+  "alternateSlug": "software-for-restaurant",
+  "whatsappText": "Hola, quiero un sistema para mi restaurante"
+}

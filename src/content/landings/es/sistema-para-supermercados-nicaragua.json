@@ -1,0 +1,55 @@
+{
+  "slug": "sistema-para-supermercados-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para supermercados en Nicaragua | Resoria",
+    "description": "Sistema para supermercados en Nicaragua. Varias cajas, código de barras y stock compartido."
+  },
+  "title": "Sistema para supermercados en Nicaragua",
+  "lede": "Para supermercados en Nicaragua que necesitan más de un cajero y un solo stock. Mi Inventario se instala con tus productos; el soporte sigue por WhatsApp después del arranque.",
+  "pains": [
+    {
+      "title": "¿Dos cajas venden el mismo producto?",
+      "text": "Sin un stock único, la existencia se duplica o desaparece."
+    },
+    {
+      "title": "¿El pasillo se vacía y compras tarde?",
+      "text": "Ves lo bajo antes de que el cliente dé la vuelta."
+    },
+    {
+      "title": "¿Quieres cobertura en tu ciudad?",
+      "text": "Coordinamos la instalación donde esté el local."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Sirve con varias personas cobrando?",
+      "a": "Sí. La venta queda en el sistema y la existencia es compartida."
+    },
+    {
+      "q": "¿Lo instalan en Nicaragua?",
+      "a": "Sí. En el supermercado que indiques."
+    },
+    {
+      "q": "¿Hay video de supermercado?",
+      "a": "Todavía no. Esta página no rellena con videos de otro rubro."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-supermercado",
+      "label": "Sistema para supermercado"
+    }
+  ],
+  "alternateSlug": "software-for-supermarkets-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi supermercado en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/supermercado.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra en caja como en el supermercado. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

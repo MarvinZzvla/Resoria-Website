@@ -1,0 +1,149 @@
+{
+  "rubro": "repuestos",
+  "productos": [
+    {
+      "id": "r1",
+      "nombre": "Filtro de aceite",
+      "codigo": "FIL-AC",
+      "categoria": "Motor",
+      "cantidad": 24,
+      "precioCompra": 90,
+      "precioVenta": 160,
+      "icon": "filtro",
+      "nombreEn": "Oil filter",
+      "categoriaEn": "Engine"
+    },
+    {
+      "id": "r2",
+      "nombre": "Filtro de aire",
+      "codigo": "FIL-AI",
+      "categoria": "Motor",
+      "cantidad": 18,
+      "precioCompra": 80,
+      "precioVenta": 140,
+      "icon": "filtro",
+      "nombreEn": "Air filter",
+      "categoriaEn": "Engine"
+    },
+    {
+      "id": "r3",
+      "nombre": "Bujía",
+      "codigo": "BUJ-01",
+      "categoria": "Motor",
+      "cantidad": 40,
+      "precioCompra": 35,
+      "precioVenta": 70,
+      "icon": "pieza",
+      "nombreEn": "Spark plug",
+      "categoriaEn": "Engine"
+    },
+    {
+      "id": "r4",
+      "nombre": "Aceite 20W50",
+      "codigo": "ACE-20",
+      "categoria": "Motor",
+      "cantidad": 20,
+      "precioCompra": 140,
+      "precioVenta": 220,
+      "icon": "botella",
+      "nombreEn": "Oil 20W50",
+      "categoriaEn": "Engine"
+    },
+    {
+      "id": "r5",
+      "nombre": "Pastilla de freno",
+      "codigo": "FRE-01",
+      "categoria": "Frenos",
+      "cantidad": 16,
+      "precioCompra": 180,
+      "precioVenta": 280,
+      "icon": "pieza",
+      "nombreEn": "Brake pad",
+      "categoriaEn": "Brakes"
+    },
+    {
+      "id": "r6",
+      "nombre": "Correa",
+      "codigo": "COR-01",
+      "categoria": "Motor",
+      "cantidad": 12,
+      "precioCompra": 90,
+      "precioVenta": 160,
+      "icon": "pieza",
+      "nombreEn": "Belt",
+      "categoriaEn": "Engine"
+    },
+    {
+      "id": "r7",
+      "nombre": "Amortiguador",
+      "codigo": "AMO-01",
+      "categoria": "Frenos",
+      "cantidad": 8,
+      "precioCompra": 450,
+      "precioVenta": 720,
+      "icon": "pieza",
+      "nombreEn": "Shock absorber",
+      "categoriaEn": "Brakes"
+    },
+    {
+      "id": "r8",
+      "nombre": "Foco 12V",
+      "codigo": "FOC-12",
+      "categoria": "Eléctrico",
+      "cantidad": 30,
+      "precioCompra": 25,
+      "precioVenta": 50,
+      "icon": "pieza",
+      "nombreEn": "12V bulb",
+      "categoriaEn": "Electrical"
+    },
+    {
+      "id": "r9",
+      "nombre": "Balinera",
+      "codigo": "BAL-01",
+      "categoria": "Motor",
+      "cantidad": 14,
+      "precioCompra": 70,
+      "precioVenta": 130,
+      "icon": "pieza",
+      "nombreEn": "Bearing",
+      "categoriaEn": "Engine"
+    },
+    {
+      "id": "r10",
+      "nombre": "Terminal de dirección",
+      "codigo": "TER-01",
+      "categoria": "Frenos",
+      "cantidad": 10,
+      "precioCompra": 160,
+      "precioVenta": 260,
+      "icon": "pieza",
+      "nombreEn": "Tie rod end",
+      "categoriaEn": "Brakes"
+    },
+    {
+      "id": "r11",
+      "nombre": "Refrigerante",
+      "codigo": "REF-01",
+      "categoria": "Motor",
+      "cantidad": 16,
+      "precioCompra": 80,
+      "precioVenta": 140,
+      "icon": "botella",
+      "nombreEn": "Coolant",
+      "categoriaEn": "Engine"
+    },
+    {
+      "id": "r12",
+      "nombre": "Limpiaparabrisas",
+      "codigo": "LIM-01",
+      "categoria": "Eléctrico",
+      "cantidad": 12,
+      "precioCompra": 60,
+      "precioVenta": 110,
+      "icon": "pieza",
+      "nombreEn": "Wiper blade",
+      "categoriaEn": "Electrical"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "sistema-para-tienda-de-maquillaje",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para tienda de maquillaje | Resoria",
+    "description": "Sistema para tienda de maquillaje. Base, labial y brocha bajan de existencia al cobrar."
+  },
+  "title": "Sistema para tienda de maquillaje",
+  "lede": "Una tienda de maquillaje cobra el producto, no el servicio del salón. Mi Inventario baja la base, el labial o la brocha en el momento de la venta. Maquillarte Cardova, en Boaco, ya lo hace.",
+  "pains": [
+    {
+      "title": "¿El tono se vendió y sigue en el conteo?",
+      "text": "Ofreces un labial o una base que ya salió del estante."
+    },
+    {
+      "title": "¿Dos presentaciones se cobran al mismo precio?",
+      "text": "El mini y el tamaño grande no pueden vivir como un solo producto."
+    },
+    {
+      "title": "¿Quieres ver la tienda, no un salón?",
+      "text": "Maquillarte Cardova es el caso. El video es de esa tienda en Boaco."
+    }
+  ],
+  "proofTitle": "Una tienda de maquillaje en Boaco",
+  "videos": [
+    {
+      "videoId": "oEGwoQrp6fo",
+      "title": "Maquillarte Cardova",
+      "caption": "Maquillarte Cardova, tienda de maquillaje en Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cada producto baja al venderse?",
+      "a": "Sí. La existencia de esa referencia se descuenta en caja."
+    },
+    {
+      "q": "¿Hay una tienda de maquillaje?",
+      "a": "Sí. Maquillarte Cardova, en Boaco, es el ejemplo."
+    },
+    {
+      "q": "¿Sirve si también vendo brochas y esponjas?",
+      "a": "Sí. Accesorio y cosmético van en el mismo inventario, cada uno con su precio."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-tienda-de-ropa",
+      "label": "Sistema para tienda de ropa"
+    },
+    {
+      "slug": "sistema-para-belleza",
+      "label": "Sistema para belleza"
+    }
+  ],
+  "alternateSlug": "software-for-makeup-store",
+  "whatsappText": "Hola, quiero un sistema para mi tienda de maquillaje",
+  "demo": {
+    "href": "demos/mi-inventario/maquillaje.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una base o un labial en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "sistema-para-abarroteria",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para abarrotería | Resoria",
+    "description": "Sistema para abarrotería. Arroz, aceite y jabón con precio y existencia al cobrar."
+  },
+  "title": "Sistema para abarrotería",
+  "lede": "La abarrotería compra bulto y vende bolsa, libra o unidad. Mi Inventario guarda el precio de lo que sí se cobra en mostrador y baja esa cantidad en cada venta.",
+  "pains": [
+    {
+      "title": "¿El bulto entra y la bolsa sale sin registro?",
+      "text": "El cuaderno no sigue el ritmo del estante."
+    },
+    {
+      "title": "¿Azúcar o aceite se acaban con el cliente enfrente?",
+      "text": "La falta se nota tarde, cuando ya no hay qué despachar."
+    },
+    {
+      "title": "¿El básico subió y caja no?",
+      "text": "Se cobra el precio de la semana pasada y el margen se va en esa venta."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Compro el bulto y vendo la libra: cómo lo llevo?",
+      "a": "Registras la presentación que vendes, con su precio. Cada venta baja esa cantidad."
+    },
+    {
+      "q": "¿Aceite o jabón pueden tener precio de mayoreo?",
+      "a": "Sí. Mostrador y mayorista van en el mismo producto."
+    },
+    {
+      "q": "¿Me avisa si el azúcar está baja?",
+      "a": "Sí. Ves lo que hay que reponer antes de que el estante quede vacío."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-abarroterias-nicaragua",
+      "label": "Sistema para abarroterías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-pulperia",
+      "label": "Sistema para pulpería"
+    },
+    {
+      "slug": "sistema-para-miscelanea",
+      "label": "Sistema para miscelánea"
+    }
+  ],
+  "alternateSlug": "software-for-grocery-store",
+  "whatsappText": "Hola, quiero un sistema para mi abarrotería",
+  "demo": {
+    "href": "demos/mi-inventario/abarroteria.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra arroz, aceite o jabón en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "sistema-para-farmacias-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para farmacias en Nicaragua | Resoria",
+    "description": "Sistema para farmacias en Nicaragua. Lo instalamos en tu farmacia: stock, vencimiento y caja."
+  },
+  "title": "Sistema para farmacias en Nicaragua",
+  "lede": "Esta página es para farmacias en cualquier ciudad de Nicaragua. Mi Inventario se instala en el local, con tus productos, y el acompañamiento sigue por WhatsApp después de dejarlo cobrando.",
+  "pains": [
+    {
+      "title": "¿Tu farmacia no está en una ciudad con video?",
+      "text": "No hace falta un caso filmado en tu municipio para instalar el mismo sistema."
+    },
+    {
+      "title": "¿Quieres que quede cargado, no solo instalado?",
+      "text": "Coordinamos la carga inicial de productos y precios."
+    },
+    {
+      "title": "¿El personal de turno cambia?",
+      "text": "Cada venta queda en caja, aunque cobre otra persona."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Lo instalan en mi ciudad?",
+      "a": "Sí. Coordinamos por WhatsApp y lo dejamos funcionando en la farmacia."
+    },
+    {
+      "q": "¿Es el mismo sistema en todo el país?",
+      "a": "Sí. Cambian tus productos, no el programa."
+    },
+    {
+      "q": "¿Puedo llevar vencimiento desde el primer día?",
+      "a": "Sí. Lote y fecha se registran en el producto que lo necesite."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-farmacia",
+      "label": "Sistema para farmacia"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    }
+  ],
+  "alternateSlug": "software-for-pharmacies-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi farmacia en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/farmacia.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un medicamento en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

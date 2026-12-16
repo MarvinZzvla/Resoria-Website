@@ -1,0 +1,149 @@
+{
+  "rubro": "abarroteria",
+  "productos": [
+    {
+      "id": "b1",
+      "nombre": "Arroz 1 lb",
+      "codigo": "ARR-1",
+      "categoria": "Grano",
+      "cantidad": 80,
+      "precioCompra": 16,
+      "precioVenta": 22,
+      "icon": "grano",
+      "nombreEn": "Rice 1 lb",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "b2",
+      "nombre": "Frijol rojo 1 lb",
+      "codigo": "FRI-1",
+      "categoria": "Grano",
+      "cantidad": 50,
+      "precioCompra": 24,
+      "precioVenta": 32,
+      "icon": "grano",
+      "nombreEn": "Red beans 1 lb",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "b3",
+      "nombre": "Azúcar 1 lb",
+      "codigo": "AZU-1",
+      "categoria": "Grano",
+      "cantidad": 60,
+      "precioCompra": 14,
+      "precioVenta": 20,
+      "icon": "grano",
+      "nombreEn": "Sugar 1 lb",
+      "categoriaEn": "Grain"
+    },
+    {
+      "id": "b4",
+      "nombre": "Aceite 1 L",
+      "codigo": "ACE-1",
+      "categoria": "Abarrote",
+      "cantidad": 30,
+      "precioCompra": 55,
+      "precioVenta": 72,
+      "icon": "botella",
+      "nombreEn": "Oil 1 L",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "b5",
+      "nombre": "Harina 1 lb",
+      "codigo": "HAR-1",
+      "categoria": "Abarrote",
+      "cantidad": 40,
+      "precioCompra": 12,
+      "precioVenta": 18,
+      "icon": "bolsa",
+      "nombreEn": "Flour 1 lb",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "b6",
+      "nombre": "Pasta 400 g",
+      "codigo": "PAS-400",
+      "categoria": "Abarrote",
+      "cantidad": 36,
+      "precioCompra": 18,
+      "precioVenta": 26,
+      "icon": "bolsa",
+      "nombreEn": "Pasta 400 g",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "b7",
+      "nombre": "Sal 1 lb",
+      "codigo": "SAL-1",
+      "categoria": "Abarrote",
+      "cantidad": 40,
+      "precioCompra": 6,
+      "precioVenta": 10,
+      "icon": "bolsa",
+      "nombreEn": "Salt 1 lb",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "b8",
+      "nombre": "Café molido",
+      "codigo": "CAF-01",
+      "categoria": "Abarrote",
+      "cantidad": 24,
+      "precioCompra": 45,
+      "precioVenta": 65,
+      "icon": "bolsa",
+      "nombreEn": "Ground coffee",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "b9",
+      "nombre": "Jabón en barra",
+      "codigo": "JAB-01",
+      "categoria": "Limpieza",
+      "cantidad": 48,
+      "precioCompra": 10,
+      "precioVenta": 16,
+      "icon": "jabon",
+      "nombreEn": "Bar soap",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "b10",
+      "nombre": "Detergente 500 g",
+      "codigo": "DET-500",
+      "categoria": "Limpieza",
+      "cantidad": 28,
+      "precioCompra": 28,
+      "precioVenta": 40,
+      "icon": "jabon",
+      "nombreEn": "Detergent 500 g",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "b11",
+      "nombre": "Leche en polvo 360 g",
+      "codigo": "LEC-360",
+      "categoria": "Abarrote",
+      "cantidad": 18,
+      "precioCompra": 85,
+      "precioVenta": 110,
+      "icon": "caja",
+      "nombreEn": "Powdered milk 360 g",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "b12",
+      "nombre": "Salsa de tomate",
+      "codigo": "SAL-T",
+      "categoria": "Abarrote",
+      "cantidad": 22,
+      "precioCompra": 18,
+      "precioVenta": 28,
+      "icon": "lata",
+      "nombreEn": "Tomato sauce",
+      "categoriaEn": "Groceries"
+    }
+  ]
+}

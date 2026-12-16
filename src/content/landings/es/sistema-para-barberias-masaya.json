@@ -1,0 +1,62 @@
+{
+  "slug": "sistema-para-barberias-masaya",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para barberías en Masaya | Resoria",
+    "description": "Sistema para barberías en Masaya. Barbershop Benthi cobra con Mi Inventario."
+  },
+  "title": "Sistema para barberías en Masaya",
+  "lede": "En Masaya, Barbershop Benthi ya cobra con Mi Inventario. Esta página es de ese municipio: el video es de Benthi, no de otro tipo de negocio.",
+  "pains": [
+    {
+      "title": "¿En Masaya el sábado se llena la silla?",
+      "text": "Cobrar en un cuaderno con la fila afuera deja servicios sin anotar."
+    },
+    {
+      "title": "¿Vendes producto además del corte?",
+      "text": "Esa salida tiene que bajar del estante el mismo día."
+    },
+    {
+      "title": "¿Quieres ver la barbería, no un catálogo genérico?",
+      "text": "El video de esta página es Benthi."
+    }
+  ],
+  "proofTitle": "Una barbería en Masaya",
+  "videos": [
+    {
+      "videoId": "3O_uIsx7nGU",
+      "title": "Barbershop Benthi",
+      "caption": "Barbershop Benthi, barbería en Masaya.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué barbería de Masaya lo usa?",
+      "a": "Barbershop Benthi."
+    },
+    {
+      "q": "¿El video es de Masaya?",
+      "a": "Sí. Es de ese local."
+    },
+    {
+      "q": "¿Me sirve si mi barbería es de una sola silla?",
+      "a": "Sí. Cajas y productos se registran igual."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-barberia",
+      "label": "Sistema para barbería"
+    }
+  ],
+  "alternateSlug": "software-for-barbershops-masaya",
+  "whatsappText": "Hola, quiero un sistema para mi barbería en Masaya",
+  "demo": {
+    "href": "demos/mi-inventario/barberia.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un corte en el navegador. Ves Ventas, Servicios y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

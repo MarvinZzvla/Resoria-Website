@@ -1,8 +1,8 @@
 export interface ProductDetailStep {
   title: string;
   description: string;
-  image: string;
-  imageAlt: string;
+  image?: string;
+  imageAlt?: string;
 }
 
 export interface ProductDetailScreenshot {
@@ -64,11 +64,18 @@ export interface ProductDetail {
     videoId: string;
     videoTitle: string;
   };
-  screenshots: {
+  demo?: {
+    href: string;
+    label: string;
+    text: string;
+    hint: string;
+    note?: string;
+  };
+  screenshots?: {
     title: string;
     items: ProductDetailScreenshot[];
   };
-  tutorials: {
+  tutorials?: {
     title: string;
     items: ProductDetailTutorial[];
   };

@@ -1,0 +1,717 @@
+{
+  "mesas": [
+    {
+      "id": 1,
+      "number": 1,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "area": "Salón",
+      "areaEn": "Dining room"
+    }
+  ],
+  "joined": {
+    "8": 3
+  },
+  "billing": [
+    5
+  ],
+  "categorias": [
+    "Pizza",
+    "Extra",
+    "Bebida",
+    "Postre"
+  ],
+  "productos": [
+    {
+      "id": "p1",
+      "nombre": "Pizza margarita",
+      "categoria": "Pizza",
+      "precio": 220,
+      "stock": 20,
+      "minimo": 6,
+      "costo": 80,
+      "nombreEn": "Margherita pizza",
+      "categoriaEn": "Pizza"
+    },
+    {
+      "id": "p2",
+      "nombre": "Pizza pepperoni",
+      "categoria": "Pizza",
+      "precio": 260,
+      "stock": 18,
+      "minimo": 6,
+      "costo": 95,
+      "nombreEn": "Pepperoni pizza",
+      "categoriaEn": "Pizza"
+    },
+    {
+      "id": "p3",
+      "nombre": "Pizza hawaiana",
+      "categoria": "Pizza",
+      "precio": 250,
+      "stock": 14,
+      "minimo": 5,
+      "costo": 90,
+      "nombreEn": "Hawaiian pizza",
+      "categoriaEn": "Pizza"
+    },
+    {
+      "id": "p4",
+      "nombre": "Pizza suprema",
+      "categoria": "Pizza",
+      "precio": 290,
+      "stock": 12,
+      "minimo": 4,
+      "costo": 110,
+      "nombreEn": "Supreme pizza",
+      "categoriaEn": "Pizza"
+    },
+    {
+      "id": "p5",
+      "nombre": "Pizza personal",
+      "categoria": "Pizza",
+      "precio": 150,
+      "stock": 25,
+      "minimo": 8,
+      "costo": 55,
+      "nombreEn": "Personal pizza",
+      "categoriaEn": "Pizza"
+    },
+    {
+      "id": "p6",
+      "nombre": "Pizza vegetariana",
+      "categoria": "Pizza",
+      "precio": 240,
+      "stock": 0,
+      "minimo": 5,
+      "costo": 85,
+      "nombreEn": "Veggie pizza",
+      "categoriaEn": "Pizza"
+    },
+    {
+      "id": "p7",
+      "nombre": "Extra queso",
+      "categoria": "Extra",
+      "precio": 40,
+      "stock": 40,
+      "minimo": 10,
+      "costo": 15,
+      "nombreEn": "Extra cheese",
+      "categoriaEn": "Extra"
+    },
+    {
+      "id": "p8",
+      "nombre": "Extra pepperoni",
+      "categoria": "Extra",
+      "precio": 50,
+      "stock": 30,
+      "minimo": 8,
+      "costo": 20,
+      "nombreEn": "Extra pepperoni",
+      "categoriaEn": "Extra"
+    },
+    {
+      "id": "p9",
+      "nombre": "Refresco",
+      "categoria": "Bebida",
+      "precio": 40,
+      "stock": 48,
+      "minimo": 12,
+      "costo": 12,
+      "nombreEn": "Soft drink",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p10",
+      "nombre": "Agua",
+      "categoria": "Bebida",
+      "precio": 25,
+      "stock": 50,
+      "minimo": 12,
+      "costo": 8,
+      "nombreEn": "Water",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p11",
+      "nombre": "Cerveza",
+      "categoria": "Bebida",
+      "precio": 60,
+      "stock": 24,
+      "minimo": 8,
+      "costo": 28,
+      "nombreEn": "Beer",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p12",
+      "nombre": "Brownie",
+      "categoria": "Postre",
+      "precio": 70,
+      "stock": 10,
+      "minimo": 4,
+      "costo": 25,
+      "nombreEn": "Brownie",
+      "categoriaEn": "Dessert"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "e1",
+      "nombre": "Ana",
+      "rol": "Mesera",
+      "activo": true,
+      "salario": 9000,
+      "tipoSalario": "mensual",
+      "rolEn": "Waitress"
+    },
+    {
+      "id": "e2",
+      "nombre": "Luis",
+      "rol": "Cocina",
+      "activo": true,
+      "salario": 11000,
+      "tipoSalario": "mensual",
+      "rolEn": "Kitchen"
+    },
+    {
+      "id": "e3",
+      "nombre": "María",
+      "rol": "Caja",
+      "activo": true,
+      "salario": 450,
+      "tipoSalario": "diario",
+      "rolEn": "Cashier"
+    }
+  ],
+  "asistencias": [
+    {
+      "empleadoId": "e1",
+      "dia": 1,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "entrada": "08:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 3,
+      "libre": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 4,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "entrada": "08:15",
+      "salida": "16:00",
+      "horas": 7.75,
+      "extras": 0,
+      "descuento": 0.25
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 10,
+      "entrada": "08:00",
+      "salida": "16:30",
+      "horas": 8,
+      "extras": 0.5,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 1,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 2,
+      "entrada": "07:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 2,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 7,
+      "libre": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 11,
+      "entrada": "07:20",
+      "salida": "15:00",
+      "horas": 7.67,
+      "extras": 0,
+      "descuento": 0.33
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 1,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 2,
+      "entrada": "09:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 6,
+      "libre": true
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 12,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    }
+  ],
+  "gastosEmpleado": [
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "descripcion": "Adelanto de salario",
+      "monto": 800
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "descripcion": "Uniforme",
+      "monto": 180
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "descripcion": "Adelanto de salario",
+      "monto": 1200
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "descripcion": "Almuerzo",
+      "monto": 150
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "descripcion": "Adelanto de salario",
+      "monto": 400
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "descripcion": "Transporte",
+      "monto": 80
+    }
+  ],
+  "cupones": [
+    {
+      "codigo": "MESA10",
+      "tipo": "porcentaje",
+      "valor": 10,
+      "usado": false
+    }
+  ],
+  "ordenes": [
+    {
+      "id": "o1",
+      "mesaId": 1,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i1",
+          "nombre": "Pizza pepperoni",
+          "precio": 260,
+          "qty": 1,
+          "note": "",
+          "delivered": false
+        },
+        {
+          "id": "i2",
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "mesaId": 3,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i3",
+          "nombre": "Pizza suprema",
+          "precio": 290,
+          "qty": 1,
+          "note": "Bien cocida",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "mesaId": 8,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i4",
+          "nombre": "Pizza personal",
+          "precio": 150,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "mesaId": 5,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i5",
+          "nombre": "Pizza hawaiana",
+          "precio": 250,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        },
+        {
+          "id": "i6",
+          "nombre": "Cerveza",
+          "precio": 60,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    }
+  ],
+  "ventas": [
+    {
+      "id": "v1",
+      "mesa": 2,
+      "total": 300,
+      "metodo": "Efectivo",
+      "desc": "Pizza margarita, Refresco x2",
+      "items": [
+        {
+          "nombre": "Pizza margarita",
+          "precio": 220,
+          "qty": 1
+        },
+        {
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "mesa": 4,
+      "total": 260,
+      "metodo": "Tarjeta",
+      "desc": "Pizza pepperoni",
+      "items": [
+        {
+          "nombre": "Pizza pepperoni",
+          "precio": 260,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "dias": 1,
+      "mesa": 1,
+      "total": 340,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Pizza personal",
+          "precio": 150,
+          "qty": 2
+        },
+        {
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "dias": 3,
+      "mesa": 6,
+      "total": 350,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Pizza hawaiana",
+          "precio": 250,
+          "qty": 1
+        },
+        {
+          "nombre": "Extra queso",
+          "precio": 40,
+          "qty": 1
+        },
+        {
+          "nombre": "Cerveza",
+          "precio": 60,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "dias": 6,
+      "mesa": 3,
+      "total": 580,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Pizza suprema",
+          "precio": 290,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "dias": 9,
+      "mesa": 5,
+      "total": 295,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Pizza margarita",
+          "precio": 220,
+          "qty": 1
+        },
+        {
+          "nombre": "Extra pepperoni",
+          "precio": 50,
+          "qty": 1
+        },
+        {
+          "nombre": "Agua",
+          "precio": 25,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "dias": 12,
+      "mesa": 2,
+      "total": 150,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Pizza personal",
+          "precio": 150,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "dias": 16,
+      "mesa": 7,
+      "total": 480,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Pizza pepperoni",
+          "precio": 260,
+          "qty": 1
+        },
+        {
+          "nombre": "Pizza margarita",
+          "precio": 220,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "dias": 20,
+      "mesa": 4,
+      "total": 110,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Brownie",
+          "precio": 70,
+          "qty": 1
+        },
+        {
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "dias": 24,
+      "mesa": 1,
+      "total": 560,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Pizza pepperoni",
+          "precio": 260,
+          "qty": 2
+        },
+        {
+          "nombre": "Refresco",
+          "precio": 40,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "dias": 28,
+      "mesa": 3,
+      "total": 290,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Pizza suprema",
+          "precio": 290,
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "caja": {
+    "open": true,
+    "opening": 800
+  },
+  "categoriasEn": [
+    "Pizza",
+    "Extra",
+    "Drink",
+    "Dessert"
+  ]
+}

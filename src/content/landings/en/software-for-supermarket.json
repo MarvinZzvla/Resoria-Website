@@ -1,0 +1,63 @@
+{
+  "slug": "software-for-supermarket",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a supermarket | Resoria",
+    "description": "Supermarket software. More than one register, barcodes, and shared stock."
+  },
+  "title": "Software for a supermarket",
+  "lede": "A supermarket is not a one-counter pulpería. Mi Inventario charges with a barcode, lowers stock, and shows what to restock in the aisle, not only what one register ran out of.",
+  "pains": [
+    {
+      "title": "Do two registers sell the same product?",
+      "text": "If each person writes it down separately, stock doubles or vanishes."
+    },
+    {
+      "title": "Does the aisle empty before you reorder?",
+      "text": "Without a warning, the gap shows up after the customer has walked past."
+    },
+    {
+      "title": "Do the shelf price and the register disagree?",
+      "text": "The argument happens in the aisle, with the line watching."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Can it hold a lot of products?",
+      "a": "Yes. Each one has a code, prices, and a quantity."
+    },
+    {
+      "q": "Can several people charge?",
+      "a": "Yes. The sale stays in the system and the quantity is shared."
+    },
+    {
+      "q": "Is there a wholesale price besides the floor price?",
+      "a": "Yes, on the product that needs it."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-supermarkets-nicaragua",
+      "label": "Software for supermarkets in Nicaragua"
+    },
+    {
+      "slug": "software-for-warehouse",
+      "label": "Software for a warehouse"
+    },
+    {
+      "slug": "software-for-grocery-store",
+      "label": "Software for a grocery store"
+    }
+  ],
+  "alternateSlug": "sistema-para-supermercado",
+  "whatsappText": "Hi, I want a system for my supermarket",
+  "demo": {
+    "href": "demos/mi-inventario/supermercado.html",
+    "label": "Try it yourself",
+    "text": "Charge at the supermarket register. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "sistema-para-repuestos-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para repuestos en Nicaragua | Resoria",
+    "description": "Sistema para repuestos en Nicaragua. Cada pieza con código, cantidad y precio en tu local."
+  },
+  "title": "Sistema para repuestos en Nicaragua",
+  "lede": "Para negocios de repuestos en Nicaragua: la pieza se busca por código y la venta baja la existencia. Mi Inventario se instala en el mostrador; el soporte sigue por WhatsApp.",
+  "pains": [
+    {
+      "title": "¿El cliente se va mientras buscas la pieza?",
+      "text": "Sin código en el sistema, la estantería no responde a tiempo."
+    },
+    {
+      "title": "¿Dos códigos parecidos se confunden?",
+      "text": "Se cobra uno y se entrega otro."
+    },
+    {
+      "title": "¿Quieres instalación fuera de Managua?",
+      "text": "Sí. Coordinamos donde esté el negocio."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Cada repuesto lleva su código?",
+      "a": "Sí. Código, cantidad y precios en la ficha."
+    },
+    {
+      "q": "¿Lo instalan en Nicaragua?",
+      "a": "Sí. En tu local de repuestos."
+    },
+    {
+      "q": "¿Hay video de repuestos?",
+      "a": "Todavía no. Por eso no rellenamos con otros rubros."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-repuestos",
+      "label": "Sistema para repuestos"
+    }
+  ],
+  "alternateSlug": "software-for-auto-parts-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi negocio de repuestos en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/repuestos.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Busca una pieza y cóbrala en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

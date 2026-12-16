@@ -1,0 +1,98 @@
+{
+  "slug": "sistema-para-restaurantes-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para restaurantes en Nicaragua | Resoria",
+    "description": "Sistema para restaurantes en Nicaragua. Ya está en Masatepe, La Concepción y Juigalpa. Comanda, cocina y caja."
+  },
+  "title": "Sistema para restaurantes en Nicaragua",
+  "lede": "Easy Restaurant ya corre en restaurantes de Nicaragua, no solo en una ciudad. En esta página ves locales de Masatepe, La Concepción y Juigalpa con el mismo sistema de mesas, cocina y caja.",
+  "pains": [
+    {
+      "title": "¿Buscas algo que ya se use en el país?",
+      "text": "Instalar un sistema que nadie cercano conoce da desconfianza."
+    },
+    {
+      "title": "¿Tu ciudad no es Managua?",
+      "text": "El acompañamiento es por WhatsApp y la instalación se coordina donde esté el local."
+    },
+    {
+      "title": "¿Quieres ver salones reales antes de escribir?",
+      "text": "Hay videos de restaurantes que ya cobran con Easy Restaurant."
+    }
+  ],
+  "proofTitle": "Restaurantes que ya lo usan",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    },
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurante en Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, en La Concepción.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, en Juigalpa.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿En qué ciudades de Nicaragua ya hay restaurantes?",
+      "a": "Hay locales en Masatepe, La Concepción y Juigalpa. Cada ciudad tiene su página."
+    },
+    {
+      "q": "¿Instalan fuera de esas ciudades?",
+      "a": "Sí. Coordinamos por WhatsApp y lo dejamos funcionando en tu local."
+    },
+    {
+      "q": "¿El sistema cambia según el departamento?",
+      "a": "No. Mesas, cocina y caja son los mismos. Cambia el menú que tú cargas."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    },
+    {
+      "slug": "sistema-para-restaurantes-masatepe",
+      "label": "Sistema para restaurantes en Masatepe"
+    },
+    {
+      "slug": "sistema-para-restaurantes-la-concepcion",
+      "label": "Sistema para restaurantes en La Concepción"
+    },
+    {
+      "slug": "sistema-para-restaurantes-juigalpa",
+      "label": "Sistema para restaurantes en Juigalpa"
+    }
+  ],
+  "alternateSlug": "software-for-restaurants-nicaragua",
+  "whatsappText": "Hola, busco sistema para restaurantes en Nicaragua, ¿en qué ciudades ya está?",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa y cobra la cuenta en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

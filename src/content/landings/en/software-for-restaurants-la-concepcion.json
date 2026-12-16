@@ -1,0 +1,66 @@
+{
+  "slug": "software-for-restaurants-la-concepcion",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for restaurants in La Concepción | Resoria",
+    "description": "Restaurant software in La Concepción. OfeMarket uses Easy Restaurant to take the order and charge it."
+  },
+  "title": "Software for restaurants in La Concepción",
+  "lede": "In La Concepción, OfeMarket already works with Easy Restaurant. The order does not stay in a notebook: it enters the system and the register charges what was actually requested.",
+  "pains": [
+    {
+      "title": "Does the place run without a second waiter?",
+      "text": "When there is no backup, paper gets misplaced."
+    },
+    {
+      "title": "Does checkout depend on who remembers the price?",
+      "text": "A dish with a new price gets charged wrong if it is not in the system."
+    },
+    {
+      "title": "Do you want an example in La Concepción?",
+      "text": "OfeMarket is the venue on this page."
+    }
+  ],
+  "proofTitle": "A venue in La Concepción",
+  "videos": [
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, in La Concepción.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which place in La Concepción uses it?",
+      "a": "OfeMarket."
+    },
+    {
+      "q": "Is the video from that municipality?",
+      "a": "Yes. It is OfeMarket, in La Concepción."
+    },
+    {
+      "q": "Can I start with a few tables?",
+      "a": "Yes. You do not need a large room to use tables, kitchen, and checkout."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    }
+  ],
+  "alternateSlug": "sistema-para-restaurantes-la-concepcion",
+  "whatsappText": "Hi, I want a system for my restaurant in La Concepción",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Try it yourself",
+    "text": "Open a table and charge the check in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

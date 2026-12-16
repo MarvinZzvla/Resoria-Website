@@ -1,0 +1,76 @@
+{
+  "slug": "software-for-distributor",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a distributor | Resoria",
+    "description": "Distributor software. What left on the route and what stayed in the warehouse, on one stock count."
+  },
+  "title": "Software for a distributor",
+  "lede": "A distributor moves cases, not single counter units. Mi Inventario records what comes in, what the route loads, and what remains. Krizar and Cristal already work this way.",
+  "pains": [
+    {
+      "title": "Does the route leave and the load stay on a sheet?",
+      "text": "When it returns, warehouse and truck do not match."
+    },
+    {
+      "title": "Do billing and the warehouse see different numbers?",
+      "text": "You promise product that already left on another route."
+    },
+    {
+      "title": "Do you restock without knowing what moves?",
+      "text": "You fill up on what sits and run out of what customers ask for every week."
+    }
+  ],
+  "proofTitle": "Distributors in Nicaragua",
+  "videos": [
+    {
+      "videoId": "t6ayRz5tLOY",
+      "title": "Distribuidora Krizar",
+      "caption": "Distribuidora Krizar, in Managua.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "2zifDAwHaIQ",
+      "title": "Distribuidora Cristal",
+      "caption": "Distribuidora Cristal, in Masatepe.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I invoice with a barcode?",
+      "a": "Yes. Scan, charge, and stock goes down."
+    },
+    {
+      "q": "Does the warehouse see the same quantity as billing?",
+      "a": "Yes. The issue is deducted at that moment."
+    },
+    {
+      "q": "Are there distributors to watch?",
+      "a": "Yes. Krizar in Managua and Cristal in Masatepe each have a page."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-distributors-nicaragua",
+      "label": "Software for distributors in Nicaragua"
+    },
+    {
+      "slug": "software-for-distributors-managua",
+      "label": "Software for distributors in Managua"
+    },
+    {
+      "slug": "software-for-distributors-masatepe",
+      "label": "Software for distributors in Masatepe"
+    }
+  ],
+  "alternateSlug": "sistema-para-distribuidora",
+  "whatsappText": "Hi, I want a system for my distributor",
+  "demo": {
+    "href": "demos/mi-inventario/distribuidora.html",
+    "label": "Try it yourself",
+    "text": "Charge a case or a sack from the route. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

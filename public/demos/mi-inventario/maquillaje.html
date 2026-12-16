@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>Demo Mi Inventario — Maquillaje</title>
+  <link rel="stylesheet" href="ferreteria.css" />
+</head>
+<body>
+  <div class="shell">
+    <button type="button" class="menu-fab" id="menu-open" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <button type="button" class="scrim" id="scrim" hidden aria-label="Cerrar menú"></button>
+    <aside class="nav" id="nav" aria-label="Menú de navegación"></aside>
+    <div class="stage" id="stage"></div>
+  </div>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-card" role="dialog" aria-modal="true">
+      <h2 id="sheet-title"></h2>
+      <div id="sheet-body"></div>
+      <div class="sheet-actions">
+        <button type="button" id="sheet-cancel" class="btn ghost">Cancelar</button>
+        <button type="button" id="sheet-ok" class="btn blue">Aceptar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="tour" class="coach" hidden>
+    <div class="shade" id="shade-t"></div>
+    <div class="shade" id="shade-l"></div>
+    <div class="shade" id="shade-r"></div>
+    <div class="shade" id="shade-b"></div>
+    <div class="ring" id="coach-ring"></div>
+    <div class="coach-card" role="dialog" aria-labelledby="tour-title">
+      <p class="step" id="tour-step"></p>
+      <h2 id="tour-title"></h2>
+      <p id="tour-text"></p>
+      <div class="sheet-actions">
+        <button type="button" id="tour-skip" class="btn ghost">Saltar tutorial</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    window.DEMO = {
+      key: "mi-demo:maquillaje",
+      kind: "producto",
+      brand: "Maquillaje",
+      letter: "M",
+      data: "data/maquillaje.json",
+      exit: "/es/sistema-para-tienda-de-maquillaje/"
+    };
+  </script>
+  <script src="ferreteria.js" defer></script>
+</body>
+</html>

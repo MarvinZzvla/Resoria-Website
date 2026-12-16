@@ -1,0 +1,55 @@
+{
+  "slug": "software-for-variety-stores-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for variety stores in Nicaragua | Resoria",
+    "description": "Variety-store software for Nicaragua. Many products, one register price, and installation in your shop."
+  },
+  "title": "Software for variety stores in Nicaragua",
+  "lede": "Variety stores in Nicaragua sell a bit of everything. This page is about installing Mi Inventario in that shop, with your products, without pretending another trade’s video is yours.",
+  "pains": [
+    {
+      "title": "Too many products for one notebook?",
+      "text": "The small item sells and nobody notes that it ran out."
+    },
+    {
+      "title": "Do you sell in a town with no nearby demo?",
+      "text": "Installation is arranged on WhatsApp across the country."
+    },
+    {
+      "title": "Do two people charge different prices?",
+      "text": "With the price in the system, the register uses the same number."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Do you leave it in my variety store?",
+      "a": "Yes. We load products or help you load them with prices."
+    },
+    {
+      "q": "Can I search without a barcode?",
+      "a": "Yes. By name, or by code if it has one."
+    },
+    {
+      "q": "Is there a variety-store video?",
+      "a": "Not yet. That is why we do not show another business here."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-variety-store",
+      "label": "Software for a variety store"
+    }
+  ],
+  "alternateSlug": "sistema-para-miscelaneas-nicaragua",
+  "whatsappText": "Hi, I want a system for my variety store in Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/miscelanea.html",
+    "label": "Try it yourself",
+    "text": "Charge school supplies, soap, or batteries in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

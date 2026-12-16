@@ -1,0 +1,70 @@
+{
+  "slug": "software-for-clothing-store",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a clothing store | Resoria",
+    "description": "Clothing-store software. Size, price, and quantity per piece when you charge."
+  },
+  "title": "Software for a clothing store",
+  "lede": "A clothing store should not count garments on Sunday. Mi Inventario lowers the piece you sold and keeps the price. Cardova Kids, in Boaco, already does this.",
+  "pains": [
+    {
+      "title": "Did the size sell and still live in your head?",
+      "text": "Without a record, you offer a size that already left."
+    },
+    {
+      "title": "Do season price and the old price coexist?",
+      "text": "The marked-down piece gets charged at the previous price."
+    },
+    {
+      "title": "Do you want a clothing store, not a distributor?",
+      "text": "Cardova Kids is the clothing case. Boaco has its own page."
+    }
+  ],
+  "proofTitle": "A clothing store in Boaco",
+  "videos": [
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, clothing store in Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does each piece drop when it sells?",
+      "a": "Yes. That item’s quantity is deducted at the register."
+    },
+    {
+      "q": "Is there a clothing store?",
+      "a": "Yes. Cardova Kids, in Boaco."
+    },
+    {
+      "q": "Can I change seasonal prices?",
+      "a": "Yes. Update the price and the register charges the new one."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-clothing-stores-nicaragua",
+      "label": "Software for clothing stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-clothing-stores-boaco",
+      "label": "Software for clothing stores in Boaco"
+    },
+    {
+      "slug": "software-for-beauty-salon",
+      "label": "Software for a beauty salon"
+    }
+  ],
+  "alternateSlug": "sistema-para-tienda-de-ropa",
+  "whatsappText": "Hi, I want a system for my clothing store",
+  "demo": {
+    "href": "demos/mi-inventario/ropa.html",
+    "label": "Try it yourself",
+    "text": "Charge a garment in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

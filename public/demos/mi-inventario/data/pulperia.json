@@ -1,0 +1,149 @@
+{
+  "rubro": "pulperia",
+  "productos": [
+    {
+      "id": "p1",
+      "nombre": "Gaseosa 500 ml",
+      "codigo": "GAS-500",
+      "categoria": "Bebida",
+      "cantidad": 48,
+      "precioCompra": 16,
+      "precioVenta": 25,
+      "icon": "botella",
+      "nombreEn": "Soda 500 ml",
+      "categoriaEn": "Drinks"
+    },
+    {
+      "id": "p2",
+      "nombre": "Agua 600 ml",
+      "codigo": "AGU-600",
+      "categoria": "Bebida",
+      "cantidad": 60,
+      "precioCompra": 8,
+      "precioVenta": 15,
+      "icon": "botella",
+      "nombreEn": "Water 600 ml",
+      "categoriaEn": "Drinks"
+    },
+    {
+      "id": "p3",
+      "nombre": "Leche 1 L",
+      "codigo": "LEC-1",
+      "categoria": "Lácteo",
+      "cantidad": 24,
+      "precioCompra": 28,
+      "precioVenta": 38,
+      "icon": "botella",
+      "nombreEn": "Milk 1 L",
+      "categoriaEn": "Dairy"
+    },
+    {
+      "id": "p4",
+      "nombre": "Pan simple",
+      "codigo": "PAN-01",
+      "categoria": "Abarrote",
+      "cantidad": 30,
+      "precioCompra": 8,
+      "precioVenta": 15,
+      "icon": "bolsa",
+      "nombreEn": "Plain bread",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "p5",
+      "nombre": "Huevos 12",
+      "codigo": "HUE-12",
+      "categoria": "Abarrote",
+      "cantidad": 20,
+      "precioCompra": 55,
+      "precioVenta": 70,
+      "icon": "caja",
+      "nombreEn": "Eggs, 12",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "p6",
+      "nombre": "Arroz 1 lb",
+      "codigo": "ARR-1",
+      "categoria": "Abarrote",
+      "cantidad": 40,
+      "precioCompra": 16,
+      "precioVenta": 22,
+      "icon": "grano",
+      "nombreEn": "Rice 1 lb",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "p7",
+      "nombre": "Frijol 1 lb",
+      "codigo": "FRI-1",
+      "categoria": "Abarrote",
+      "cantidad": 28,
+      "precioCompra": 22,
+      "precioVenta": 30,
+      "icon": "grano",
+      "nombreEn": "Beans 1 lb",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "p8",
+      "nombre": "Aceite 500 ml",
+      "codigo": "ACE-500",
+      "categoria": "Abarrote",
+      "cantidad": 18,
+      "precioCompra": 40,
+      "precioVenta": 55,
+      "icon": "botella",
+      "nombreEn": "Oil 500 ml",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "p9",
+      "nombre": "Jabón de baño",
+      "codigo": "JAB-01",
+      "categoria": "Higiene",
+      "cantidad": 36,
+      "precioCompra": 12,
+      "precioVenta": 20,
+      "icon": "jabon",
+      "nombreEn": "Bar soap",
+      "categoriaEn": "Hygiene"
+    },
+    {
+      "id": "p10",
+      "nombre": "Galleta surtida",
+      "codigo": "GAL-01",
+      "categoria": "Dulce",
+      "cantidad": 40,
+      "precioCompra": 8,
+      "precioVenta": 15,
+      "icon": "dulce",
+      "nombreEn": "Assorted cookies",
+      "categoriaEn": "Candy"
+    },
+    {
+      "id": "p11",
+      "nombre": "Chicle",
+      "codigo": "CHI-01",
+      "categoria": "Dulce",
+      "cantidad": 50,
+      "precioCompra": 2,
+      "precioVenta": 5,
+      "icon": "dulce",
+      "nombreEn": "Gum",
+      "categoriaEn": "Candy"
+    },
+    {
+      "id": "p12",
+      "nombre": "Detergente 250 g",
+      "codigo": "DET-250",
+      "categoria": "Higiene",
+      "cantidad": 22,
+      "precioCompra": 18,
+      "precioVenta": 28,
+      "icon": "jabon",
+      "nombreEn": "Detergent 250 g",
+      "categoriaEn": "Hygiene"
+    }
+  ]
+}

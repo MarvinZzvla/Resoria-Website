@@ -2,7 +2,7 @@
   "slug": "easy-restaurant",
   "seo": {
     "title": "Easy Restaurant — Restaurant Software | Resoria",
-    "description": "Discover Easy Restaurant: tables, orders, kitchen and POS management. Screenshots, tutorials and success stories."
+    "description": "Discover Easy Restaurant: tables, orders, kitchen and POS management. Demo, tutorials and success stories."
   },
   "heroGif": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJyNWZ4MnU1bjZ3ZDRzcnNtYzE0M3FqMWRnZmdkcGM1ZG1vd21udCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wRLi2I7Hgyds1YaEkA/giphy.gif",
   "backLabel": "Back to products",
@@ -61,58 +61,33 @@
     ]
   },
   "howItWorks": {
-    "title": "How does it work?",
+    "title": "How it works",
     "steps": [
       {
-        "title": "1. Take the order",
-        "description": "Staff register orders from tablet or PC. Sent instantly to kitchen and bar.",
-        "image": "https://images.unsplash.com/photo-1556740758-90de374c12d4?w=600&auto=format&fit=crop",
-        "imageAlt": "Waitstaff taking an order on a tablet in a restaurant"
+        "title": "Take the order",
+        "description": "From the tablet or computer. It stays with the table and goes straight to kitchen and bar."
       },
       {
-        "title": "2. Real-time kitchen",
-        "description": "Kitchen sees orders on screen, prioritizes dishes and marks them ready.",
-        "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=600&auto=format&fit=crop",
-        "imageAlt": "Restaurant kitchen preparing orders in real time"
+        "title": "Kitchen sees it",
+        "description": "The screen shows what’s next. They prioritize dishes and mark them ready."
       },
       {
-        "title": "3. Bill and close",
-        "description": "Generate the check, split payments, print receipts and update daily inventory.",
-        "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&auto=format&fit=crop",
-        "imageAlt": "Payment on a point-of-sale terminal"
-      },
-      {
-        "title": "4. End-of-day reports",
-        "description": "Review daily sales, top products and performance by shift.",
-        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop",
-        "imageAlt": "Screen showing sales reports and metrics"
+        "title": "Bill and close",
+        "description": "You generate the check, split payments and print the ticket. At the end of the day you see the sales."
       }
     ]
+  },
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Try it yourself",
+    "text": "Open a table and charge the check in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
   },
   "preview": {
     "title": "Take a look",
     "videoId": "BhGQILKiVBk",
     "videoTitle": "A look at Easy Restaurant"
-  },
-  "screenshots": {
-    "title": "Screenshots",
-    "items": [
-      {
-        "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop",
-        "alt": "Easy Restaurant sales dashboard",
-        "caption": "Main dashboard with daily sales"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900&auto=format&fit=crop",
-        "alt": "Active orders view in Easy Restaurant",
-        "caption": "Active orders and table status"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&auto=format&fit=crop",
-        "alt": "Menu management in Easy Restaurant",
-        "caption": "Menu and product categories"
-      }
-    ]
   },
   "tutorials": {
     "title": "Tutorials",

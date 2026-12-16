@@ -12,7 +12,10 @@
     "licenses": "Modalidades",
     "success": "Casos de éxito",
     "contact": "Comprar",
-    "langSwitch": "EN"
+    "langSwitch": "EN",
+    "systems": "Sistemas",
+    "systemsGeneral": "General",
+    "systemsNicaragua": "Nicaragua"
   },
   "hero": {
     "headlinePrefix": "Sistema para tu",
@@ -84,7 +87,7 @@
       "id": "mi-inventario",
       "name": "Mi Inventario",
       "tagline": "Control total de tu stock",
-      "description": "Administra productos, entradas, salidas y alertas de stock bajo. Perfecto para tiendas, bodegas y almacenes.",
+      "description": "Administra productos, lotes, vencimientos, precios de mayoreo, entradas, salidas y alertas de stock. Perfecto para tiendas, bodegas y almacenes.",
       "logo": "/logos/mi-inventario-pro.png",
       "logoAlt": "Logo de Mi Inventario — software de inventario",
       "accent": "emerald",
@@ -93,7 +96,7 @@
         {
           "id": "saas",
           "name": "Pago mensual",
-          "price": "$20",
+          "price": "$35",
           "period": "USD / mes",
           "popular": true,
           "features": [

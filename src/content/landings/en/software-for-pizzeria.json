@@ -1,0 +1,74 @@
+{
+  "slug": "software-for-pizzeria",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for a pizzeria | Resoria",
+    "description": "Pizzeria software. Size, extras, and whether the pizza is for the table or to go, on one ticket."
+  },
+  "title": "Software for a pizzeria",
+  "lede": "A pizzeria mixes dine-in and takeaway. Easy Restaurant records the size, the toppings, and whether that order is eaten there or paid at the counter.",
+  "pains": [
+    {
+      "title": "Do size or extras get lost?",
+      "text": "Half-and-half or one extra topping does not survive a wet paper ticket."
+    },
+    {
+      "title": "Do takeaway and tables get crossed?",
+      "text": "The pizza waiting at the counter is not the one for table 4."
+    },
+    {
+      "title": "Does the kitchen miss which one is next?",
+      "text": "Without a screen, the last shout gets cooked first."
+    }
+  ],
+  "proofTitle": "Easy Restaurant tour",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I note size and extras?",
+      "a": "Yes. The ticket carries the detail the kitchen has to see."
+    },
+    {
+      "q": "Can I separate takeaway from the table?",
+      "a": "Yes. Each order is marked with where it goes."
+    },
+    {
+      "q": "Does the kitchen see the queue?",
+      "a": "Yes. The screen shows the line, not a pile of slips."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-pizzerias-nicaragua",
+      "label": "Software for pizzerias in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    },
+    {
+      "slug": "software-for-bar",
+      "label": "Software for a bar"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    }
+  ],
+  "alternateSlug": "sistema-para-pizzeria",
+  "whatsappText": "Hi, I want a system for my pizzeria",
+  "demo": {
+    "href": "demos/easy-restaurant/pizzeria.html",
+    "label": "Try it yourself",
+    "text": "Order a pizza and charge the table in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

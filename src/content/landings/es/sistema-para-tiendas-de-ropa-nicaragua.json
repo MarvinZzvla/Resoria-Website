@@ -1,0 +1,66 @@
+{
+  "slug": "sistema-para-tiendas-de-ropa-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para tiendas de ropa en Nicaragua | Resoria",
+    "description": "Sistema para tiendas de ropa en Nicaragua. Talla, precio y existencia. Hay un caso en Boaco."
+  },
+  "title": "Sistema para tiendas de ropa en Nicaragua",
+  "lede": "Para tiendas de ropa en Nicaragua. Mi Inventario baja la prenda al cobrar. Cardova Kids, en Boaco, ya lo usa; en otras ciudades la instalación se coordina por WhatsApp.",
+  "pains": [
+    {
+      "title": "¿Ofreces una talla que ya salió?",
+      "text": "Sin registro, el perchero de la cabeza miente."
+    },
+    {
+      "title": "¿Tu tienda no está en Boaco?",
+      "text": "Igual se instala. Boaco es un ejemplo local, no el límite."
+    },
+    {
+      "title": "¿El precio de temporada no llega a caja?",
+      "text": "Actualizas el precio y el sistema cobra el nuevo."
+    }
+  ],
+  "proofTitle": "Una tienda de ropa en Boaco",
+  "videos": [
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, tienda de ropa en Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Hay una tienda de ropa en Nicaragua?",
+      "a": "Sí. Cardova Kids, en Boaco."
+    },
+    {
+      "q": "¿Instalan en mi ciudad?",
+      "a": "Sí. Coordinamos por WhatsApp."
+    },
+    {
+      "q": "¿Cada prenda baja al venderse?",
+      "a": "Sí. La existencia de esa pieza se descuenta en caja."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-tienda-de-ropa",
+      "label": "Sistema para tienda de ropa"
+    },
+    {
+      "slug": "sistema-para-tiendas-de-ropa-boaco",
+      "label": "Sistema para tiendas de ropa en Boaco"
+    }
+  ],
+  "alternateSlug": "software-for-clothing-stores-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi tienda de ropa en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/ropa.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una prenda en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "sistema-para-distribuidoras-masatepe",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para distribuidoras en Masatepe | Resoria",
+    "description": "Sistema para distribuidoras en Masatepe. Distribuidora Cristal usa Mi Inventario en bodega y caja."
+  },
+  "title": "Sistema para distribuidoras en Masatepe",
+  "lede": "En Masatepe, Distribuidora Cristal lleva el stock con Mi Inventario. No es el mismo caso que una distribuidora de Managua: aquí el video y el ejemplo son de este municipio.",
+  "pains": [
+    {
+      "title": "¿La bodega de Masatepe se mezcla con la venta del día?",
+      "text": "Si la salida no se anota, el pedido siguiente sale incompleto."
+    },
+    {
+      "title": "¿El cliente pide y hay que ir a contar?",
+      "text": "El código evita abrir cajas para saber si queda."
+    },
+    {
+      "title": "¿Quieres el ejemplo local?",
+      "text": "Cristal es la distribuidora de esta página."
+    }
+  ],
+  "proofTitle": "Una distribuidora en Masatepe",
+  "videos": [
+    {
+      "videoId": "2zifDAwHaIQ",
+      "title": "Distribuidora Cristal",
+      "caption": "Distribuidora Cristal, en Masatepe.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué distribuidora de Masatepe lo usa?",
+      "a": "Distribuidora Cristal."
+    },
+    {
+      "q": "¿Ese video es de Masatepe?",
+      "a": "Sí. Es de Cristal, en Masatepe."
+    },
+    {
+      "q": "¿Puedo separar precio de mayoreo?",
+      "a": "Sí. El producto puede llevar precio de mostrador y de mayorista."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-distribuidora",
+      "label": "Sistema para distribuidora"
+    },
+    {
+      "slug": "sistema-para-distribuidoras-managua",
+      "label": "Sistema para distribuidoras en Managua"
+    }
+  ],
+  "alternateSlug": "software-for-distributors-masatepe",
+  "whatsappText": "Hola, quiero un sistema para mi distribuidora en Masatepe",
+  "demo": {
+    "href": "demos/mi-inventario/distribuidora.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una caja o un saco de la ruta. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

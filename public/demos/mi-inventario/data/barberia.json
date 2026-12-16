@@ -1,0 +1,154 @@
+{
+  "rubro": "barberia",
+  "personal": [
+    "Carlos",
+    "Luis",
+    "Andrés"
+  ],
+  "servicios": [
+    {
+      "id": "c1",
+      "nombre": "Corte clásico",
+      "codigo": "COR-01",
+      "categoria": "Corte",
+      "precio": 150,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "corte",
+      "nombreEn": "Classic cut",
+      "categoriaEn": "Cut"
+    },
+    {
+      "id": "c2",
+      "nombre": "Corte niño",
+      "codigo": "COR-02",
+      "categoria": "Corte",
+      "precio": 100,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "corte",
+      "nombreEn": "Kids cut",
+      "categoriaEn": "Cut"
+    },
+    {
+      "id": "c3",
+      "nombre": "Fade",
+      "codigo": "COR-03",
+      "categoria": "Corte",
+      "precio": 180,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "corte",
+      "nombreEn": "Fade",
+      "categoriaEn": "Cut"
+    },
+    {
+      "id": "b1",
+      "nombre": "Barba",
+      "codigo": "BAR-01",
+      "categoria": "Barba",
+      "precio": 80,
+      "tipoGanancia": "fijo",
+      "ganancia": 30,
+      "icon": "barba",
+      "nombreEn": "Beard",
+      "categoriaEn": "Beard"
+    },
+    {
+      "id": "b2",
+      "nombre": "Corte y barba",
+      "codigo": "BAR-02",
+      "categoria": "Barba",
+      "precio": 220,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "barba",
+      "nombreEn": "Cut and beard",
+      "categoriaEn": "Beard"
+    },
+    {
+      "id": "b3",
+      "nombre": "Afeitado",
+      "codigo": "BAR-03",
+      "categoria": "Barba",
+      "precio": 70,
+      "tipoGanancia": "fijo",
+      "ganancia": 25,
+      "icon": "barba",
+      "nombreEn": "Shave",
+      "categoriaEn": "Beard"
+    },
+    {
+      "id": "e1",
+      "nombre": "Cejas",
+      "codigo": "CEJ-01",
+      "categoria": "Tratamiento",
+      "precio": 50,
+      "tipoGanancia": "fijo",
+      "ganancia": 20,
+      "icon": "cejas",
+      "nombreEn": "Eyebrows",
+      "categoriaEn": "Treatment"
+    },
+    {
+      "id": "k1",
+      "nombre": "Tinte",
+      "codigo": "COL-01",
+      "categoria": "Color",
+      "precio": 350,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 30,
+      "icon": "color",
+      "nombreEn": "Color",
+      "categoriaEn": "Color"
+    },
+    {
+      "id": "d1",
+      "nombre": "Diseño",
+      "codigo": "DIS-01",
+      "categoria": "Corte",
+      "precio": 60,
+      "tipoGanancia": "fijo",
+      "ganancia": 25,
+      "icon": "corte",
+      "nombreEn": "Design",
+      "categoriaEn": "Cut"
+    },
+    {
+      "id": "t1",
+      "nombre": "Mascarilla",
+      "codigo": "TRA-01",
+      "categoria": "Tratamiento",
+      "precio": 120,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 30,
+      "icon": "color",
+      "nombreEn": "Hair mask",
+      "categoriaEn": "Treatment"
+    },
+    {
+      "id": "p1",
+      "nombre": "Peinado",
+      "codigo": "TRA-02",
+      "categoria": "Tratamiento",
+      "precio": 90,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "corte",
+      "nombreEn": "Styling",
+      "categoriaEn": "Treatment"
+    },
+    {
+      "id": "r1",
+      "nombre": "Ritual completo",
+      "codigo": "TRA-03",
+      "categoria": "Tratamiento",
+      "precio": 400,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 35,
+      "icon": "color",
+      "nombreEn": "Full ritual",
+      "categoriaEn": "Treatment"
+    }
+  ]
+}

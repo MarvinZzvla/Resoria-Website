@@ -1,0 +1,62 @@
+{
+  "slug": "sistema-para-panaderias-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para panaderías en Nicaragua | Resoria",
+    "description": "Sistema para panaderías en Nicaragua. Cobro por pieza en barra y mesas si las tienes."
+  },
+  "title": "Sistema para panaderías en Nicaragua",
+  "lede": "Para panaderías en Nicaragua que abren temprano y cobran por pieza. Easy Restaurant registra la venta de la mañana; si hay mesas para café, esas cuentas van aparte.",
+  "pains": [
+    {
+      "title": "¿La mañana se cobra de memoria?",
+      "text": "Pan suelto y docena se anotan mal cuando la fila no para."
+    },
+    {
+      "title": "¿No hay un video de panadería cerca?",
+      "text": "Igual se instala. No usamos un restaurante como prueba falsa."
+    },
+    {
+      "title": "¿Quieres el cierre de la mañana?",
+      "text": "El día queda en caja, no en un cuaderno de panes."
+    }
+  ],
+  "proofTitle": "Recorrido de Easy Restaurant",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "Un vistazo a Easy Restaurant",
+      "caption": "Recorrido del sistema: mesas, cocina y caja.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Instalan en mi panadería?",
+      "a": "Sí. Coordinamos por WhatsApp y lo dejamos cobrando."
+    },
+    {
+      "q": "¿Sirve solo con mostrador?",
+      "a": "Sí. Las mesas son opcionales."
+    },
+    {
+      "q": "¿Es Easy Restaurant?",
+      "a": "Sí. Esta página está pensada para panadería, no para un salón de cena."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-panaderia",
+      "label": "Sistema para panadería"
+    }
+  ],
+  "alternateSlug": "software-for-bakeries-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi panadería en Nicaragua",
+  "demo": {
+    "href": "demos/easy-restaurant/panaderia.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra pan o pastelería en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

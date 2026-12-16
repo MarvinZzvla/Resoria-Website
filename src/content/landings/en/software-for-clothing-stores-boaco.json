@@ -1,0 +1,62 @@
+{
+  "slug": "software-for-clothing-stores-boaco",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for clothing stores in Boaco | Resoria",
+    "description": "Clothing-store software in Boaco. Cardova Kids uses Mi Inventario to charge the piece."
+  },
+  "title": "Software for clothing stores in Boaco",
+  "lede": "In Boaco, Cardova Kids runs clothing with Mi Inventario. The example on this page is that store, not a shop in another city or another trade.",
+  "pains": [
+    {
+      "title": "In Boaco, does a size leave without a note?",
+      "text": "The customer asks and you have to guess if it is still there."
+    },
+    {
+      "title": "Does the tag price miss the register?",
+      "text": "You argue the number with the piece already in the bag."
+    },
+    {
+      "title": "Do you want the Boaco store?",
+      "text": "Cardova Kids is the video."
+    }
+  ],
+  "proofTitle": "A clothing store in Boaco",
+  "videos": [
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, clothing store in Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which store in Boaco uses it?",
+      "a": "Cardova Kids."
+    },
+    {
+      "q": "Is the video from Boaco?",
+      "a": "Yes. It is that clothing store."
+    },
+    {
+      "q": "Does it fit if I carry few sizes?",
+      "a": "Yes. Each piece you load drops when it sells."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-clothing-store",
+      "label": "Software for a clothing store"
+    }
+  ],
+  "alternateSlug": "sistema-para-tiendas-de-ropa-boaco",
+  "whatsappText": "Hi, I want a system for my clothing store in Boaco",
+  "demo": {
+    "href": "demos/mi-inventario/ropa.html",
+    "label": "Try it yourself",
+    "text": "Charge a garment in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

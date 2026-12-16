@@ -1,0 +1,154 @@
+{
+  "rubro": "belleza",
+  "personal": [
+    "María",
+    "Sofía",
+    "Daniela"
+  ],
+  "servicios": [
+    {
+      "id": "b1",
+      "nombre": "Corte dama",
+      "codigo": "COR-D",
+      "categoria": "Cabello",
+      "precio": 200,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "corte",
+      "nombreEn": "Women's cut",
+      "categoriaEn": "Hair"
+    },
+    {
+      "id": "b2",
+      "nombre": "Cepillado",
+      "codigo": "CEP-01",
+      "categoria": "Cabello",
+      "precio": 150,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "corte",
+      "nombreEn": "Blow dry",
+      "categoriaEn": "Hair"
+    },
+    {
+      "id": "b3",
+      "nombre": "Tinte",
+      "codigo": "TIN-01",
+      "categoria": "Color",
+      "precio": 450,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 30,
+      "icon": "color",
+      "nombreEn": "Color",
+      "categoriaEn": "Color"
+    },
+    {
+      "id": "b4",
+      "nombre": "Mechas",
+      "codigo": "MEC-01",
+      "categoria": "Color",
+      "precio": 700,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 30,
+      "icon": "color",
+      "nombreEn": "Highlights",
+      "categoriaEn": "Color"
+    },
+    {
+      "id": "b5",
+      "nombre": "Keratina",
+      "codigo": "KER-01",
+      "categoria": "Tratamiento",
+      "precio": 1200,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 25,
+      "icon": "crema",
+      "nombreEn": "Keratin",
+      "categoriaEn": "Treatment"
+    },
+    {
+      "id": "b6",
+      "nombre": "Tratamiento capilar",
+      "codigo": "TRA-C",
+      "categoria": "Tratamiento",
+      "precio": 350,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 30,
+      "icon": "crema",
+      "nombreEn": "Hair treatment",
+      "categoriaEn": "Treatment"
+    },
+    {
+      "id": "b7",
+      "nombre": "Manicure",
+      "codigo": "MAN-01",
+      "categoria": "Uñas",
+      "precio": 150,
+      "tipoGanancia": "fijo",
+      "ganancia": 60,
+      "icon": "unas",
+      "nombreEn": "Manicure",
+      "categoriaEn": "Nails"
+    },
+    {
+      "id": "b8",
+      "nombre": "Pedicure",
+      "codigo": "PED-01",
+      "categoria": "Uñas",
+      "precio": 180,
+      "tipoGanancia": "fijo",
+      "ganancia": 70,
+      "icon": "unas",
+      "nombreEn": "Pedicure",
+      "categoriaEn": "Nails"
+    },
+    {
+      "id": "b9",
+      "nombre": "Uñas acrílicas",
+      "codigo": "UNA-A",
+      "categoria": "Uñas",
+      "precio": 500,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 35,
+      "icon": "unas",
+      "nombreEn": "Acrylic nails",
+      "categoriaEn": "Nails"
+    },
+    {
+      "id": "b10",
+      "nombre": "Maquillaje",
+      "codigo": "MAQ-01",
+      "categoria": "Rostro",
+      "precio": 400,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 40,
+      "icon": "crema",
+      "nombreEn": "Makeup",
+      "categoriaEn": "Face"
+    },
+    {
+      "id": "b11",
+      "nombre": "Limpieza facial",
+      "codigo": "LIM-F",
+      "categoria": "Rostro",
+      "precio": 350,
+      "tipoGanancia": "porcentaje",
+      "ganancia": 35,
+      "icon": "crema",
+      "nombreEn": "Facial cleansing",
+      "categoriaEn": "Face"
+    },
+    {
+      "id": "b12",
+      "nombre": "Depilación de ceja",
+      "codigo": "CEJ-01",
+      "categoria": "Rostro",
+      "precio": 60,
+      "tipoGanancia": "fijo",
+      "ganancia": 25,
+      "icon": "cejas",
+      "nombreEn": "Eyebrow wax",
+      "categoriaEn": "Face"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "software-for-cafes-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for cafes in Nicaragua | Resoria",
+    "description": "Cafe software for Nicaragua. We install Easy Restaurant at your counter and on the tables inside."
+  },
+  "title": "Software for cafes in Nicaragua",
+  "lede": "If your cafe is in Nicaragua, this page is about installing Easy Restaurant at the counter and, when you have tables, keeping those checks separate from takeaway coffee.",
+  "pains": [
+    {
+      "title": "Is there no cafe video for your city?",
+      "text": "It can still be installed. We do not show a restaurant as if it were your cafe."
+    },
+    {
+      "title": "Do you need a fast morning charge?",
+      "text": "The breakfast line will not wait for a paper ticket."
+    },
+    {
+      "title": "Is support far from the shop?",
+      "text": "We coordinate installation and follow-up on WhatsApp across the country."
+    }
+  ],
+  "proofTitle": "Easy Restaurant tour",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you install in any municipality?",
+      "a": "Yes. We coordinate on WhatsApp and leave it charging in the cafe."
+    },
+    {
+      "q": "Is it the same system as for restaurants?",
+      "a": "Yes, Easy Restaurant. This page is written for a cafe’s pace."
+    },
+    {
+      "q": "Can I start with counter only?",
+      "a": "Yes. Tables can be added when you have them."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-cafe",
+      "label": "Software for a cafe"
+    }
+  ],
+  "alternateSlug": "sistema-para-cafeterias-nicaragua",
+  "whatsappText": "Hi, I want a system for my cafe in Nicaragua",
+  "demo": {
+    "href": "demos/easy-restaurant/cafeteria.html",
+    "label": "Try it yourself",
+    "text": "Charge a coffee or breakfast in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

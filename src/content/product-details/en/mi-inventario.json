@@ -2,7 +2,7 @@
   "slug": "mi-inventario",
   "seo": {
     "title": "Mi Inventario — Inventory Software | Resoria",
-    "description": "Discover Mi Inventario: stock control, alerts and reports. Screenshots, tutorials and success stories."
+    "description": "Discover Mi Inventario: stock, lots, expiration dates, wholesale prices and the register. Demo and success stories."
   },
   "heroGif": "https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif",
   "backLabel": "Back to products",
@@ -10,7 +10,7 @@
     "title": "What is Mi Inventario?",
     "paragraphs": [
       "Mi Inventario is a system to control stock in your store, warehouse, hardware shop or pharmacy with precision.",
-      "Track stock in and out, get low-stock alerts and generate reports to know what to restock and when. Works locally or in the cloud depending on your plan."
+      "Track stock in and out, lots, expiration dates and retail or wholesale prices. Get low-stock alerts and generate reports to know what to restock and when. Works locally or in the cloud depending on your plan."
     ]
   },
   "whoIsItFor": {
@@ -35,8 +35,8 @@
         "imageAlt": "Store shelf with few products remaining"
       },
       {
-        "title": "Less loss and shrinkage",
-        "description": "Spot discrepancies, slow movers and excess stock before they cost you money.",
+        "title": "Lots, expirations and wholesale",
+        "description": "Each product can carry a lot, an expiration date and a wholesale price besides the retail price.",
         "image": "https://images.unsplash.com/photo-1578574577316-4bf89dbc7d88?w=600&auto=format&fit=crop",
         "imageAlt": "Worker checking inventory in a warehouse"
       },
@@ -61,73 +61,28 @@
     ]
   },
   "howItWorks": {
-    "title": "How does it work?",
+    "title": "How it works",
     "steps": [
       {
-        "title": "1. Register products",
-        "description": "Load your catalog with codes, categories, prices and minimum stock levels.",
-        "image": "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=600&auto=format&fit=crop",
-        "imageAlt": "Products organized on store shelves"
+        "title": "Register the product",
+        "description": "Name, prices, quantity, lot and expiration. You can use the barcode."
       },
       {
-        "title": "2. Stock in and out",
-        "description": "Record purchases, sales and adjustments. Stock updates automatically.",
-        "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600&auto=format&fit=crop",
-        "imageAlt": "Goods moving in and out of a warehouse"
+        "title": "Sell and stock drops",
+        "description": "The sale stays in the register and stock is deducted right away."
       },
       {
-        "title": "3. Smart alerts",
-        "description": "Get notified when a product is running low or exceeds ideal stock.",
-        "image": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=600&auto=format&fit=crop",
-        "imageAlt": "Shelf with few products indicating low stock"
-      },
-      {
-        "title": "4. Reports and decisions",
-        "description": "Analyze movements, best sellers and total inventory value.",
-        "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop",
-        "imageAlt": "Dashboard with inventory and sales reports"
+        "title": "See what to restock",
+        "description": "You look at what’s low or about to expire and buy that — not the whole shelf."
       }
     ]
   },
-  "screenshots": {
-    "title": "Screenshots",
-    "items": [
-      {
-        "src": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=900&auto=format&fit=crop",
-        "alt": "Warehouse view in Mi Inventario",
-        "caption": "Product list in stock"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1553413077-190dd305871c?w=900&auto=format&fit=crop",
-        "alt": "Inventory reports in Mi Inventario",
-        "caption": "Monthly movements and reports"
-      },
-      {
-        "src": "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=900&auto=format&fit=crop",
-        "alt": "Low stock alerts in Mi Inventario",
-        "caption": "Automatic restock alerts"
-      }
-    ]
-  },
-  "tutorials": {
-    "title": "Tutorials",
-    "items": [
-      {
-        "videoId": "dQw4w9WgXcQ",
-        "title": "Setting up your initial inventory",
-        "duration": "7 min"
-      },
-      {
-        "videoId": "dQw4w9WgXcQ",
-        "title": "Stock in, out and adjustments",
-        "duration": "6 min"
-      },
-      {
-        "videoId": "dQw4w9WgXcQ",
-        "title": "Reports and stock alerts",
-        "duration": "5 min"
-      }
-    ]
+  "demo": {
+    "href": "demos/mi-inventario/negocio.html",
+    "label": "Try it yourself",
+    "text": "Charge a sale in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
   },
   "successStories": {
     "title": "Success stories",

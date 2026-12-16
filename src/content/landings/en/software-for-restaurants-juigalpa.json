@@ -1,0 +1,66 @@
+{
+  "slug": "software-for-restaurants-juigalpa",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for restaurants in Juigalpa | Resoria",
+    "description": "Restaurant software in Juigalpa. Paris Rica Tentación uses Easy Restaurant for the dining-room check."
+  },
+  "title": "Software for restaurants in Juigalpa",
+  "lede": "Juigalpa does not have to wait for a system built only for Managua. Paris Rica Tentación already charges its dining room with Easy Restaurant: the table is recorded and checkout does not rewrite the order.",
+  "pains": [
+    {
+      "title": "Is support far away?",
+      "text": "We coordinate installation and follow-up on WhatsApp, including Chontales."
+    },
+    {
+      "title": "Is the check written twice?",
+      "text": "If kitchen and checkout do not see the same order, the bill is short or high."
+    },
+    {
+      "title": "Is there a Juigalpa restaurant to watch?",
+      "text": "Paris Rica Tentación is the video on this page."
+    }
+  ],
+  "proofTitle": "A restaurant in Juigalpa",
+  "videos": [
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, in Juigalpa.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which restaurant in Juigalpa uses it?",
+      "a": "Paris Rica Tentación."
+    },
+    {
+      "q": "Do you travel to install it?",
+      "a": "Yes. The visit is scheduled, and support continues on WhatsApp."
+    },
+    {
+      "q": "Does it fit a local menu?",
+      "a": "Yes. You load the dishes and prices. The system does not ship a fixed menu."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    }
+  ],
+  "alternateSlug": "sistema-para-restaurantes-juigalpa",
+  "whatsappText": "Hi, I want a system for my restaurant in Juigalpa",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Try it yourself",
+    "text": "Open a table and charge the check in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

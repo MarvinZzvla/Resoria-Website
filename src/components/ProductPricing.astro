@@ -8,7 +8,8 @@ interface Props {
 }
 
 const { content } = Astro.props;
-const { productsSection, products } = content;
+const { productsSection } = content;
+const products = content.products.filter((product) => product.id !== 'audit-soft');
 
 const accentBorder = {
   orange: 'border-t-resoria-orange',

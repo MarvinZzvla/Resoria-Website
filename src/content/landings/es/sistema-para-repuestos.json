@@ -1,0 +1,63 @@
+{
+  "slug": "sistema-para-repuestos",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para repuestos | Resoria",
+    "description": "Sistema para repuestos. Cada pieza con código, compatible y cantidad en caja."
+  },
+  "title": "Sistema para repuestos",
+  "lede": "Un negocio de repuestos pierde la venta cuando no sabe si esa pieza está. Mi Inventario guarda el código, la cantidad y el precio para contestar en el mostrador sin abrir cajas.",
+  "pains": [
+    {
+      "title": "¿La pieza existe pero nadie la encuentra?",
+      "text": "El cliente se va mientras se busca en estantería."
+    },
+    {
+      "title": "¿Dos códigos parecidos se confunden?",
+      "text": "Se cobra un repuesto y se entrega otro."
+    },
+    {
+      "title": "¿No sabes cuál pieza pedir de nuevo?",
+      "text": "Se repone lo que se recuerda, no lo que sí salió."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Cada repuesto lleva su código?",
+      "a": "Sí. Código, cantidad y precios quedan en la ficha."
+    },
+    {
+      "q": "¿Puedo tener precio de taller y de mostrador?",
+      "a": "Sí. Mayoreo y mostrador pueden ir en el mismo producto."
+    },
+    {
+      "q": "¿La venta baja esa pieza?",
+      "a": "Sí. Al cobrar, la existencia de ese código baja."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-repuestos-nicaragua",
+      "label": "Sistema para repuestos en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-ferreteria",
+      "label": "Sistema para ferretería"
+    },
+    {
+      "slug": "sistema-para-distribuidora",
+      "label": "Sistema para distribuidora"
+    }
+  ],
+  "alternateSlug": "software-for-auto-parts",
+  "whatsappText": "Hola, quiero un sistema para mi negocio de repuestos",
+  "demo": {
+    "href": "demos/mi-inventario/repuestos.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Busca una pieza y cóbrala en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

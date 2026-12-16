@@ -1,0 +1,55 @@
+{
+  "slug": "software-for-auto-parts-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for auto parts in Nicaragua | Resoria",
+    "description": "Auto-parts software for Nicaragua. Each part with a code, quantity, and price in your shop."
+  },
+  "title": "Software for auto parts in Nicaragua",
+  "lede": "For auto-parts shops in Nicaragua: the part is found by code and the sale lowers stock. Mi Inventario is installed at the counter; WhatsApp support continues after.",
+  "pains": [
+    {
+      "title": "Does the customer leave while you search?",
+      "text": "Without a code in the system, the shelf cannot answer in time."
+    },
+    {
+      "title": "Do two similar codes get confused?",
+      "text": "You charge one part and hand over another."
+    },
+    {
+      "title": "Do you want installation outside Managua?",
+      "text": "Yes. We arrange it wherever the shop is."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Does each part get its own code?",
+      "a": "Yes. Code, quantity, and prices on the item."
+    },
+    {
+      "q": "Do you install in Nicaragua?",
+      "a": "Yes. In your auto-parts shop."
+    },
+    {
+      "q": "Is there an auto-parts video?",
+      "a": "Not yet. That is why we do not fill this page with other trades."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-auto-parts",
+      "label": "Software for auto parts"
+    }
+  ],
+  "alternateSlug": "sistema-para-repuestos-nicaragua",
+  "whatsappText": "Hi, I want a system for my auto parts shop in Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/repuestos.html",
+    "label": "Try it yourself",
+    "text": "Find a part and charge it in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

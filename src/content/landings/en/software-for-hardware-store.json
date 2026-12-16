@@ -1,0 +1,59 @@
+{
+  "slug": "software-for-hardware-store",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a hardware store | Resoria",
+    "description": "Hardware-store software. Part code, quantity, and counter or wholesale price."
+  },
+  "title": "Software for a hardware store",
+  "lede": "A hardware store lives on the small part: screw, pipe, fitting. Mi Inventario gives it a code, a quantity, and a price so the counter is not searching boxes or charging last week’s price.",
+  "pains": [
+    {
+      "title": "Are there more parts than lines in the notebook?",
+      "text": "Without a code, two similar screws get sold as one."
+    },
+    {
+      "title": "Does the same item have a wholesale price?",
+      "text": "The counter and the customer buying a case do not pay the same."
+    },
+    {
+      "title": "Does incoming stock miss the warehouse?",
+      "text": "If the receipt is not recorded, quantity lies."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Can each part have its own code?",
+      "a": "Yes. Code, prices, and quantity sit on the same item."
+    },
+    {
+      "q": "Is there a wholesale price?",
+      "a": "Yes. Counter and wholesale can live on one product."
+    },
+    {
+      "q": "Do I get warned when a part runs out?",
+      "a": "Yes. You see what is low so you reorder that reference, not the whole aisle."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-hardware-stores-nicaragua",
+      "label": "Software for hardware stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-auto-parts",
+      "label": "Software for auto parts"
+    }
+  ],
+  "alternateSlug": "sistema-para-ferreteria",
+  "whatsappText": "Hi, I want a system for my hardware store",
+  "demo": {
+    "href": "demos/mi-inventario/ferreteria.html",
+    "label": "Try it yourself",
+    "text": "Charge a part in the browser. You get Sales, Inventory, and the sales report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "sistema-para-ferreterias-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para ferreterías en Nicaragua | Resoria",
+    "description": "Sistema para ferreterías en Nicaragua. Instalamos inventario y caja en tu ferretería, donde esté el local."
+  },
+  "title": "Sistema para ferreterías en Nicaragua",
+  "lede": "Si tu ferretería está en Nicaragua y todavía no hay un video de una ferretería, igual se instala Mi Inventario: piezas por código, entradas a bodega y cobro en mostrador.",
+  "pains": [
+    {
+      "title": "¿No quieres un sistema pensado para una tienda de ropa?",
+      "text": "Aquí el foco es la pieza, el código y la reposición de ferretería."
+    },
+    {
+      "title": "¿La bodega queda atrás del mostrador?",
+      "text": "La entrada se registra para que mostrar y bodega vean el mismo número."
+    },
+    {
+      "title": "¿Atiendes en un pueblo sin otro sistema cerca?",
+      "text": "La instalación se coordina por WhatsApp, no depende de que haya un local filmado al lado."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Hay un video de ferretería?",
+      "a": "Todavía no. Por eso esta página no muestra locales de otro rubro."
+    },
+    {
+      "q": "¿Aun así lo instalan?",
+      "a": "Sí. Lo dejamos cobrando en tu ferretería y el soporte sigue por WhatsApp."
+    },
+    {
+      "q": "¿Sirve si manejo cientos de referencias?",
+      "a": "Sí. Cada una lleva código, cantidad y precios."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-ferreteria",
+      "label": "Sistema para ferretería"
+    },
+    {
+      "slug": "sistema-para-repuestos",
+      "label": "Sistema para repuestos"
+    }
+  ],
+  "alternateSlug": "software-for-hardware-stores-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi ferretería en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/ferreteria.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Factura una pieza en el navegador. Ves Ventas, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

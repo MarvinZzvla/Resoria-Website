@@ -1,0 +1,149 @@
+{
+  "rubro": "supermercado",
+  "productos": [
+    {
+      "id": "s1",
+      "nombre": "Leche entera 1 L",
+      "codigo": "LEC-1",
+      "categoria": "Lácteo",
+      "cantidad": 40,
+      "precioCompra": 30,
+      "precioVenta": 42,
+      "icon": "botella",
+      "nombreEn": "Whole milk 1 L",
+      "categoriaEn": "Dairy"
+    },
+    {
+      "id": "s2",
+      "nombre": "Pan molde",
+      "codigo": "PAN-M",
+      "categoria": "Abarrote",
+      "cantidad": 24,
+      "precioCompra": 35,
+      "precioVenta": 48,
+      "icon": "bolsa",
+      "nombreEn": "Sliced bread",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "s3",
+      "nombre": "Arroz premium 2 lb",
+      "codigo": "ARR-2",
+      "categoria": "Abarrote",
+      "cantidad": 36,
+      "precioCompra": 32,
+      "precioVenta": 45,
+      "icon": "grano",
+      "nombreEn": "Premium rice 2 lb",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "s4",
+      "nombre": "Pollo 1 lb",
+      "codigo": "POL-1",
+      "categoria": "Carnes",
+      "cantidad": 20,
+      "precioCompra": 45,
+      "precioVenta": 58,
+      "icon": "bolsa",
+      "nombreEn": "Chicken 1 lb",
+      "categoriaEn": "Meat"
+    },
+    {
+      "id": "s5",
+      "nombre": "Queso 1 lb",
+      "codigo": "QUE-1",
+      "categoria": "Lácteo",
+      "cantidad": 16,
+      "precioCompra": 70,
+      "precioVenta": 95,
+      "icon": "bolsa",
+      "nombreEn": "Cheese 1 lb",
+      "categoriaEn": "Dairy"
+    },
+    {
+      "id": "s6",
+      "nombre": "Huevos 30",
+      "codigo": "HUE-30",
+      "categoria": "Abarrote",
+      "cantidad": 18,
+      "precioCompra": 130,
+      "precioVenta": 160,
+      "icon": "caja",
+      "nombreEn": "Eggs, 30",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "s7",
+      "nombre": "Aceite 1 L",
+      "codigo": "ACE-1",
+      "categoria": "Abarrote",
+      "cantidad": 28,
+      "precioCompra": 55,
+      "precioVenta": 72,
+      "icon": "botella",
+      "nombreEn": "Oil 1 L",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "s8",
+      "nombre": "Detergente 1 kg",
+      "codigo": "DET-1",
+      "categoria": "Limpieza",
+      "cantidad": 22,
+      "precioCompra": 45,
+      "precioVenta": 65,
+      "icon": "jabon",
+      "nombreEn": "Detergent 1 kg",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "s9",
+      "nombre": "Papel higiénico 4",
+      "codigo": "PAP-4",
+      "categoria": "Limpieza",
+      "cantidad": 30,
+      "precioCompra": 40,
+      "precioVenta": 58,
+      "icon": "caja",
+      "nombreEn": "Toilet paper, 4",
+      "categoriaEn": "Cleaning"
+    },
+    {
+      "id": "s10",
+      "nombre": "Jugo 1 L",
+      "codigo": "JUG-1",
+      "categoria": "Bebida",
+      "cantidad": 24,
+      "precioCompra": 28,
+      "precioVenta": 40,
+      "icon": "botella",
+      "nombreEn": "Juice 1 L",
+      "categoriaEn": "Drinks"
+    },
+    {
+      "id": "s11",
+      "nombre": "Atún lata",
+      "codigo": "ATU-01",
+      "categoria": "Abarrote",
+      "cantidad": 40,
+      "precioCompra": 28,
+      "precioVenta": 40,
+      "icon": "lata",
+      "nombreEn": "Canned tuna",
+      "categoriaEn": "Groceries"
+    },
+    {
+      "id": "s12",
+      "nombre": "Yogurt 1 L",
+      "codigo": "YOG-1",
+      "categoria": "Lácteo",
+      "cantidad": 16,
+      "precioCompra": 48,
+      "precioVenta": 68,
+      "icon": "botella",
+      "nombreEn": "Yogurt 1 L",
+      "categoriaEn": "Dairy"
+    }
+  ]
+}

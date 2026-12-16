@@ -1,0 +1,63 @@
+{
+  "slug": "sistema-para-miscelanea",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para miscelánea | Resoria",
+    "description": "Sistema para miscelánea. Muchos productos distintos, un precio en caja y stock al vender."
+  },
+  "title": "Sistema para miscelánea",
+  "lede": "Una miscelánea no es una sola góndola: escolar, higiene, pilas, dulce. Mi Inventario separa cada producto para que el precio de caja no dependa de quién está atendiendo.",
+  "pains": [
+    {
+      "title": "¿Hay demasiados productos para un solo cuaderno?",
+      "text": "Lo chico se vende y nadie anota que se acabó."
+    },
+    {
+      "title": "¿Dos personas cobran precios distintos?",
+      "text": "Sin lista en el sistema, el mismo artículo sale a dos precios."
+    },
+    {
+      "title": "¿Repones lo que se ve, no lo que rota?",
+      "text": "El estante lleno esconde lo que sí se vende todas las semanas."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Sirve si vendo de todo un poco?",
+      "a": "Sí. Cada producto lleva nombre, precio y cantidad."
+    },
+    {
+      "q": "¿Puedo buscar sin código de barras?",
+      "a": "Sí. Por nombre o por código, si lo tiene."
+    },
+    {
+      "q": "¿Veo qué se está acabando?",
+      "a": "Sí. La existencia baja con la venta y marcas lo que está bajo."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-miscelaneas-nicaragua",
+      "label": "Sistema para misceláneas en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-abarroteria",
+      "label": "Sistema para abarrotería"
+    },
+    {
+      "slug": "sistema-para-pulperia",
+      "label": "Sistema para pulpería"
+    }
+  ],
+  "alternateSlug": "software-for-variety-store",
+  "whatsappText": "Hola, quiero un sistema para mi miscelánea",
+  "demo": {
+    "href": "demos/mi-inventario/miscelanea.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra escolar, higiene o pilas en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

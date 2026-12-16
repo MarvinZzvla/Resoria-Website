@@ -1,0 +1,692 @@
+{
+  "mesas": [
+    {
+      "id": 1,
+      "number": 1,
+      "area": "Barra",
+      "areaEn": "Bar"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "area": "Barra",
+      "areaEn": "Bar"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "area": "Barra",
+      "areaEn": "Bar"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "area": "Barra",
+      "areaEn": "Bar"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "area": "Barra",
+      "areaEn": "Bar"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "area": "Barra",
+      "areaEn": "Bar"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "area": "Barra",
+      "areaEn": "Bar"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "area": "Barra",
+      "areaEn": "Bar"
+    }
+  ],
+  "joined": {
+    "8": 3
+  },
+  "billing": [
+    5
+  ],
+  "categorias": [
+    "Entrada",
+    "Trago",
+    "Cerveza",
+    "Snack"
+  ],
+  "productos": [
+    {
+      "id": "p1",
+      "nombre": "Nachos",
+      "categoria": "Entrada",
+      "precio": 180,
+      "stock": 20,
+      "minimo": 6,
+      "costo": 70,
+      "nombreEn": "Nachos",
+      "categoriaEn": "Starter"
+    },
+    {
+      "id": "p2",
+      "nombre": "Alitas BBQ",
+      "categoria": "Entrada",
+      "precio": 160,
+      "stock": 16,
+      "minimo": 5,
+      "costo": 65,
+      "nombreEn": "BBQ wings",
+      "categoriaEn": "Starter"
+    },
+    {
+      "id": "p3",
+      "nombre": "Mojito",
+      "categoria": "Trago",
+      "precio": 120,
+      "stock": 30,
+      "minimo": 8,
+      "costo": 35,
+      "nombreEn": "Mojito",
+      "categoriaEn": "Cocktail"
+    },
+    {
+      "id": "p4",
+      "nombre": "Cuba libre",
+      "categoria": "Trago",
+      "precio": 110,
+      "stock": 28,
+      "minimo": 8,
+      "costo": 32,
+      "nombreEn": "Cuba libre",
+      "categoriaEn": "Cocktail"
+    },
+    {
+      "id": "p5",
+      "nombre": "Piña colada",
+      "categoria": "Trago",
+      "precio": 130,
+      "stock": 18,
+      "minimo": 6,
+      "costo": 40,
+      "nombreEn": "Piña colada",
+      "categoriaEn": "Cocktail"
+    },
+    {
+      "id": "p6",
+      "nombre": "Gin tonic",
+      "categoria": "Trago",
+      "precio": 140,
+      "stock": 0,
+      "minimo": 6,
+      "costo": 45,
+      "nombreEn": "Gin and tonic",
+      "categoriaEn": "Cocktail"
+    },
+    {
+      "id": "p7",
+      "nombre": "Cerveza nacional",
+      "categoria": "Cerveza",
+      "precio": 60,
+      "stock": 48,
+      "minimo": 12,
+      "costo": 28,
+      "nombreEn": "Local beer",
+      "categoriaEn": "Beer"
+    },
+    {
+      "id": "p8",
+      "nombre": "Cerveza importada",
+      "categoria": "Cerveza",
+      "precio": 90,
+      "stock": 24,
+      "minimo": 8,
+      "costo": 45,
+      "nombreEn": "Import beer",
+      "categoriaEn": "Beer"
+    },
+    {
+      "id": "p9",
+      "nombre": "Michelada",
+      "categoria": "Cerveza",
+      "precio": 75,
+      "stock": 22,
+      "minimo": 8,
+      "costo": 30,
+      "nombreEn": "Michelada",
+      "categoriaEn": "Beer"
+    },
+    {
+      "id": "p10",
+      "nombre": "Tequeños",
+      "categoria": "Snack",
+      "precio": 100,
+      "stock": 15,
+      "minimo": 5,
+      "costo": 40,
+      "nombreEn": "Cheese sticks",
+      "categoriaEn": "Snack"
+    },
+    {
+      "id": "p11",
+      "nombre": "Papas fritas",
+      "categoria": "Snack",
+      "precio": 70,
+      "stock": 25,
+      "minimo": 8,
+      "costo": 22,
+      "nombreEn": "French fries",
+      "categoriaEn": "Snack"
+    },
+    {
+      "id": "p12",
+      "nombre": "Agua",
+      "categoria": "Snack",
+      "precio": 25,
+      "stock": 40,
+      "minimo": 12,
+      "costo": 8,
+      "nombreEn": "Water",
+      "categoriaEn": "Snack"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "e1",
+      "nombre": "Ana",
+      "rol": "Mesera",
+      "activo": true,
+      "salario": 9000,
+      "tipoSalario": "mensual",
+      "rolEn": "Waitress"
+    },
+    {
+      "id": "e2",
+      "nombre": "Luis",
+      "rol": "Bartender",
+      "activo": true,
+      "salario": 11000,
+      "tipoSalario": "mensual",
+      "rolEn": "Bartender"
+    },
+    {
+      "id": "e3",
+      "nombre": "María",
+      "rol": "Caja",
+      "activo": true,
+      "salario": 450,
+      "tipoSalario": "diario",
+      "rolEn": "Cashier"
+    }
+  ],
+  "asistencias": [
+    {
+      "empleadoId": "e1",
+      "dia": 1,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "entrada": "08:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 3,
+      "libre": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 4,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "entrada": "08:15",
+      "salida": "16:00",
+      "horas": 7.75,
+      "extras": 0,
+      "descuento": 0.25
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 10,
+      "entrada": "08:00",
+      "salida": "16:30",
+      "horas": 8,
+      "extras": 0.5,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 1,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 2,
+      "entrada": "07:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 2,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 7,
+      "libre": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 11,
+      "entrada": "07:20",
+      "salida": "15:00",
+      "horas": 7.67,
+      "extras": 0,
+      "descuento": 0.33
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 1,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 2,
+      "entrada": "09:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 6,
+      "libre": true
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 12,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    }
+  ],
+  "gastosEmpleado": [
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "descripcion": "Adelanto de salario",
+      "monto": 800
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "descripcion": "Uniforme",
+      "monto": 180
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "descripcion": "Adelanto de salario",
+      "monto": 1200
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "descripcion": "Almuerzo",
+      "monto": 150
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "descripcion": "Adelanto de salario",
+      "monto": 400
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "descripcion": "Transporte",
+      "monto": 80
+    }
+  ],
+  "cupones": [
+    {
+      "codigo": "MESA10",
+      "tipo": "porcentaje",
+      "valor": 10,
+      "usado": false
+    }
+  ],
+  "ordenes": [
+    {
+      "id": "o1",
+      "mesaId": 1,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i1",
+          "nombre": "Mojito",
+          "precio": 120,
+          "qty": 2,
+          "note": "",
+          "delivered": false
+        },
+        {
+          "id": "i2",
+          "nombre": "Nachos",
+          "precio": 180,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "mesaId": 3,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i3",
+          "nombre": "Cerveza nacional",
+          "precio": 60,
+          "qty": 4,
+          "note": "Bien frías",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "mesaId": 8,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i4",
+          "nombre": "Cuba libre",
+          "precio": 110,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "mesaId": 5,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i5",
+          "nombre": "Alitas BBQ",
+          "precio": 160,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        },
+        {
+          "id": "i6",
+          "nombre": "Michelada",
+          "precio": 75,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    }
+  ],
+  "ventas": [
+    {
+      "id": "v1",
+      "mesa": 2,
+      "total": 240,
+      "metodo": "Efectivo",
+      "desc": "Mojito x2",
+      "items": [
+        {
+          "nombre": "Mojito",
+          "precio": 120,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "mesa": 4,
+      "total": 180,
+      "metodo": "Tarjeta",
+      "desc": "Nachos",
+      "items": [
+        {
+          "nombre": "Nachos",
+          "precio": 180,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "dias": 1,
+      "mesa": 1,
+      "total": 300,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Cerveza nacional",
+          "precio": 60,
+          "qty": 5
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "dias": 3,
+      "mesa": 6,
+      "total": 240,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Piña colada",
+          "precio": 130,
+          "qty": 1
+        },
+        {
+          "nombre": "Cuba libre",
+          "precio": 110,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "dias": 6,
+      "mesa": 3,
+      "total": 320,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Alitas BBQ",
+          "precio": 160,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "dias": 9,
+      "mesa": 5,
+      "total": 280,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Nachos",
+          "precio": 180,
+          "qty": 1
+        },
+        {
+          "nombre": "Tequeños",
+          "precio": 100,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "dias": 12,
+      "mesa": 2,
+      "total": 90,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Cerveza importada",
+          "precio": 90,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "dias": 16,
+      "mesa": 7,
+      "total": 370,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Mojito",
+          "precio": 120,
+          "qty": 2
+        },
+        {
+          "nombre": "Papas fritas",
+          "precio": 70,
+          "qty": 1
+        },
+        {
+          "nombre": "Cerveza nacional",
+          "precio": 60,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "dias": 20,
+      "mesa": 4,
+      "total": 220,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Cuba libre",
+          "precio": 110,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "dias": 24,
+      "mesa": 1,
+      "total": 390,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Piña colada",
+          "precio": 130,
+          "qty": 3
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "dias": 28,
+      "mesa": 3,
+      "total": 160,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Alitas BBQ",
+          "precio": 160,
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "caja": {
+    "open": true,
+    "opening": 800
+  },
+  "categoriasEn": [
+    "Starter",
+    "Cocktail",
+    "Beer",
+    "Snack"
+  ]
+}

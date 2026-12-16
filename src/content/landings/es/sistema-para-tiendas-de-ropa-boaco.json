@@ -1,0 +1,62 @@
+{
+  "slug": "sistema-para-tiendas-de-ropa-boaco",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para tiendas de ropa en Boaco | Resoria",
+    "description": "Sistema para tiendas de ropa en Boaco. Cardova Kids usa Mi Inventario para cobrar la prenda."
+  },
+  "title": "Sistema para tiendas de ropa en Boaco",
+  "lede": "En Boaco, Cardova Kids lleva la ropa con Mi Inventario. El ejemplo de esta página es esa tienda, no un local de otra ciudad ni de otro rubro.",
+  "pains": [
+    {
+      "title": "¿En Boaco la talla se va y no se anota?",
+      "text": "El cliente pregunta y hay que adivinar si queda."
+    },
+    {
+      "title": "¿El precio de la etiqueta no es el de caja?",
+      "text": "Se discute el número con la prenda ya en la bolsa."
+    },
+    {
+      "title": "¿Quieres ver la tienda de Boaco?",
+      "text": "Cardova Kids es el video."
+    }
+  ],
+  "proofTitle": "Una tienda de ropa en Boaco",
+  "videos": [
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, tienda de ropa en Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué tienda de Boaco lo usa?",
+      "a": "Cardova Kids."
+    },
+    {
+      "q": "¿El video es de Boaco?",
+      "a": "Sí. Es de esa tienda de ropa."
+    },
+    {
+      "q": "¿Sirve si vendo pocas tallas?",
+      "a": "Sí. Cada pieza que cargues baja cuando se vende."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-tienda-de-ropa",
+      "label": "Sistema para tienda de ropa"
+    }
+  ],
+  "alternateSlug": "software-for-clothing-stores-boaco",
+  "whatsappText": "Hola, quiero un sistema para mi tienda de ropa en Boaco",
+  "demo": {
+    "href": "demos/mi-inventario/ropa.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una prenda en el navegador. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

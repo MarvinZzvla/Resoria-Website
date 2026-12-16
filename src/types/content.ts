@@ -53,6 +53,9 @@ export interface SiteContent {
     success: string;
     contact: string;
     langSwitch: string;
+    systems: string;
+    systemsGeneral: string;
+    systemsNicaragua: string;
   };
   hero: {
     headlinePrefix: string;

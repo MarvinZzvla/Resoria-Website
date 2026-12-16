@@ -1,0 +1,63 @@
+{
+  "slug": "software-for-variety-store",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for a variety store | Resoria",
+    "description": "Variety-store software. Many different products, one price at the register, stock when you sell."
+  },
+  "title": "Software for a variety store",
+  "lede": "A variety store is not one aisle: school supplies, soap, batteries, candy. Mi Inventario separates each product so the register price does not depend on who is at the counter.",
+  "pains": [
+    {
+      "title": "Are there too many items for one notebook?",
+      "text": "The small thing sells and nobody notes that it ran out."
+    },
+    {
+      "title": "Do two people charge different prices?",
+      "text": "Without a price in the system, the same item leaves at two numbers."
+    },
+    {
+      "title": "Do you restock what you see, not what sells?",
+      "text": "A full shelf hides what actually moves every week."
+    }
+  ],
+  "proofTitle": "How it looks in real businesses",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Does it work if I sell a bit of everything?",
+      "a": "Yes. Each product has a name, a price, and a quantity."
+    },
+    {
+      "q": "Can I search without a barcode?",
+      "a": "Yes. By name, or by code if it has one."
+    },
+    {
+      "q": "Can I see what is running out?",
+      "a": "Yes. Stock drops with the sale and you mark what is low."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-variety-stores-nicaragua",
+      "label": "Software for variety stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-grocery-store",
+      "label": "Software for a grocery store"
+    },
+    {
+      "slug": "software-for-convenience-store",
+      "label": "Software for a convenience store"
+    }
+  ],
+  "alternateSlug": "sistema-para-miscelanea",
+  "whatsappText": "Hi, I want a system for my variety store",
+  "demo": {
+    "href": "demos/mi-inventario/miscelanea.html",
+    "label": "Try it yourself",
+    "text": "Charge school supplies, soap, or batteries in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

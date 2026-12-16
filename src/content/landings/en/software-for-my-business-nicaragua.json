@@ -1,0 +1,128 @@
+{
+  "slug": "software-for-my-business-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for my business in Nicaragua | Resoria",
+    "description": "Software for your business in Nicaragua. Easy Restaurant or Mi Inventario, with installation in the country."
+  },
+  "title": "Software for my business in Nicaragua",
+  "lede": "If your business is in Nicaragua and you have not chosen a system yet, both paths are here with a focus on local installation: Easy Restaurant for tables, Mi Inventario for products.",
+  "pains": [
+    {
+      "title": "Not sure if you need food service or inventory?",
+      "text": "A table accumulates a check. A shelf deducts a piece."
+    },
+    {
+      "title": "Do you want someone to install in your city?",
+      "text": "We coordinate on WhatsApp and leave the system charging."
+    },
+    {
+      "title": "Do you want real cases from the country?",
+      "text": "This page has videos of restaurants and of businesses on Mi Inventario."
+    }
+  ],
+  "proofTitle": "Businesses already using it in Nicaragua",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    },
+    {
+      "videoId": "t8EVyd6Bdyc",
+      "title": "Portico",
+      "caption": "Portico, restaurant in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "7wtBDYfLELk",
+      "title": "Flor de Pochote",
+      "caption": "Flor de Pochote, restaurant in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, in La Concepción.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, in Juigalpa.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "3O_uIsx7nGU",
+      "title": "Barbershop Benthi",
+      "caption": "Barbershop Benthi, barbershop in Masaya.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "t6ayRz5tLOY",
+      "title": "Distribuidora Krizar",
+      "caption": "Distribuidora Krizar, in Managua.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "2zifDAwHaIQ",
+      "title": "Distribuidora Cristal",
+      "caption": "Distribuidora Cristal, in Masatepe.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, clothing store in Boaco.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "oEGwoQrp6fo",
+      "title": "Maquillarte Cardova",
+      "caption": "Maquillarte Cardova, makeup store in Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which one if I have a restaurant in Nicaragua?",
+      "a": "Easy Restaurant. Tables, kitchen, and checkout."
+    },
+    {
+      "q": "What if I sell products?",
+      "a": "Mi Inventario. Price, stock, and the invoice for the sale in the store."
+    },
+    {
+      "q": "Can I write before I choose?",
+      "a": "Yes. Tell us what you sell and which city you are in."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-my-business",
+      "label": "Software for my business"
+    }
+  ],
+  "alternateSlug": "sistema-para-mi-negocio-nicaragua",
+  "whatsappText": "Hi, I want a system for my business in Nicaragua",
+  "choices": [
+    {
+      "productId": "easy-restaurant",
+      "title": "Easy Restaurant",
+      "text": "For table service in Nicaragua: restaurant, cafe, bar, pizzeria, or bakery."
+    },
+    {
+      "productId": "mi-inventario",
+      "title": "Mi Inventario",
+      "text": "For product sales in Nicaragua: convenience store, grocery, pharmacy, hardware store, or shop."
+    }
+  ],
+  "demo": {
+    "href": "demos/mi-inventario/negocio.html",
+    "label": "Try it yourself",
+    "text": "Charge a sale in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

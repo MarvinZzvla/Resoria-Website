@@ -1,0 +1,59 @@
+{
+  "slug": "sistema-para-belleza-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para belleza en Nicaragua | Resoria",
+    "description": "Sistema para belleza en Nicaragua. El salón cobra el servicio y descuenta el producto. La tienda de maquillaje es otro rubro."
+  },
+  "title": "Sistema para belleza en Nicaragua",
+  "lede": "Para salones en Nicaragua que cobran el servicio y el producto del estante. La instalación se coordina por WhatsApp en la ciudad que atiendas.",
+  "pains": [
+    {
+      "title": "¿El producto del servicio no se anota?",
+      "text": "Sale del estante y el conteo de la semana no lo explica."
+    },
+    {
+      "title": "¿Tu salón no tiene un video cerca?",
+      "text": "Igual se instala. El caso filmado de Boaco es una tienda de maquillaje, no un salón."
+    },
+    {
+      "title": "¿El precio del kit cambió?",
+      "text": "Caja tiene que cobrar el de hoy."
+    }
+  ],
+  "proofTitle": "Salones en Nicaragua",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Hay un salón filmado en Nicaragua?",
+      "a": "No. En Boaco está Maquillarte Cardova, una tienda de maquillaje."
+    },
+    {
+      "q": "¿Instalan en mi ciudad?",
+      "a": "Sí. Coordinamos por WhatsApp."
+    },
+    {
+      "q": "¿Puedo marcar vencimiento en tintes?",
+      "a": "Sí. Lote y fecha van en el producto que lo necesite."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-belleza",
+      "label": "Sistema para belleza"
+    },
+    {
+      "slug": "sistema-para-belleza-boaco",
+      "label": "Sistema para belleza en Boaco"
+    }
+  ],
+  "alternateSlug": "software-for-beauty-salons-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi local de belleza en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/belleza.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra un servicio de belleza en el navegador. Ves Ventas, Servicios y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

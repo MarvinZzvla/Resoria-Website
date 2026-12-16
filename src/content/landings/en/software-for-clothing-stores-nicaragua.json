@@ -1,0 +1,66 @@
+{
+  "slug": "software-for-clothing-stores-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for clothing stores in Nicaragua | Resoria",
+    "description": "Clothing-store software for Nicaragua. Size, price, and stock. There is a case in Boaco."
+  },
+  "title": "Software for clothing stores in Nicaragua",
+  "lede": "For clothing stores in Nicaragua. Mi Inventario lowers the piece when you charge. Cardova Kids, in Boaco, already uses it; in other cities installation is arranged on WhatsApp.",
+  "pains": [
+    {
+      "title": "Do you offer a size that already left?",
+      "text": "Without a record, the size in your head is wrong."
+    },
+    {
+      "title": "Is your store outside Boaco?",
+      "text": "It can still be installed. Boaco is a local example, not the limit."
+    },
+    {
+      "title": "Does the seasonal price miss the register?",
+      "text": "Update the price and the system charges the new one."
+    }
+  ],
+  "proofTitle": "A clothing store in Boaco",
+  "videos": [
+    {
+      "videoId": "6GhrwW2snlI",
+      "title": "Cardova Kids",
+      "caption": "Cardova Kids, clothing store in Boaco.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is there a clothing store in Nicaragua?",
+      "a": "Yes. Cardova Kids, in Boaco."
+    },
+    {
+      "q": "Do you install in my city?",
+      "a": "Yes. We coordinate on WhatsApp."
+    },
+    {
+      "q": "Does each piece drop when it sells?",
+      "a": "Yes. That item’s quantity is deducted at the register."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-clothing-store",
+      "label": "Software for a clothing store"
+    },
+    {
+      "slug": "software-for-clothing-stores-boaco",
+      "label": "Software for clothing stores in Boaco"
+    }
+  ],
+  "alternateSlug": "sistema-para-tiendas-de-ropa-nicaragua",
+  "whatsappText": "Hi, I want a system for my clothing store in Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/ropa.html",
+    "label": "Try it yourself",
+    "text": "Charge a garment in the browser. You get Sales, Products, Inventory, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

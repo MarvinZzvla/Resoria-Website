@@ -1,0 +1,74 @@
+{
+  "slug": "software-for-cafe",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for a cafe | Resoria",
+    "description": "Cafe software. Charge at the counter, keep an inside table open, and see the morning close."
+  },
+  "title": "Software for a cafe",
+  "lede": "A cafe runs from the counter: coffee, pastry, and maybe a table inside. Easy Restaurant rings the counter and, when someone sits, keeps that check separate.",
+  "pains": [
+    {
+      "title": "Does the morning line have to wait?",
+      "text": "Writing on paper with people at the counter slows the register."
+    },
+    {
+      "title": "Does the inside table mix with takeaway?",
+      "text": "A coffee to go and a table check should not share one scrap of paper."
+    },
+    {
+      "title": "Do you lose the morning sales before lunch?",
+      "text": "Without a close, the early shift disappears into the lunch shift."
+    }
+  ],
+  "proofTitle": "Easy Restaurant tour",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does it work if almost everything is counter service?",
+      "a": "Yes. The counter is the fast sale. A table stays separate when you have one."
+    },
+    {
+      "q": "Can I load a short menu?",
+      "a": "Yes. Coffee, breakfast, and whatever you sell, each with a price."
+    },
+    {
+      "q": "Does the close keep the morning?",
+      "a": "You see the day’s sales. The charge is what got recorded."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-cafes-nicaragua",
+      "label": "Software for cafes in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    },
+    {
+      "slug": "software-for-bakery",
+      "label": "Software for a bakery"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    }
+  ],
+  "alternateSlug": "sistema-para-cafeteria",
+  "whatsappText": "Hi, I want a system for my cafe",
+  "demo": {
+    "href": "demos/easy-restaurant/cafeteria.html",
+    "label": "Try it yourself",
+    "text": "Charge a coffee or breakfast in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

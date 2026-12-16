@@ -1,0 +1,707 @@
+{
+  "mesas": [
+    {
+      "id": 1,
+      "number": 1,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    },
+    {
+      "id": 2,
+      "number": 2,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    },
+    {
+      "id": 3,
+      "number": 3,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    },
+    {
+      "id": 4,
+      "number": 4,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    },
+    {
+      "id": 5,
+      "number": 5,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    },
+    {
+      "id": 6,
+      "number": 6,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    },
+    {
+      "id": 7,
+      "number": 7,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    },
+    {
+      "id": 8,
+      "number": 8,
+      "area": "Mostrador",
+      "areaEn": "Counter"
+    }
+  ],
+  "joined": {
+    "8": 3
+  },
+  "billing": [
+    5
+  ],
+  "categorias": [
+    "Pan",
+    "Pastelería",
+    "Bebida",
+    "Combo"
+  ],
+  "productos": [
+    {
+      "id": "p1",
+      "nombre": "Baguette",
+      "categoria": "Pan",
+      "precio": 35,
+      "stock": 40,
+      "minimo": 12,
+      "costo": 12,
+      "nombreEn": "Baguette",
+      "categoriaEn": "Bread"
+    },
+    {
+      "id": "p2",
+      "nombre": "Pan dulce",
+      "categoria": "Pan",
+      "precio": 15,
+      "stock": 60,
+      "minimo": 20,
+      "costo": 5,
+      "nombreEn": "Sweet bread",
+      "categoriaEn": "Bread"
+    },
+    {
+      "id": "p3",
+      "nombre": "Concha",
+      "categoria": "Pan",
+      "precio": 20,
+      "stock": 48,
+      "minimo": 15,
+      "costo": 7,
+      "nombreEn": "Concha bun",
+      "categoriaEn": "Bread"
+    },
+    {
+      "id": "p4",
+      "nombre": "Rosquilla",
+      "categoria": "Pan",
+      "precio": 25,
+      "stock": 36,
+      "minimo": 12,
+      "costo": 8,
+      "nombreEn": "Rosquilla",
+      "categoriaEn": "Bread"
+    },
+    {
+      "id": "p5",
+      "nombre": "Queque",
+      "categoria": "Pastelería",
+      "precio": 180,
+      "stock": 0,
+      "minimo": 4,
+      "costo": 70,
+      "nombreEn": "Cake",
+      "categoriaEn": "Pastry"
+    },
+    {
+      "id": "p6",
+      "nombre": "Tres leches",
+      "categoria": "Pastelería",
+      "precio": 90,
+      "stock": 12,
+      "minimo": 4,
+      "costo": 35,
+      "nombreEn": "Tres leches",
+      "categoriaEn": "Pastry"
+    },
+    {
+      "id": "p7",
+      "nombre": "Galletas (bolsa)",
+      "categoria": "Pastelería",
+      "precio": 40,
+      "stock": 22,
+      "minimo": 8,
+      "costo": 15,
+      "nombreEn": "Cookies (bag)",
+      "categoriaEn": "Pastry"
+    },
+    {
+      "id": "p8",
+      "nombre": "Pastel de chocolate",
+      "categoria": "Pastelería",
+      "precio": 200,
+      "stock": 6,
+      "minimo": 3,
+      "costo": 80,
+      "nombreEn": "Chocolate cake",
+      "categoriaEn": "Pastry"
+    },
+    {
+      "id": "p9",
+      "nombre": "Café",
+      "categoria": "Bebida",
+      "precio": 35,
+      "stock": 40,
+      "minimo": 10,
+      "costo": 10,
+      "nombreEn": "Coffee",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p10",
+      "nombre": "Chocolate caliente",
+      "categoria": "Bebida",
+      "precio": 40,
+      "stock": 28,
+      "minimo": 8,
+      "costo": 12,
+      "nombreEn": "Hot chocolate",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p11",
+      "nombre": "Agua",
+      "categoria": "Bebida",
+      "precio": 25,
+      "stock": 50,
+      "minimo": 12,
+      "costo": 8,
+      "nombreEn": "Water",
+      "categoriaEn": "Drink"
+    },
+    {
+      "id": "p12",
+      "nombre": "Docena de conchas",
+      "categoria": "Combo",
+      "precio": 180,
+      "stock": 10,
+      "minimo": 4,
+      "costo": 70,
+      "nombreEn": "Dozen conchas",
+      "categoriaEn": "Combo"
+    }
+  ],
+  "empleados": [
+    {
+      "id": "e1",
+      "nombre": "Ana",
+      "rol": "Mostrador",
+      "activo": true,
+      "salario": 9000,
+      "tipoSalario": "mensual",
+      "rolEn": "Counter"
+    },
+    {
+      "id": "e2",
+      "nombre": "Luis",
+      "rol": "Horneo",
+      "activo": true,
+      "salario": 11000,
+      "tipoSalario": "mensual",
+      "rolEn": "Baker"
+    },
+    {
+      "id": "e3",
+      "nombre": "María",
+      "rol": "Caja",
+      "activo": true,
+      "salario": 450,
+      "tipoSalario": "diario",
+      "rolEn": "Cashier"
+    }
+  ],
+  "asistencias": [
+    {
+      "empleadoId": "e1",
+      "dia": 1,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "entrada": "08:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 3,
+      "libre": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 4,
+      "entrada": "08:00",
+      "salida": "16:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "entrada": "08:15",
+      "salida": "16:00",
+      "horas": 7.75,
+      "extras": 0,
+      "descuento": 0.25
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 10,
+      "entrada": "08:00",
+      "salida": "16:30",
+      "horas": 8,
+      "extras": 0.5,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 1,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 2,
+      "entrada": "07:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 2,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 7,
+      "libre": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "entrada": "07:00",
+      "salida": "15:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 11,
+      "entrada": "07:20",
+      "salida": "15:00",
+      "horas": 7.67,
+      "extras": 0,
+      "descuento": 0.33
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 1,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 2,
+      "entrada": "09:00",
+      "salida": "18:00",
+      "horas": 8,
+      "extras": 1,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 6,
+      "libre": true
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 12,
+      "entrada": "09:00",
+      "salida": "17:00",
+      "horas": 8,
+      "extras": 0,
+      "descuento": 0,
+      "feriado": true
+    }
+  ],
+  "gastosEmpleado": [
+    {
+      "empleadoId": "e1",
+      "dia": 2,
+      "descripcion": "Adelanto de salario",
+      "monto": 800
+    },
+    {
+      "empleadoId": "e1",
+      "dia": 6,
+      "descripcion": "Uniforme",
+      "monto": 180
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 4,
+      "descripcion": "Adelanto de salario",
+      "monto": 1200
+    },
+    {
+      "empleadoId": "e2",
+      "dia": 8,
+      "descripcion": "Almuerzo",
+      "monto": 150
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 3,
+      "descripcion": "Adelanto de salario",
+      "monto": 400
+    },
+    {
+      "empleadoId": "e3",
+      "dia": 9,
+      "descripcion": "Transporte",
+      "monto": 80
+    }
+  ],
+  "cupones": [
+    {
+      "codigo": "MESA10",
+      "tipo": "porcentaje",
+      "valor": 10,
+      "usado": false
+    }
+  ],
+  "ordenes": [
+    {
+      "id": "o1",
+      "mesaId": 1,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i1",
+          "nombre": "Docena de conchas",
+          "precio": 180,
+          "qty": 1,
+          "note": "",
+          "delivered": false
+        },
+        {
+          "id": "i2",
+          "nombre": "Café",
+          "precio": 35,
+          "qty": 2,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o2",
+      "mesaId": 3,
+      "status": "pending",
+      "items": [
+        {
+          "id": "i3",
+          "nombre": "Pastel de chocolate",
+          "precio": 200,
+          "qty": 1,
+          "note": "Para llevar",
+          "delivered": false
+        }
+      ]
+    },
+    {
+      "id": "o3",
+      "mesaId": 8,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i4",
+          "nombre": "Baguette",
+          "precio": 35,
+          "qty": 3,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    },
+    {
+      "id": "o4",
+      "mesaId": 5,
+      "status": "delivered",
+      "items": [
+        {
+          "id": "i5",
+          "nombre": "Tres leches",
+          "precio": 90,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        },
+        {
+          "id": "i6",
+          "nombre": "Chocolate caliente",
+          "precio": 40,
+          "qty": 1,
+          "note": "",
+          "delivered": true
+        }
+      ]
+    }
+  ],
+  "ventas": [
+    {
+      "id": "v1",
+      "mesa": 2,
+      "total": 70,
+      "metodo": "Efectivo",
+      "desc": "Baguette x2",
+      "items": [
+        {
+          "nombre": "Baguette",
+          "precio": 35,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "mesa": 4,
+      "total": 180,
+      "metodo": "Tarjeta",
+      "desc": "Docena de conchas",
+      "items": [
+        {
+          "nombre": "Docena de conchas",
+          "precio": 180,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "dias": 1,
+      "mesa": 1,
+      "total": 125,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Tres leches",
+          "precio": 90,
+          "qty": 1
+        },
+        {
+          "nombre": "Café",
+          "precio": 35,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "dias": 3,
+      "mesa": 6,
+      "total": 100,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Concha",
+          "precio": 20,
+          "qty": 3
+        },
+        {
+          "nombre": "Chocolate caliente",
+          "precio": 40,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "dias": 6,
+      "mesa": 3,
+      "total": 200,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Pastel de chocolate",
+          "precio": 200,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "dias": 9,
+      "mesa": 5,
+      "total": 110,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Baguette",
+          "precio": 35,
+          "qty": 1
+        },
+        {
+          "nombre": "Galletas (bolsa)",
+          "precio": 40,
+          "qty": 1
+        },
+        {
+          "nombre": "Café",
+          "precio": 35,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v7",
+      "dias": 12,
+      "mesa": 2,
+      "total": 40,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Galletas (bolsa)",
+          "precio": 40,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v8",
+      "dias": 16,
+      "mesa": 7,
+      "total": 160,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Pan dulce",
+          "precio": 15,
+          "qty": 6
+        },
+        {
+          "nombre": "Rosquilla",
+          "precio": 25,
+          "qty": 2
+        },
+        {
+          "nombre": "Café",
+          "precio": 35,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v9",
+      "dias": 20,
+      "mesa": 4,
+      "total": 130,
+      "metodo": "Transferencia",
+      "items": [
+        {
+          "nombre": "Tres leches",
+          "precio": 90,
+          "qty": 1
+        },
+        {
+          "nombre": "Chocolate caliente",
+          "precio": 40,
+          "qty": 1
+        }
+      ]
+    },
+    {
+      "id": "v10",
+      "dias": 24,
+      "mesa": 1,
+      "total": 360,
+      "metodo": "Tarjeta",
+      "items": [
+        {
+          "nombre": "Docena de conchas",
+          "precio": 180,
+          "qty": 2
+        }
+      ]
+    },
+    {
+      "id": "v11",
+      "dias": 28,
+      "mesa": 3,
+      "total": 35,
+      "metodo": "Efectivo",
+      "items": [
+        {
+          "nombre": "Baguette",
+          "precio": 35,
+          "qty": 1
+        }
+      ]
+    }
+  ],
+  "caja": {
+    "open": true,
+    "opening": 800
+  },
+  "categoriasEn": [
+    "Bread",
+    "Pastry",
+    "Drink",
+    "Combo"
+  ]
+}

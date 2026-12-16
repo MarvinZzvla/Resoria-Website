@@ -1,0 +1,59 @@
+{
+  "slug": "sistema-para-pulperias-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para pulperías en Nicaragua | Resoria",
+    "description": "Sistema para pulperías en Nicaragua. Lo instalamos en la pulpería de tu barrio, con tus precios y tu mostrador."
+  },
+  "title": "Sistema para pulperías en Nicaragua",
+  "lede": "En Nicaragua la pulpería cambia de barrio en barrio, pero el problema es el mismo: se vende deprisa y el stock se lleva en la cabeza. Esta página es para instalar Mi Inventario en esa pulpería, esté donde esté.",
+  "pains": [
+    {
+      "title": "¿Tu pulpería no sale en un video?",
+      "text": "Igual se instala. No mostramos locales de otro rubro como si fueran pulperías."
+    },
+    {
+      "title": "¿Quieres el sistema en el mostrador que ya tienes?",
+      "text": "Se deja cobrando en tu equipo o con el paquete de equipos."
+    },
+    {
+      "title": "¿Repones con el distribuidor del barrio?",
+      "text": "Ves qué está bajo antes de hacer el pedido."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Lo instalan en cualquier municipio?",
+      "a": "Sí. Coordinamos por WhatsApp y lo dejamos funcionando."
+    },
+    {
+      "q": "¿Es distinto al de una abarrotería grande?",
+      "a": "El programa es Mi Inventario. Esta página está escrita para el ritmo de pulpería."
+    },
+    {
+      "q": "¿Puedo usarlo si vendo suelto y empacado?",
+      "a": "Sí. Registras lo que cobras y esa venta baja la cantidad."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-pulperia",
+      "label": "Sistema para pulpería"
+    },
+    {
+      "slug": "sistema-para-abarroteria",
+      "label": "Sistema para abarrotería"
+    }
+  ],
+  "alternateSlug": "software-for-convenience-stores-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi pulpería en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/pulperia.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra en el mostrador de la pulpería. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

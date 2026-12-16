@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LandingArticle from '../../components/LandingArticle.astro';
+import { getContent } from '../../lib/content';
+import { getLanding, landingSlugs } from '../../lib/landings';
+import { landingWhatsAppMessage } from '../../lib/whatsapp-message';
+
+export function getStaticPaths() {
+  return landingSlugs('es').map((slug) => ({ params: { slug } }));
+}
+
+const { slug } = Astro.params;
+const content = await getContent('es');
+const landing = getLanding('es', slug!);
+
+if (!landing) {
+  return Astro.redirect('/es/');
+}
+
+const product = content.products.find((item) => item.id === landing.productId);
+if (!product) {
+  return Astro.redirect('/es/');
+}
+
+const whatsappText = landingWhatsAppMessage('es', landing);
+---
+
+<BaseLayout
+  content={content}
+  pageSeo={landing.seo}
+  canonicalPath={`/es/${landing.slug}/`}
+  alternatePath={`/en/${landing.alternateSlug}/`}
+  whatsappText={whatsappText}
+>
+  <LandingArticle
+    landing={landing}
+    product={product}
+    products={content.products}
+    locale="es"
+    phone={content.contactSection.contactInfo.whatsapp}
+  />
+</BaseLayout>

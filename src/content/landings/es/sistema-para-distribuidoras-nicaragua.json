@@ -1,0 +1,76 @@
+{
+  "slug": "sistema-para-distribuidoras-nicaragua",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para distribuidoras en Nicaragua | Resoria",
+    "description": "Sistema para distribuidoras en Nicaragua. Ya hay casos en Managua y Masatepe. Ruta, bodega y factura."
+  },
+  "title": "Sistema para distribuidoras en Nicaragua",
+  "lede": "Las distribuidoras en Nicaragua mueven cajas a ruta. Mi Inventario ya corre en Managua y Masatepe; esta página junta la cobertura del país y te lleva a esos ejemplos locales.",
+  "pains": [
+    {
+      "title": "¿La ruta sale y la carga queda en una hoja?",
+      "text": "Al regreso, bodega y camión no cuadran."
+    },
+    {
+      "title": "¿Quieres ver un caso real en el país?",
+      "text": "Krizar en Managua y Cristal en Masatepe tienen su página."
+    },
+    {
+      "title": "¿Facturación y bodega ven distinto?",
+      "text": "Con un solo stock, la salida se descuenta al cobrar."
+    }
+  ],
+  "proofTitle": "Distribuidoras en Nicaragua",
+  "videos": [
+    {
+      "videoId": "t6ayRz5tLOY",
+      "title": "Distribuidora Krizar",
+      "caption": "Distribuidora Krizar, en Managua.",
+      "aspect": "short"
+    },
+    {
+      "videoId": "2zifDAwHaIQ",
+      "title": "Distribuidora Cristal",
+      "caption": "Distribuidora Cristal, en Masatepe.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿En qué ciudades ya hay distribuidoras?",
+      "a": "Hay ejemplos en Managua y Masatepe."
+    },
+    {
+      "q": "¿Instalan en otras ciudades?",
+      "a": "Sí. Coordinamos por WhatsApp donde esté la bodega."
+    },
+    {
+      "q": "¿Puedo facturar con código de barras?",
+      "a": "Sí. Pasas el código, cobras y baja la existencia."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-distribuidora",
+      "label": "Sistema para distribuidora"
+    },
+    {
+      "slug": "sistema-para-distribuidoras-managua",
+      "label": "Sistema para distribuidoras en Managua"
+    },
+    {
+      "slug": "sistema-para-distribuidoras-masatepe",
+      "label": "Sistema para distribuidoras en Masatepe"
+    }
+  ],
+  "alternateSlug": "software-for-distributors-nicaragua",
+  "whatsappText": "Hola, quiero un sistema para mi distribuidora en Nicaragua",
+  "demo": {
+    "href": "demos/mi-inventario/distribuidora.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra una caja o un saco de la ruta. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

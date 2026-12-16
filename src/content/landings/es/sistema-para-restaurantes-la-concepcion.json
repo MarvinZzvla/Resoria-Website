@@ -1,0 +1,66 @@
+{
+  "slug": "sistema-para-restaurantes-la-concepcion",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para restaurantes en La Concepción | Resoria",
+    "description": "Sistema para restaurantes en La Concepción. OfeMarket usa Easy Restaurant para tomar la orden y cobrar."
+  },
+  "title": "Sistema para restaurantes en La Concepción",
+  "lede": "En La Concepción, OfeMarket ya trabaja con Easy Restaurant. La orden no se queda en una libreta: entra al sistema y la caja cobra lo que realmente se pidió.",
+  "pains": [
+    {
+      "title": "¿El local atiende de corrido?",
+      "text": "Cuando no hay un segundo mesero, el papel se traspapela."
+    },
+    {
+      "title": "¿La caja depende de quien recuerda el precio?",
+      "text": "Un plato con precio cambiado se cobra mal si no está en el sistema."
+    },
+    {
+      "title": "¿Quieres un ejemplo en La Concepción?",
+      "text": "OfeMarket es el local de esta página."
+    }
+  ],
+  "proofTitle": "Un local en La Concepción",
+  "videos": [
+    {
+      "videoId": "4Otap7FbPBI",
+      "title": "OfeMarket",
+      "caption": "OfeMarket, en La Concepción.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué local de La Concepción lo usa?",
+      "a": "OfeMarket."
+    },
+    {
+      "q": "¿El video es de ese municipio?",
+      "a": "Sí. Es de OfeMarket, en La Concepción."
+    },
+    {
+      "q": "¿Puedo empezar con pocas mesas?",
+      "a": "Sí. No hace falta un salón grande para usar mesas, cocina y caja."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    }
+  ],
+  "alternateSlug": "software-for-restaurants-la-concepcion",
+  "whatsappText": "Hola, quiero un sistema para mi restaurante en La Concepción",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa y cobra la cuenta en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

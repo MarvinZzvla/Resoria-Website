@@ -1,0 +1,66 @@
+{
+  "slug": "sistema-para-restaurantes-juigalpa",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema para restaurantes en Juigalpa | Resoria",
+    "description": "Sistema para restaurantes en Juigalpa. Paris Rica Tentación usa Easy Restaurant para la cuenta del salón."
+  },
+  "title": "Sistema para restaurantes en Juigalpa",
+  "lede": "Juigalpa no tiene que esperar un sistema armado solo para Managua. Paris Rica Tentación ya cobra su salón con Easy Restaurant: la mesa queda registrada y la caja no reescribe la orden.",
+  "pains": [
+    {
+      "title": "¿El soporte queda lejos?",
+      "text": "Coordinamos la instalación y el seguimiento por WhatsApp, estés en Chontales."
+    },
+    {
+      "title": "¿La cuenta se arma dos veces?",
+      "text": "Si cocina y caja no ven la misma orden, se cobra de menos o de más."
+    },
+    {
+      "title": "¿Hay un restaurante de Juigalpa para verlo?",
+      "text": "Paris Rica Tentación está en el video de esta página."
+    }
+  ],
+  "proofTitle": "Un restaurante en Juigalpa",
+  "videos": [
+    {
+      "videoId": "3Du9BVvZFhI",
+      "title": "Paris Rica Tentación",
+      "caption": "Paris Rica Tentación, en Juigalpa.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué restaurante de Juigalpa lo usa?",
+      "a": "Paris Rica Tentación."
+    },
+    {
+      "q": "¿Viajan a dejarlo instalado?",
+      "a": "Sí. Se coordina la visita y después el soporte sigue por WhatsApp."
+    },
+    {
+      "q": "¿Sirve para un menú de la zona?",
+      "a": "Sí. Tú cargas los platos y los precios. El sistema no trae un menú fijo."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    }
+  ],
+  "alternateSlug": "software-for-restaurants-juigalpa",
+  "whatsappText": "Hola, quiero un sistema para mi restaurante en Juigalpa",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa y cobra la cuenta en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "rubro": "ropa",
+  "productos": [
+    {
+      "id": "o1",
+      "nombre": "Camiseta básica",
+      "codigo": "CAM-01",
+      "categoria": "Caballero",
+      "cantidad": 18,
+      "precioCompra": 120,
+      "precioVenta": 250,
+      "icon": "ropa",
+      "nombreEn": "Basic t-shirt",
+      "categoriaEn": "Men"
+    },
+    {
+      "id": "o2",
+      "nombre": "Pantalón jean",
+      "codigo": "PAN-J",
+      "categoria": "Caballero",
+      "cantidad": 12,
+      "precioCompra": 350,
+      "precioVenta": 650,
+      "icon": "ropa",
+      "nombreEn": "Jeans",
+      "categoriaEn": "Men"
+    },
+    {
+      "id": "o3",
+      "nombre": "Camisa",
+      "codigo": "CAM-S",
+      "categoria": "Caballero",
+      "cantidad": 10,
+      "precioCompra": 220,
+      "precioVenta": 420,
+      "icon": "ropa",
+      "nombreEn": "Shirt",
+      "categoriaEn": "Men"
+    },
+    {
+      "id": "o4",
+      "nombre": "Short",
+      "codigo": "SHO-01",
+      "categoria": "Caballero",
+      "cantidad": 14,
+      "precioCompra": 150,
+      "precioVenta": 280,
+      "icon": "ropa",
+      "nombreEn": "Shorts",
+      "categoriaEn": "Men"
+    },
+    {
+      "id": "o5",
+      "nombre": "Vestido",
+      "codigo": "VES-01",
+      "categoria": "Dama",
+      "cantidad": 8,
+      "precioCompra": 280,
+      "precioVenta": 520,
+      "icon": "ropa",
+      "nombreEn": "Dress",
+      "categoriaEn": "Women"
+    },
+    {
+      "id": "o6",
+      "nombre": "Blusa",
+      "codigo": "BLU-01",
+      "categoria": "Dama",
+      "cantidad": 12,
+      "precioCompra": 160,
+      "precioVenta": 320,
+      "icon": "ropa",
+      "nombreEn": "Blouse",
+      "categoriaEn": "Women"
+    },
+    {
+      "id": "o7",
+      "nombre": "Falda",
+      "codigo": "FAL-01",
+      "categoria": "Dama",
+      "cantidad": 8,
+      "precioCompra": 180,
+      "precioVenta": 340,
+      "icon": "ropa",
+      "nombreEn": "Skirt",
+      "categoriaEn": "Women"
+    },
+    {
+      "id": "o8",
+      "nombre": "Chaqueta",
+      "codigo": "CHA-01",
+      "categoria": "Dama",
+      "cantidad": 6,
+      "precioCompra": 400,
+      "precioVenta": 750,
+      "icon": "ropa",
+      "nombreEn": "Jacket",
+      "categoriaEn": "Women"
+    },
+    {
+      "id": "o9",
+      "nombre": "Zapatilla",
+      "codigo": "ZAP-01",
+      "categoria": "Calzado",
+      "cantidad": 8,
+      "precioCompra": 450,
+      "precioVenta": 850,
+      "icon": "caja",
+      "nombreEn": "Sneakers",
+      "categoriaEn": "Shoes"
+    },
+    {
+      "id": "o10",
+      "nombre": "Medias par",
+      "codigo": "MED-01",
+      "categoria": "Accesorio",
+      "cantidad": 24,
+      "precioCompra": 25,
+      "precioVenta": 50,
+      "icon": "bolsa",
+      "nombreEn": "Socks, pair",
+      "categoriaEn": "Accessory"
+    },
+    {
+      "id": "o11",
+      "nombre": "Gorra",
+      "codigo": "GOR-01",
+      "categoria": "Accesorio",
+      "cantidad": 10,
+      "precioCompra": 80,
+      "precioVenta": 160,
+      "icon": "caja",
+      "nombreEn": "Cap",
+      "categoriaEn": "Accessory"
+    },
+    {
+      "id": "o12",
+      "nombre": "Pijama",
+      "codigo": "PIJ-01",
+      "categoria": "Niño",
+      "cantidad": 8,
+      "precioCompra": 180,
+      "precioVenta": 340,
+      "icon": "ropa",
+      "nombreEn": "Pajamas",
+      "categoriaEn": "Kids"
+    }
+  ]
+}

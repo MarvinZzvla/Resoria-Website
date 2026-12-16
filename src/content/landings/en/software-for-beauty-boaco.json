@@ -1,0 +1,59 @@
+{
+  "slug": "software-for-beauty-boaco",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for beauty in Boaco | Resoria",
+    "description": "Beauty software in Boaco. The salon charges the service. The town’s makeup store has its own page."
+  },
+  "title": "Software for beauty in Boaco",
+  "lede": "In Boaco a salon and a makeup store are not the same shop. This page is for the salon. Maquillarte Cardova is the makeup store.",
+  "pains": [
+    {
+      "title": "Does the product used in a service go unrecorded?",
+      "text": "It leaves the shelf and the weekly count cannot explain it."
+    },
+    {
+      "title": "Looking for the Maquillarte video?",
+      "text": "It is on the makeup-store page, not on the salon page."
+    },
+    {
+      "title": "Did the kit price change?",
+      "text": "The register has to charge today’s price, not the notebook’s."
+    }
+  ],
+  "proofTitle": "The salon in Boaco",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "Is the Maquillarte video a salon?",
+      "a": "No. It is a makeup store and it has its own page."
+    },
+    {
+      "q": "Is there a filmed salon in Boaco?",
+      "a": "No. This page is for installing the salon, apart from the store."
+    },
+    {
+      "q": "Does it fit if I sell more product than services?",
+      "a": "Yes. Each product you charge leaves stock."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-makeup-store",
+      "label": "Software for a makeup store"
+    },
+    {
+      "slug": "software-for-beauty-salon",
+      "label": "Software for a beauty salon"
+    }
+  ],
+  "alternateSlug": "sistema-para-belleza-boaco",
+  "whatsappText": "Hi, I want a system for my beauty salon in Boaco",
+  "demo": {
+    "href": "demos/mi-inventario/belleza.html",
+    "label": "Try it yourself",
+    "text": "Charge a beauty service in the browser. You get Sales, Services, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "software-for-pizzerias-nicaragua",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Software for pizzerias in Nicaragua | Resoria",
+    "description": "Pizzeria software for Nicaragua. Dine-in or to go, size and extras on the ticket."
+  },
+  "title": "Software for pizzerias in Nicaragua",
+  "lede": "If your pizzeria is in Nicaragua, Easy Restaurant records size, extras, and whether the order is for the table or to go. We install it on site and support continues on WhatsApp.",
+  "pains": [
+    {
+      "title": "Do dine-in and takeaway cross at peak hour?",
+      "text": "Without a destination mark, the kitchen cooks whatever was shouted loudest."
+    },
+    {
+      "title": "Do extras get lost on paper?",
+      "text": "Half-and-half or one extra cheese does not survive a wet ticket."
+    },
+    {
+      "title": "Do you want installation in your city?",
+      "text": "We coordinate on WhatsApp in any department."
+    }
+  ],
+  "proofTitle": "Easy Restaurant tour",
+  "videos": [
+    {
+      "videoId": "BhGQILKiVBk",
+      "title": "A look at Easy Restaurant",
+      "caption": "System tour: tables, kitchen, and checkout.",
+      "aspect": "video"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you leave it running in my pizzeria?",
+      "a": "Yes. We install and stay with you on WhatsApp."
+    },
+    {
+      "q": "Can I mark takeaway apart from the table?",
+      "a": "Yes. Each order carries its destination."
+    },
+    {
+      "q": "Is there a pizzeria video?",
+      "a": "Not yet. That is why this page only shows the system tour, not another trade’s venue."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-pizzeria",
+      "label": "Software for a pizzeria"
+    }
+  ],
+  "alternateSlug": "sistema-para-pizzerias-nicaragua",
+  "whatsappText": "Hi, I want a system for my pizzeria in Nicaragua",
+  "demo": {
+    "href": "demos/easy-restaurant/pizzeria.html",
+    "label": "Try it yourself",
+    "text": "Order a pizza and charge the table in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

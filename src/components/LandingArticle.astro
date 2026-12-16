@@ -1,0 +1,420 @@
+---
+import type { Product } from '../types/content';
+import type { LandingPage } from '../types/landing';
+import YouTubeEmbed from './YouTubeEmbed.astro';
+import { publicAsset, sitePath } from '../lib/assets';
+import { landingShared, landingUi } from '../lib/landing-shared';
+import { whatsappUrl } from '../lib/whatsapp';
+import { landingWhatsAppMessage } from '../lib/whatsapp-message';
+
+interface Props {
+  landing: LandingPage;
+  product: Product;
+  products: Product[];
+  locale: 'es' | 'en';
+  phone: string;
+}
+
+const { landing, product, products, locale, phone } = Astro.props;
+const ui = landingUi[locale];
+const shared = landingShared(locale, landing.productId);
+const offered = (landing.choices ?? []).map((choice) => {
+  const match = products.find((item) => item.id === choice.productId);
+  return match ? { ...choice, product: match } : undefined;
+}).filter((choice) => choice !== undefined);
+const productHref = sitePath(`${locale}/productos/${product.id}/`);
+const whatsappHref = whatsappUrl(phone, landingWhatsAppMessage(locale, landing));
+const playLabel = locale === 'es' ? 'Reproducir video' : 'Play video';
+const accent = product.accent === 'emerald' ? 'emerald' : 'orange';
+
+const accentText = accent === 'emerald' ? 'text-resoria-emerald' : 'text-resoria-orange';
+const accentBg = accent === 'emerald' ? 'bg-resoria-emerald' : 'bg-resoria-orange';
+const accentBorder = accent === 'emerald' ? 'border-resoria-emerald/40' : 'border-resoria-orange/40';
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: landing.faqs.map((faq) => ({
+    '@type': 'Question',
+    name: faq.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faq.a,
+    },
+  })),
+};
+
+const shorts = landing.videos.filter((video) => video.aspect === 'short');
+const wide = landing.videos.filter((video) => video.aspect !== 'short');
+
+const logoSize = {
+  'easy-restaurant': { width: 480, height: 192, className: 'h-32 w-auto sm:h-36 md:h-40' },
+  'mi-inventario': { width: 280, height: 112, className: 'h-20 w-auto sm:h-24 md:h-28' },
+  'audit-soft': { width: 200, height: 200, className: 'h-24 w-auto sm:h-28' },
+} as const;
+
+/** Compacto en páginas con las dos opciones: Easy Restaurant tiene mucho padding transparente. */
+const pairLogoSize = {
+  'easy-restaurant': {
+    width: 280,
+    height: 112,
+    className: 'h-24 w-auto max-w-[15rem] -my-6 object-contain object-left sm:h-28 sm:max-w-[17rem] sm:-my-7',
+  },
+  'mi-inventario': {
+    width: 220,
+    height: 88,
+    className: 'h-16 w-auto object-contain object-left sm:h-20',
+  },
+  'audit-soft': {
+    width: 160,
+    height: 160,
+    className: 'h-16 w-auto object-contain sm:h-20',
+  },
+} as const;
+
+const productLogo = logoSize[product.id as keyof typeof logoSize] ?? logoSize['mi-inventario'];
+const pairLogo = (id: string) => pairLogoSize[id as keyof typeof pairLogoSize] ?? pairLogoSize['mi-inventario'];
+---
+
+<article class="mx-auto w-[min(1120px,92vw)] pb-20 pt-28 md:pt-36">
+  <header class="mx-auto max-w-3xl">
+    <h1 class="text-balance text-4xl font-bold leading-tight text-white sm:text-5xl">
+      {landing.title}
+    </h1>
+    <p class="mt-5 text-lg leading-relaxed text-resoria-muted">{landing.lede}</p>
+    {
+      offered.length === 0 ? (
+        <img
+          src={publicAsset(product.logo)}
+          alt={product.logoAlt}
+          width={productLogo.width}
+          height={productLogo.height}
+          decoding="async"
+          class={`mt-8 ${productLogo.className}`}
+        />
+      ) : (
+        <div class="mt-8 flex flex-wrap items-center gap-6">
+          {offered.map((choice) => {
+            const size = pairLogo(choice.product.id);
+            return (
+              <img
+                src={publicAsset(choice.product.logo)}
+                alt={choice.product.logoAlt}
+                width={size.width}
+                height={size.height}
+                decoding="async"
+                class={size.className}
+              />
+            );
+          })}
+        </div>
+      )
+    }
+  </header>
+
+  <section class="mt-14" aria-labelledby="pains-title">
+    <h2 id="pains-title" class="text-2xl font-bold text-white">{ui.painsTitle}</h2>
+    <ul class="mt-6 grid gap-4 md:grid-cols-3">
+      {
+        landing.pains.map((pain) => (
+          <li class="rounded-2xl border border-white/10 bg-resoria-card p-5">
+            <h3 class="text-lg font-semibold leading-snug text-white">{pain.title}</h3>
+            <p class="mt-3 text-sm leading-relaxed text-resoria-muted">{pain.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  {
+    landing.demo && (
+      <section class="mt-10 rounded-2xl border border-white/10 bg-resoria-card p-6">
+        <h2 class="text-2xl font-bold text-white">{landing.demo.label}</h2>
+        <p class="mt-3 leading-relaxed text-resoria-muted">{landing.demo.text}</p>
+        {
+          landing.demo.note && (
+            <p class="mt-4 flex items-start gap-3 rounded-xl border border-amber-300/30 bg-amber-300/10 px-4 py-3 text-sm leading-relaxed text-amber-100">
+              <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-300" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 4.5 3.5 19.5h17L12 4.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+                <path d="M12 10v4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path>
+                <circle cx="12" cy="16.6" r="0.8" fill="currentColor"></circle>
+              </svg>
+              <span>{landing.demo.note}</span>
+            </p>
+          )
+        }
+        <div class="demo-stage mt-5">
+          <iframe
+            src={`${sitePath(landing.demo.href)}?preview=1&lang=${locale}`}
+            title={landing.demo.label}
+            loading="lazy"
+            tabindex="-1"
+            inert
+          />
+          <a href={`${sitePath(landing.demo.href)}?lang=${locale}`} class="demo-open">
+            <span class={`rounded-full px-5 py-2.5 text-sm font-bold text-white shadow-lg ${accentBg}`}>
+              {landing.demo.hint ?? (locale === 'es' ? 'Haz click para ver completo' : 'Click to see the full demo')}
+            </span>
+          </a>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    (landing.videos.length > 0 || landing.proofNote) && (
+      <section class="mx-auto mt-14 max-w-3xl" aria-labelledby="proof-title">
+        <h2 id="proof-title" class="text-2xl font-bold text-white">
+          {landing.proofTitle}
+        </h2>
+        {landing.proofNote && <p class="mt-4 leading-relaxed text-resoria-muted">{landing.proofNote}</p>}
+        {
+          wide.map((video) => (
+            <figure class="mt-6 overflow-hidden rounded-2xl border border-white/10 bg-resoria-card">
+              <YouTubeEmbed videoId={video.videoId} title={video.title} playLabel={playLabel} aspect="video" />
+              <figcaption class="px-4 py-3 text-sm text-resoria-dim">{video.caption}</figcaption>
+            </figure>
+          ))
+        }
+        {
+          shorts.length > 0 && (
+            <div class:list={['mt-6 grid gap-4', shorts.length > 1 && 'sm:grid-cols-2']}>
+              {shorts.map((video) => (
+                <figure class="mx-auto w-full max-w-xs overflow-hidden rounded-2xl border border-white/10 bg-resoria-card">
+                  <YouTubeEmbed videoId={video.videoId} title={video.title} playLabel={playLabel} aspect="short" />
+                  <figcaption class="px-4 py-3 text-sm text-resoria-dim">{video.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          )
+        }
+      </section>
+    )
+  }
+
+  {
+    offered.length > 0 && (
+      <section class="mt-14" aria-labelledby="choices-title">
+        <h2 id="choices-title" class="text-2xl font-bold text-white">{ui.choicesTitle}</h2>
+        <div class="mt-6 grid gap-4 lg:grid-cols-2">
+          {
+            offered.map((choice) => {
+              const choiceAccent = choice.product.accent === 'emerald' ? 'emerald' : 'orange';
+              const choiceText = choiceAccent === 'emerald' ? 'text-resoria-emerald' : 'text-resoria-orange';
+              const choiceBg = choiceAccent === 'emerald' ? 'bg-resoria-emerald' : 'bg-resoria-orange';
+              const choiceBorder = choiceAccent === 'emerald' ? 'border-resoria-emerald/40' : 'border-resoria-orange/40';
+              return (
+                <article class={`flex flex-col rounded-2xl border bg-resoria-card p-5 ${choiceBorder}`}>
+                  <img
+                    src={publicAsset(choice.product.logo)}
+                    alt={choice.product.logoAlt}
+                    width={pairLogo(choice.product.id).width}
+                    height={pairLogo(choice.product.id).height}
+                    loading="lazy"
+                    decoding="async"
+                    class={pairLogo(choice.product.id).className}
+                  />
+                  <h3 class={`mt-4 text-2xl font-bold ${choiceText}`}>{choice.title}</h3>
+                  <p class="mt-3 text-sm leading-relaxed text-resoria-muted">{choice.text}</p>
+                  <ul class="mt-5 space-y-3">
+                    {choice.product.plans.map((plan) => (
+                      <li class="flex items-baseline justify-between gap-3 border-t border-white/10 pt-3">
+                        <span class="text-sm text-resoria-muted">
+                          {plan.name}
+                          {plan.popular && (
+                            <span class={`ml-2 rounded-full px-2 py-0.5 text-xs font-bold text-white ${choiceBg}`}>
+                              {ui.popular}
+                            </span>
+                          )}
+                        </span>
+                        <span class="shrink-0 text-right text-white">
+                          <span class="text-lg font-bold">{plan.price}</span>
+                          <span class="ml-1 text-xs text-resoria-dim">{plan.period}</span>
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={sitePath(`${locale}/productos/${choice.product.id}/`)}
+                    class={`mt-5 inline-flex text-sm font-semibold hover:underline ${choiceText}`}
+                  >
+                    {ui.productCta}
+                  </a>
+                </article>
+              );
+            })
+          }
+        </div>
+      </section>
+    )
+  }
+
+  {
+    offered.length === 0 && (
+  <section class="mx-auto mt-14 max-w-3xl" aria-labelledby="steps-title">
+    <h2 id="steps-title" class="text-2xl font-bold text-white">{shared.stepsTitle}</h2>
+    <ol class="mt-6 space-y-4">
+      {
+        shared.steps.map((step, index) => (
+          <li class="flex gap-4 rounded-2xl border border-white/10 bg-resoria-card p-5">
+            <span
+              class={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white ${accentBg}`}
+            >
+              {index + 1}
+            </span>
+            <div>
+              <h3 class="font-semibold text-white">{step.title}</h3>
+              <p class="mt-1 text-sm leading-relaxed text-resoria-muted">{step.text}</p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="mt-14" aria-labelledby="benefits-title">
+    <h2 id="benefits-title" class="text-2xl font-bold text-white">{shared.benefitsTitle}</h2>
+    <ul class="mt-6 grid gap-4 md:grid-cols-3">
+      {
+        shared.benefits.map((benefit) => (
+          <li class={`rounded-2xl border bg-resoria-card p-5 ${accentBorder}`}>
+            <h3 class={`text-lg font-semibold ${accentText}`}>{benefit.title}</h3>
+            <p class="mt-3 text-sm leading-relaxed text-resoria-muted">{benefit.text}</p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <h2 id="prices-title" class="mt-12 text-2xl font-bold text-white">{ui.pricesTitle}</h2>
+    <ul class="mt-6 grid gap-4 md:grid-cols-3">
+      {
+        product.plans.map((plan) => (
+          <li
+            class:list={[
+              'relative flex flex-col rounded-2xl border bg-resoria-card p-5',
+              plan.popular ? accentBorder : 'border-white/10',
+            ]}
+          >
+            {plan.popular && (
+              <span class={`absolute right-4 top-4 rounded-full px-2.5 py-1 text-xs font-bold text-white ${accentBg}`}>
+                {ui.popular}
+              </span>
+            )}
+            <h3 class="pr-24 text-base font-semibold text-white">{plan.name}</h3>
+            <p class="mt-4 text-3xl font-bold text-white">
+              {plan.price}
+              <span class="ml-1 text-sm font-medium text-resoria-dim">{plan.period}</span>
+            </p>
+            <ul class="mt-4 space-y-2 text-sm text-resoria-muted">
+              {plan.features.map((feature) => (
+                <li class="flex gap-2">
+                  <span class={accentText} aria-hidden="true">
+                    ✓
+                  </span>
+                  <span>{feature}</span>
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))
+      }
+    </ul>
+    <a href={productHref} class={`mt-6 inline-flex text-sm font-semibold hover:underline ${accentText}`}>
+      {ui.productCta}
+    </a>
+  </section>
+    )
+  }
+
+  <section class="mx-auto mt-14 max-w-3xl" aria-labelledby="faq-title">
+    <h2 id="faq-title" class="text-2xl font-bold text-white">{ui.faqTitle}</h2>
+    <div class="mt-6 space-y-3">
+      {
+        landing.faqs.map((faq) => (
+          <details class="group rounded-2xl border border-white/10 bg-resoria-card">
+            <summary class="cursor-pointer list-none px-5 py-4 font-semibold text-white [&::-webkit-details-marker]:hidden">
+              <span class="flex items-center justify-between gap-4">
+                {faq.q}
+                <span class={`text-xl leading-none ${accentText} group-open:rotate-45`} aria-hidden="true">
+                  +
+                </span>
+              </span>
+            </summary>
+            <p class="px-5 pb-4 text-sm leading-relaxed text-resoria-muted">{faq.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </section>
+
+  {
+    landing.related.length > 0 && (
+      <nav class="mx-auto mt-14 max-w-3xl" aria-label={ui.relatedTitle}>
+        <h2 class="text-2xl font-bold text-white">{ui.relatedTitle}</h2>
+        <ul class="mt-4 flex flex-col gap-2">
+          {landing.related.map((link) => (
+            <li>
+              <a
+                href={sitePath(`${locale}/${link.slug}/`)}
+                class="text-resoria-blue hover:underline"
+              >
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
+
+  <div class="mx-auto mt-14 max-w-3xl">
+    <a
+      href={whatsappHref}
+      target="_blank"
+      rel="noopener noreferrer"
+      class={`inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-bold text-white ${accentBg}`}
+    >
+      {ui.whatsapp}
+    </a>
+  </div>
+</article>
+
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+<style>
+  .demo-stage {
+    container-type: inline-size;
+    position: relative;
+    aspect-ratio: 1280 / 800;
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid rgb(255 255 255 / 0.1);
+    background: #111827;
+  }
+  .demo-stage iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 1280px;
+    height: 800px;
+    border: 0;
+    transform-origin: top left;
+    transform: scale(calc(100cqw / 1280px));
+    pointer-events: none;
+  }
+  .demo-open {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(0 0 0 / 0.28);
+  }
+  .demo-open span {
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+  }
+  .demo-open:hover span,
+  .demo-open:focus-visible span {
+    filter: brightness(1.08);
+  }
+</style>

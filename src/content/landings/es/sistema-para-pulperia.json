@@ -1,0 +1,63 @@
+{
+  "slug": "sistema-para-pulperia",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Sistema para pulpería | Resoria",
+    "description": "Sistema para pulpería. La venta del mostrador baja el producto y deja el cierre del día."
+  },
+  "title": "Sistema para pulpería",
+  "lede": "La pulpería cobra rápido y de todo un poco: golosina, lácteo, recarga de lo que se acabó en la tarde. Mi Inventario descuenta esa venta para que el cuaderno no sea el inventario.",
+  "pains": [
+    {
+      "title": "¿El fiado y el contado se revuelven?",
+      "text": "La venta de contado tiene que quedar registrada aunque el fiado siga en otra nota."
+    },
+    {
+      "title": "¿El producto de la tarde ya no está?",
+      "text": "Te enteras cuando el cliente lo pide, no cuando todavía da tiempo de reponer."
+    },
+    {
+      "title": "¿Caja cobra un precio que ya subió?",
+      "text": "El básico cambia y el mostrador sigue con el número viejo."
+    }
+  ],
+  "proofTitle": "Así se ve en negocios reales",
+  "videos": [],
+  "faqs": [
+    {
+      "q": "¿Sirve para una pulpería de barrio?",
+      "a": "Sí. No hace falta un pasillo de supermercado."
+    },
+    {
+      "q": "¿Puedo marcar algo que se vence, como lácteos?",
+      "a": "Sí. Lote y fecha van en el producto que lo necesita."
+    },
+    {
+      "q": "¿El cierre me dice qué salió hoy?",
+      "a": "Sí. Cada venta queda en caja y la existencia baja."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-pulperias-nicaragua",
+      "label": "Sistema para pulperías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-abarroteria",
+      "label": "Sistema para abarrotería"
+    },
+    {
+      "slug": "sistema-para-miscelanea",
+      "label": "Sistema para miscelánea"
+    }
+  ],
+  "alternateSlug": "software-for-convenience-store",
+  "whatsappText": "Hola, quiero un sistema para mi pulpería",
+  "demo": {
+    "href": "demos/mi-inventario/pulperia.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Cobra en el mostrador de la pulpería. Ves Ventas, Productos, Inventario y el reporte. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

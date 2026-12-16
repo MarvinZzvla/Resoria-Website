@@ -1,0 +1,62 @@
+{
+  "slug": "software-for-barbershops-masaya",
+  "productId": "mi-inventario",
+  "seo": {
+    "title": "Software for barbershops in Masaya | Resoria",
+    "description": "Barbershop software in Masaya. Barbershop Benthi charges with Mi Inventario."
+  },
+  "title": "Software for barbershops in Masaya",
+  "lede": "In Masaya, Barbershop Benthi already charges with Mi Inventario. This page is that municipality: the video is Benthi, not another kind of business.",
+  "pains": [
+    {
+      "title": "On Saturday in Masaya, is the chair full?",
+      "text": "Charging in a notebook with a line outside leaves services unrecorded."
+    },
+    {
+      "title": "Do you sell product besides the cut?",
+      "text": "That unit has to leave the shelf the same day."
+    },
+    {
+      "title": "Do you want the barbershop, not a generic catalog?",
+      "text": "The video on this page is Benthi."
+    }
+  ],
+  "proofTitle": "A barbershop in Masaya",
+  "videos": [
+    {
+      "videoId": "3O_uIsx7nGU",
+      "title": "Barbershop Benthi",
+      "caption": "Barbershop Benthi, barbershop in Masaya.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which barbershop in Masaya uses it?",
+      "a": "Barbershop Benthi."
+    },
+    {
+      "q": "Is the video from Masaya?",
+      "a": "Yes. It is that shop."
+    },
+    {
+      "q": "Does it fit a one-chair shop?",
+      "a": "Yes. Charges and products are recorded the same way."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-barbershop",
+      "label": "Software for a barbershop"
+    }
+  ],
+  "alternateSlug": "sistema-para-barberias-masaya",
+  "whatsappText": "Hi, I want a system for my barbershop in Masaya",
+  "demo": {
+    "href": "demos/mi-inventario/barberia.html",
+    "label": "Try it yourself",
+    "text": "Charge a haircut in the browser. You get Sales, Services, and the report. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

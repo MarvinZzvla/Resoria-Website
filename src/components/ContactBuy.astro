@@ -63,7 +63,7 @@ const paymentAccent = {
           <div class="flex flex-col gap-1.5">
             <label for="contact-product" class="text-sm font-medium text-resoria-silver">{form.product}</label>
             <select id="contact-product" name="product" required class={inputClass}>
-              {form.productOptions.map((opt) => (
+              {form.productOptions.filter((opt) => opt.value !== 'audit-soft').map((opt) => (
                 <option value={opt.value}>{opt.label}</option>
               ))}
             </select>
