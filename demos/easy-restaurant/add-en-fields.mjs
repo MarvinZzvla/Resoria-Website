@@ -45,7 +45,7 @@ const nameEn = {
   "Pollo a la plancha": "Grilled chicken",
   "Carne asada": "Grilled steak",
   "Pescado frito": "Fried fish",
-  Casado: "Casado plate",
+  Gallopinto: "Gallopinto plate",
   Refresco: "Soft drink",
   Agua: "Water",
   Cerveza: "Beer",

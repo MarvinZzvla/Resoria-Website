@@ -119,13 +119,13 @@
     },
     {
       "id": "p6",
-      "nombre": "Casado",
+      "nombre": "Gallopinto",
       "categoria": "Plato",
       "precio": 220,
       "stock": 30,
       "minimo": 10,
       "costo": 80,
-      "nombreEn": "Casado plate",
+      "nombreEn": "Gallopinto plate",
       "categoriaEn": "Main"
     },
     {
@@ -433,7 +433,7 @@
       "items": [
         {
           "id": "i1",
-          "nombre": "Casado",
+          "nombre": "Gallopinto",
           "precio": 220,
           "qty": 2,
           "note": "",
@@ -528,10 +528,10 @@
       "mesa": 4,
       "total": 220,
       "metodo": "Tarjeta",
-      "desc": "Casado",
+      "desc": "Gallopinto",
       "items": [
         {
-          "nombre": "Casado",
+          "nombre": "Gallopinto",
           "precio": 220,
           "qty": 1
         }
@@ -545,7 +545,7 @@
       "metodo": "Efectivo",
       "items": [
         {
-          "nombre": "Casado",
+          "nombre": "Gallopinto",
           "precio": 220,
           "qty": 2
         },
@@ -602,7 +602,7 @@
           "qty": 1
         },
         {
-          "nombre": "Casado",
+          "nombre": "Gallopinto",
           "precio": 220,
           "qty": 1
         },
@@ -640,7 +640,7 @@
           "qty": 1
         },
         {
-          "nombre": "Casado",
+          "nombre": "Gallopinto",
           "precio": 220,
           "qty": 1
         }
