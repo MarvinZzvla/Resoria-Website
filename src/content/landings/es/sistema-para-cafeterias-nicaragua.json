@@ -76,6 +76,18 @@
     {
       "slug": "sistema-para-cafeteria",
       "label": "Sistema para cafetería"
+    },
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-panaderias-nicaragua",
+      "label": "Sistema para panaderías en Nicaragua"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
     }
   ],
   "alternateSlug": "software-for-cafes-nicaragua",

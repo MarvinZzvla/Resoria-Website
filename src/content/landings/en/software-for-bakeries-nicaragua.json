@@ -76,6 +76,18 @@
     {
       "slug": "software-for-bakery",
       "label": "Software for a bakery"
+    },
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-cafes-nicaragua",
+      "label": "Software for cafes in Nicaragua"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-panaderias-nicaragua",

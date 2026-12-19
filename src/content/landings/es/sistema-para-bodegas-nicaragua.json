@@ -69,6 +69,18 @@
     {
       "slug": "sistema-para-bodega",
       "label": "Sistema para bodega"
+    },
+    {
+      "slug": "sistema-para-ferreterias-nicaragua",
+      "label": "Sistema para ferreterías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-supermercados-nicaragua",
+      "label": "Sistema para supermercados en Nicaragua"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
     }
   ],
   "alternateSlug": "software-for-warehouses-nicaragua",

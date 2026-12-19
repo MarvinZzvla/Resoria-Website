@@ -69,6 +69,18 @@
     {
       "slug": "sistema-para-repuestos",
       "label": "Sistema para repuestos"
+    },
+    {
+      "slug": "sistema-para-ferreterias-nicaragua",
+      "label": "Sistema para ferreterías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-bodegas-nicaragua",
+      "label": "Sistema para bodegas en Nicaragua"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
     }
   ],
   "alternateSlug": "software-for-auto-parts-nicaragua",

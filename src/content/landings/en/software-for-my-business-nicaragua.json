@@ -130,6 +130,18 @@
     {
       "slug": "software-for-my-business",
       "label": "Software for my business"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-convenience-stores-nicaragua",
+      "label": "Software for convenience stores in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-mi-negocio-nicaragua",

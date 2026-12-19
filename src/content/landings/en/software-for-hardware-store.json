@@ -65,6 +65,14 @@
     {
       "slug": "software-for-auto-parts",
       "label": "Software for auto parts"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    },
+    {
+      "slug": "software-for-warehouse",
+      "label": "Software for a warehouse"
     }
   ],
   "alternateSlug": "sistema-para-ferreteria",

@@ -69,6 +69,18 @@
     {
       "slug": "software-for-variety-store",
       "label": "Software for a variety store"
+    },
+    {
+      "slug": "software-for-grocery-stores-nicaragua",
+      "label": "Software for grocery stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-convenience-stores-nicaragua",
+      "label": "Software for convenience stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-miscelaneas-nicaragua",

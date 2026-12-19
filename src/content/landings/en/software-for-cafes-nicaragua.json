@@ -76,6 +76,18 @@
     {
       "slug": "software-for-cafe",
       "label": "Software for a cafe"
+    },
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-bakeries-nicaragua",
+      "label": "Software for bakeries in Nicaragua"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-cafeterias-nicaragua",

@@ -69,6 +69,18 @@
     {
       "slug": "software-for-warehouse",
       "label": "Software for a warehouse"
+    },
+    {
+      "slug": "software-for-hardware-stores-nicaragua",
+      "label": "Software for hardware stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-supermarkets-nicaragua",
+      "label": "Software for supermarkets in Nicaragua"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-bodegas-nicaragua",

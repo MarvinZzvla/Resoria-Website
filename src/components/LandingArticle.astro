@@ -133,7 +133,7 @@ const headerLogo =
       {
         landing.pains.map((pain) => (
           <li class="rounded-2xl border border-white/10 bg-resoria-card p-5">
-            <h3 class="text-lg font-semibold leading-snug text-white">{pain.title}</h3>
+            <p class="text-lg font-semibold leading-snug text-white">{pain.title}</p>
             {pain.text && <p class="mt-3 text-sm leading-relaxed text-resoria-muted">{pain.text}</p>}
           </li>
         ))
@@ -262,6 +262,14 @@ const headerLogo =
             })
           }
         </div>
+        <a
+          href={whatsappHref}
+          target="_blank"
+          rel="noopener noreferrer"
+          class={`mt-6 inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-bold text-white ${accentBg}`}
+        >
+          {ui.whatsapp}
+        </a>
       </section>
     )
   }
@@ -336,9 +344,19 @@ const headerLogo =
         ))
       }
     </ul>
-    <a href={productHref} class={`mt-6 inline-flex text-sm font-semibold hover:underline ${accentText}`}>
-      {ui.productCta}
-    </a>
+    <div class="mt-6 flex flex-wrap items-center gap-4">
+      <a href={productHref} class={`inline-flex text-sm font-semibold hover:underline ${accentText}`}>
+        {ui.productCta}
+      </a>
+      <a
+        href={whatsappHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class={`inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-bold text-white ${accentBg}`}
+      >
+        {ui.whatsapp}
+      </a>
+    </div>
   </section>
     )
   }

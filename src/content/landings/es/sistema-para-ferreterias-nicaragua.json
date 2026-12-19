@@ -6,7 +6,7 @@
     "description": "Sistema de inventario para ferreterías en Nicaragua. Mi Inventario organiza productos por código, registra entradas y ventas de mostrador, y se puede instalar en tu local."
   },
   "title": "Sistema para ferreterías en Nicaragua",
-  "lede": "Si tienes una ferretería en Nicaragua, organiza los productos por código y controla las entradas a bodega y las ventas de mostrador con un sistema POS para ferreterías. Mi Inventario puede instalarse en tu negocio para ayudarte a consultar precios y existencias al momento de cobrar.",
+  "lede": "Si tienes una ferretería en Nicaragua, organiza los productos por código y controla las entradas y las ventas de mostrador con un sistema POS para ferreterías. Mi Inventario lleva una existencia por producto; separar bodega y mostrador se confirma al instalar. Puede instalarse en tu negocio para consultar precios y existencias al momento de cobrar.",
   "pains": [
     {
       "title": "Cuando un cliente te pide una medida específica, ¿te toca buscar entre cajones y estantes para confirmar si la tienes?",
@@ -38,7 +38,7 @@
     },
     {
       "q": "¿Puedo saber si un producto está en bodega o en el mostrador?",
-      "a": "El sistema lleva una existencia por producto. Separar bodega y mostrador como dos ubicaciones se confirma al instalar."
+      "a": "La existencia es una sola por producto. Bodega y mostrador usan esa misma cantidad, salvo que al instalar se confirme separarlas."
     },
     {
       "q": "¿Puedo registrar pedidos especiales que todavía no tengo?",
@@ -54,7 +54,7 @@
     },
     {
       "q": "¿El sistema sirve para una ferretería con mostrador y bodega?",
-      "a": "Sí, si ambos usan la misma existencia del producto. Si bodega y mostrador deben verse por separado, eso se confirma al instalar."
+      "a": "Sí, porque bodega y mostrador usan la misma existencia del producto. Si deben verse por separado, eso se confirma al instalar."
     },
     {
       "q": "¿Puedo registrar materiales de construcción que se venden por metro, varilla, libra o unidad?",
@@ -73,6 +73,14 @@
     {
       "slug": "sistema-para-repuestos",
       "label": "Sistema para repuestos"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    },
+    {
+      "slug": "sistema-para-bodegas-nicaragua",
+      "label": "Sistema para bodegas en Nicaragua"
     }
   ],
   "alternateSlug": "software-for-hardware-stores-nicaragua",

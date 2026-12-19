@@ -76,6 +76,18 @@
     {
       "slug": "software-for-bar",
       "label": "Software for a bar"
+    },
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-pizzerias-nicaragua",
+      "label": "Software for pizzerias in Nicaragua"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-bares-nicaragua",

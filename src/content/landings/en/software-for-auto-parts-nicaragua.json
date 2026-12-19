@@ -69,6 +69,18 @@
     {
       "slug": "software-for-auto-parts",
       "label": "Software for auto parts"
+    },
+    {
+      "slug": "software-for-hardware-stores-nicaragua",
+      "label": "Software for hardware stores in Nicaragua"
+    },
+    {
+      "slug": "software-for-warehouses-nicaragua",
+      "label": "Software for warehouses in Nicaragua"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-repuestos-nicaragua",

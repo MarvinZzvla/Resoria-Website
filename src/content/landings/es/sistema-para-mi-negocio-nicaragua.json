@@ -130,6 +130,18 @@
     {
       "slug": "sistema-para-mi-negocio",
       "label": "Sistema para mi negocio"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-pulperias-nicaragua",
+      "label": "Sistema para pulperías en Nicaragua"
     }
   ],
   "alternateSlug": "software-for-my-business-nicaragua",

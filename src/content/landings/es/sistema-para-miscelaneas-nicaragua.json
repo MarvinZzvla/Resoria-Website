@@ -69,6 +69,18 @@
     {
       "slug": "sistema-para-miscelanea",
       "label": "Sistema para miscelánea"
+    },
+    {
+      "slug": "sistema-para-abarroterias-nicaragua",
+      "label": "Sistema para abarroterías en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-pulperias-nicaragua",
+      "label": "Sistema para pulperías en Nicaragua"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
     }
   ],
   "alternateSlug": "software-for-variety-stores-nicaragua",

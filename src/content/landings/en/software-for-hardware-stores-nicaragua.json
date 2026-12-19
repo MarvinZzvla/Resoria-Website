@@ -6,7 +6,7 @@
     "description": "Inventory system for hardware stores in Nicaragua. Mi Inventario organizes products by code, records warehouse receipts and counter sales, and can be installed at your store."
   },
   "title": "Software for hardware stores in Nicaragua",
-  "lede": "If you own a hardware store in Nicaragua, organize products by code and track warehouse receipts and counter sales with a POS system for hardware stores. Mi Inventario can be installed at your business to help check prices and stock at checkout.",
+  "lede": "If you own a hardware store in Nicaragua, organize products by code and track incoming stock and counter sales with a POS system for hardware stores. Mi Inventario keeps one stock figure per product; separating warehouse and counter is confirmed at installation. It can be installed at your business to check prices and stock at checkout.",
   "pains": [
     {
       "title": "When a customer asks for a specific size, do you have to search drawers and shelves to confirm you have it?",
@@ -38,7 +38,7 @@
     },
     {
       "q": "Can I see whether a product is in the warehouse or at the counter?",
-      "a": "The system keeps one stock figure per product. Separating warehouse and counter as two locations is confirmed at installation."
+      "a": "Stock is one figure per product. Warehouse and counter use that same quantity, unless separating them is confirmed at installation."
     },
     {
       "q": "Can I record special orders I do not have yet?",
@@ -54,7 +54,7 @@
     },
     {
       "q": "Does the system work for a hardware store with a counter and a warehouse?",
-      "a": "Yes, if both use the same product stock. If warehouse and counter must be seen separately, that is confirmed at installation."
+      "a": "Yes, because warehouse and counter use the same product stock. If they must be seen separately, that is confirmed at installation."
     },
     {
       "q": "Can I record construction materials sold by the meter, rebar, pound, or unit?",
@@ -73,6 +73,14 @@
     {
       "slug": "software-for-auto-parts",
       "label": "Software for auto parts"
+    },
+    {
+      "slug": "software-for-invoicing",
+      "label": "Software for invoicing a sale in Nicaragua"
+    },
+    {
+      "slug": "software-for-warehouses-nicaragua",
+      "label": "Software for warehouses in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-ferreterias-nicaragua",

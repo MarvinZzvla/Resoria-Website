@@ -65,6 +65,14 @@
     {
       "slug": "sistema-para-repuestos",
       "label": "Sistema para repuestos"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
+    },
+    {
+      "slug": "sistema-para-bodega",
+      "label": "Sistema para bodega"
     }
   ],
   "alternateSlug": "software-for-hardware-store",

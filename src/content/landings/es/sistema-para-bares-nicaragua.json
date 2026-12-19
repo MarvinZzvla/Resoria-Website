@@ -76,6 +76,18 @@
     {
       "slug": "sistema-para-bar",
       "label": "Sistema para bar"
+    },
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-pizzerias-nicaragua",
+      "label": "Sistema para pizzerías en Nicaragua"
+    },
+    {
+      "slug": "sistema-de-facturacion-nicaragua",
+      "label": "Sistema de facturación para Nicaragua"
     }
   ],
   "alternateSlug": "software-for-bars-nicaragua",
