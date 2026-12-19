@@ -166,6 +166,9 @@
     "subtitle": "Compare both options and pick the one that fits your business.",
     "lifetimeLabel": "One-time payment",
     "saasLabel": "Monthly payment",
+    "hint": "Tap a card to highlight it.",
+    "lifetimeCta": "I want a one-time payment",
+    "saasCta": "I want a monthly payment",
     "rows": [
       {
         "aspect": "Payment",

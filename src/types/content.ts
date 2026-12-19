@@ -79,6 +79,9 @@ export interface SiteContent {
     subtitle: string;
     lifetimeLabel: string;
     saasLabel: string;
+    hint: string;
+    lifetimeCta: string;
+    saasCta: string;
     rows: CompareRow[];
   };
   successSection: {

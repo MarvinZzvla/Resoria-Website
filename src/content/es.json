@@ -166,6 +166,9 @@
     "subtitle": "Compara las dos modalidades y elige la que mejor se adapte a tu negocio.",
     "lifetimeLabel": "Pago único",
     "saasLabel": "Pago mensual",
+    "hint": "Toca una tarjeta para destacarla.",
+    "lifetimeCta": "Quiero pago único",
+    "saasCta": "Quiero pago mensual",
     "rows": [
       {
         "aspect": "Pago",

@@ -7,6 +7,7 @@ interface Props {
 
 const { content } = Astro.props;
 const { compareSection } = content;
+const [leadRow, ...detailRows] = compareSection.rows;
 ---
 
 <section id={compareSection.id} class="py-12 md:py-14" aria-labelledby="compare-heading">
@@ -16,26 +17,276 @@ const { compareSection } = content;
       <p class="mx-auto max-w-xl text-resoria-muted">{compareSection.subtitle}</p>
     </header>
 
-    <div class="overflow-x-auto rounded-xl border border-white/10" data-animate>
-      <table class="w-full min-w-[520px] border-collapse bg-resoria-card">
-        <caption class="sr-only">{compareSection.title}</caption>
-        <thead>
-          <tr class="border-b border-white/10 bg-resoria-elevated">
-            <th scope="col" class="p-4 text-left"></th>
-            <th scope="col" class="p-4 text-left font-semibold">{compareSection.lifetimeLabel}</th>
-            <th scope="col" class="p-4 text-left font-semibold">{compareSection.saasLabel}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {compareSection.rows.map((row) => (
-            <tr class="border-b border-white/10 last:border-b-0">
-              <th scope="row" class="w-1/4 p-4 text-left font-medium text-resoria-silver">{row.aspect}</th>
-              <td class="p-4 text-sm text-resoria-muted">{row.lifetime}</td>
-              <td class="p-4 text-sm text-resoria-muted">{row.saas}</td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
+    <div class="license-compare" data-license-compare data-selected="none" data-animate>
+      <div class="license-compare__switch" role="group" aria-label={compareSection.title}>
+        <button type="button" class="license-compare__tab" data-plan-tab="lifetime" aria-pressed="false">
+          {compareSection.lifetimeLabel}
+        </button>
+        <button type="button" class="license-compare__tab" data-plan-tab="saas" aria-pressed="false">
+          {compareSection.saasLabel}
+        </button>
+      </div>
+      <p class="license-compare__hint">{compareSection.hint}</p>
+
+      <div class="license-compare__cards">
+        <article
+          class="license-compare__card license-compare__card--lifetime"
+          data-plan-card="lifetime"
+          aria-labelledby="plan-lifetime-title"
+        >
+          <p class="license-compare__kicker">{compareSection.lifetimeLabel}</p>
+          <h3 id="plan-lifetime-title" class="license-compare__lead">{leadRow.lifetime}</h3>
+          <ul class="license-compare__details">
+            {detailRows.map((row) => (
+              <li>
+                <span>{row.aspect}</span>
+                <strong>{row.lifetime}</strong>
+              </li>
+            ))}
+          </ul>
+          <button type="button" class="license-compare__cta" data-choose-plan="lifetime">
+            {compareSection.lifetimeCta}
+          </button>
+        </article>
+
+        <article
+          class="license-compare__card license-compare__card--saas"
+          data-plan-card="saas"
+          aria-labelledby="plan-saas-title"
+        >
+          <p class="license-compare__kicker">{compareSection.saasLabel}</p>
+          <h3 id="plan-saas-title" class="license-compare__lead">{leadRow.saas}</h3>
+          <ul class="license-compare__details">
+            {detailRows.map((row) => (
+              <li>
+                <span>{row.aspect}</span>
+                <strong>{row.saas}</strong>
+              </li>
+            ))}
+          </ul>
+          <button type="button" class="license-compare__cta license-compare__cta--saas" data-choose-plan="saas">
+            {compareSection.saasCta}
+          </button>
+        </article>
+      </div>
     </div>
   </div>
 </section>
+
+<script>
+  import '../scripts/license-compare.ts';
+</script>
+
+<style>
+  .license-compare {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .license-compare__switch {
+    display: inline-flex;
+    padding: 0.3rem;
+    border: 1px solid rgb(255 255 255 / 0.1);
+    border-radius: 999px;
+    background: var(--color-resoria-card);
+  }
+
+  .license-compare__tab,
+  .license-compare__cta,
+  .license-compare__card {
+    cursor: pointer;
+  }
+
+  .license-compare__tab {
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    padding: 0.65rem 1.15rem;
+    color: var(--color-resoria-silver);
+    font-size: 0.92rem;
+    font-weight: 700;
+    transition:
+      background 0.2s ease,
+      color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+
+  .license-compare__tab:hover {
+    color: white;
+  }
+
+  .license-compare__tab[aria-pressed='true'] {
+    background: var(--color-resoria-blue);
+    color: white;
+    box-shadow: 0 8px 24px rgb(0 168 255 / 0.28);
+  }
+
+  .license-compare__hint {
+    margin: 0;
+    color: var(--color-resoria-dim);
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .license-compare__cards {
+    display: grid;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .license-compare__card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    border: 1px solid rgb(255 255 255 / 0.1);
+    border-radius: 1.25rem;
+    background: var(--color-resoria-card);
+    padding: 1.35rem 1.25rem 1.25rem;
+    box-shadow: 0 18px 40px rgb(0 0 0 / 0.28);
+    transition:
+      transform 0.25s ease,
+      border-color 0.25s ease,
+      box-shadow 0.25s ease,
+      opacity 0.25s ease;
+  }
+
+  .license-compare__card:hover {
+    transform: translateY(-3px);
+  }
+
+  .license-compare__card--lifetime {
+    border-top: 3px solid var(--color-resoria-blue);
+  }
+
+  .license-compare__card--saas {
+    border-top: 3px solid var(--color-resoria-emerald);
+  }
+
+  .license-compare__kicker {
+    margin: 0;
+    color: var(--color-resoria-blue);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .license-compare__card--saas .license-compare__kicker {
+    color: var(--color-resoria-emerald);
+  }
+
+  .license-compare__lead {
+    margin: 0;
+    min-height: 2.5em;
+    font-size: 1.45rem;
+    line-height: 1.25;
+  }
+
+  .license-compare__details {
+    display: grid;
+    gap: 0.85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .license-compare__details li {
+    display: grid;
+    gap: 0.2rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid rgb(255 255 255 / 0.08);
+  }
+
+  .license-compare__details span {
+    color: var(--color-resoria-dim);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .license-compare__details strong {
+    color: var(--color-resoria-silver);
+    font-size: 0.98rem;
+    font-weight: 600;
+  }
+
+  .license-compare__cta {
+    display: inline-flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-top: auto;
+    border: 0;
+    border-radius: 0.85rem;
+    background: var(--color-resoria-blue);
+    padding: 0.9rem 1rem;
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgb(0 168 255 / 0.25);
+    transition:
+      transform 0.2s ease,
+      background 0.2s ease;
+  }
+
+  .license-compare__cta:hover {
+    background: var(--color-resoria-blue-dark);
+    transform: translateY(-1px);
+  }
+
+  .license-compare__cta--saas {
+    background: var(--color-resoria-emerald);
+    box-shadow: 0 8px 24px rgb(16 185 129 / 0.22);
+  }
+
+  .license-compare__cta--saas:hover {
+    background: var(--color-resoria-emerald-dark);
+  }
+
+  .license-compare[data-selected='lifetime'] .license-compare__card--lifetime,
+  .license-compare[data-selected='saas'] .license-compare__card--saas {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 48px rgb(0 0 0 / 0.38);
+  }
+
+  .license-compare[data-selected='lifetime'] .license-compare__card--lifetime {
+    border-color: rgb(0 168 255 / 0.55);
+  }
+
+  .license-compare[data-selected='saas'] .license-compare__card--saas {
+    border-color: rgb(16 185 129 / 0.55);
+  }
+
+  .license-compare[data-selected='lifetime'] .license-compare__card--saas,
+  .license-compare[data-selected='saas'] .license-compare__card--lifetime {
+    opacity: 0.55;
+  }
+
+  @media (min-width: 768px) {
+    .license-compare__cards {
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+    }
+
+    .license-compare__card {
+      padding: 1.6rem 1.5rem 1.4rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .license-compare__card,
+    .license-compare__tab,
+    .license-compare__cta {
+      transition: none;
+    }
+
+    .license-compare__card:hover,
+    .license-compare[data-selected='lifetime'] .license-compare__card--lifetime,
+    .license-compare[data-selected='saas'] .license-compare__card--saas {
+      transform: none;
+    }
+  }
+</style>
