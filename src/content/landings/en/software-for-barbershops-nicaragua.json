@@ -2,23 +2,23 @@
   "slug": "software-for-barbershops-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for barbershops in Nicaragua | Resoria",
-    "description": "Barbershop software for Nicaragua. Charge the cut and the product. There is a case in Masaya."
+    "title": "POS System for Barbershops in Nicaragua | Resoria",
+    "description": "POS system for barbershops in Nicaragua: haircuts and products at one checkout. Mi Inventario is used at Barbershop Benthi in Masaya; installation is arranged on WhatsApp."
   },
   "title": "Software for barbershops in Nicaragua",
-  "lede": "For barbershops in Nicaragua that charge the cut and sometimes the product on the shelf. Mi Inventario is already in Masaya with Barbershop Benthi; elsewhere in the country installation is arranged the same way.",
+  "lede": "Streamline your barbershop checkout with a POS system for barbershops in Nicaragua. Mi Inventario records haircut services and retail product sales at the same register. It is already used by Barbershop Benthi in Masaya; installation in other cities is arranged through WhatsApp.",
   "pains": [
     {
-      "title": "Does the product leave while the cut gets written down?",
-      "text": "Shampoo or wax has to leave stock the same day."
+      "title": "When you sell a product, does the available quantity update, or do you have to remember to deduct it later?",
+      "text": ""
     },
     {
-      "title": "Is your shop outside Masaya?",
-      "text": "It can still be installed. Benthi is an example, not the only municipality."
+      "title": "At the end of the day, do you have to add by hand how much each barber served and sold?",
+      "text": ""
     },
     {
-      "title": "Does close mix services and products?",
-      "text": "Each charge stays in the register, even if another barber takes the chair."
+      "title": "If you change the price of a haircut, do all the barbers start charging the new price, or does someone keep using the previous one?",
+      "text": ""
     }
   ],
   "proofTitle": "A barbershop in Masaya",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Is there a barbershop in Nicaragua to watch?",
-      "a": "Yes. Barbershop Benthi, in Masaya."
+      "q": "Can I record each barber’s payments separately?",
+      "a": "The service charge is recorded. Separating what belongs to each barber is confirmed at installation."
     },
     {
-      "q": "Do you install in my city?",
-      "a": "Yes. We coordinate on WhatsApp."
+      "q": "Can I handle services with promotional prices?",
+      "a": "Yes. You change the service price or charge the promotion price."
     },
     {
-      "q": "Does it work if I only charge cuts?",
-      "a": "Yes. Products can be added when you sell them."
+      "q": "How do I control products I sell at the counter?",
+      "a": "You charge the product and stock drops at that moment."
+    },
+    {
+      "q": "Can I see how much money belongs to services and how much to products?",
+      "a": "Yes. Services and products are kept separate, and the report shows the sales."
+    },
+    {
+      "q": "Can I record regular customers?",
+      "a": "If the sale is on credit, the customer’s name stays on it. A regular-customer record is confirmed at installation."
+    },
+    {
+      "q": "Can I control supply expenses?",
+      "a": "You record the supply purchase and the stock. The money spent shows in the cost of that purchase."
+    },
+    {
+      "q": "Can I review sales for a specific day?",
+      "a": "Yes. The report lets you review sales for the period."
+    },
+    {
+      "q": "Can I start with the equipment my barbershop already has?",
+      "a": "The computer and peripherals are reviewed before installation."
+    },
+    {
+      "q": "Can I set prices for haircuts, beards, and other services in córdobas?",
+      "a": "Yes. Each service is loaded with the price in córdobas the barbershop charges."
+    },
+    {
+      "q": "Can I track sales of personal-care products besides haircuts?",
+      "a": "Yes. Waxes, gels, and shampoos go in inventory and drop when they are sold. Barbershop Benthi, in Masaya, is an example in Nicaragua."
     }
   ],
   "related": [

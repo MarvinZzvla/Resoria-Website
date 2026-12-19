@@ -1,8 +1,8 @@
 {
   "slug": "easy-restaurant",
   "seo": {
-    "title": "Easy Restaurant — Restaurant Software | Resoria",
-    "description": "Discover Easy Restaurant: tables, orders, kitchen and POS management. Demo, tutorials and success stories."
+    "title": "Easy Restaurant | POS System for Restaurants",
+    "description": "Easy Restaurant is the POS system for restaurants, cafes, bars and pizzerias. Manage tables, kitchen tickets and the cash close from one place."
   },
   "heroGif": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYjJyNWZ4MnU1bjZ3ZDRzcnNtYzE0M3FqMWRnZmdkcGM1ZG1vd21udCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wRLi2I7Hgyds1YaEkA/giphy.gif",
   "backLabel": "Back to products",
@@ -123,7 +123,8 @@
         "author": "Portico team",
         "intro": "At Portico we installed Easy Restaurant to organize tables, orders and checkout in one workflow.",
         "quote": "With Easy Restaurant we speed up tables, orders and checkout. Service is more organized and faster.",
-        "closing": "A system that is easy to learn and ready to operate from day one."
+        "closing": "A system that is easy to learn and ready to operate from day one.",
+        "publishedAt": "2026-08-25T18:48:23-07:00"
       },
       {
         "videoId": "7wtBDYfLELk",
@@ -131,7 +132,8 @@
         "author": "Flor de Pochote team",
         "intro": "Flor de Pochote adopted Easy Restaurant to centralize orders, kitchen and billing without complicating daily work.",
         "quote": "Easy Restaurant made orders, kitchen and billing easier in a single system.",
-        "closing": "Ideal for teams that want order in service and payments."
+        "closing": "Ideal for teams that want order in service and payments.",
+        "publishedAt": "2026-10-07T14:59:45-07:00"
       },
       {
         "videoId": "4Otap7FbPBI",
@@ -139,7 +141,8 @@
         "author": "OfeMarket team",
         "intro": "At OfeMarket we put Easy Restaurant to work as a point of sale to serve faster with better control.",
         "quote": "With Easy Restaurant we organize the point of sale and serve customers faster.",
-        "closing": "A quick setup and a system built for the pace of business."
+        "closing": "A quick setup and a system built for the pace of business.",
+        "publishedAt": "2026-11-06T09:40:21-08:00"
       },
       {
         "videoId": "3Du9BVvZFhI",
@@ -147,7 +150,8 @@
         "author": "Paris Rica Tentación team",
         "intro": "In Juigalpa, Chontales, Paris Rica Tentación uses Easy Restaurant to keep orders, kitchen and payments under control.",
         "quote": "Easy Restaurant helped us organize orders, kitchen and payments in Juigalpa.",
-        "closing": "A practical solution for food businesses that want to grow with order."
+        "closing": "A practical solution for food businesses that want to grow with order.",
+        "publishedAt": "2026-11-18T14:12:20-08:00"
       }
     ]
   },

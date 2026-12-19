@@ -2,23 +2,23 @@
   "slug": "software-for-distributors-managua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for distributors in Managua | Resoria",
-    "description": "Distributor software in Managua. Distribuidora Krizar uses Mi Inventario for issues and stock."
+    "title": "Inventory Software for Distributors in Managua | Resoria",
+    "description": "Looking for inventory software for distributors in Managua? Distribuidora Krizar uses Mi Inventario to record outgoing goods and connect warehouse movements with sales."
   },
   "title": "Software for distributors in Managua",
-  "lede": "In Managua, Distribuidora Krizar already records issues with Mi Inventario. The load does not stay on a loose sheet: the sale deducts what left the warehouse.",
+  "lede": "Looking for distributor inventory software in Managua? Distribuidora Krizar uses Mi Inventario to record outgoing goods and connect warehouse movements with sales. Track dispatched merchandise without relying on loose sheets to document every load.",
   "pains": [
     {
-      "title": "In Managua, does the route leave early?",
-      "text": "If the load never hit the system, the return will not match."
+      "title": "When your routes leave early in Managua, is everything each truck carries written down?",
+      "text": ""
     },
     {
-      "title": "Do several invoices touch the same product?",
-      "text": "Without one stock count, you oversell."
+      "title": "If several salespeople invoice the same product during the day, can you see updated stock to avoid selling more than you have?",
+      "text": ""
     },
     {
-      "title": "Do you want a Managua distributor?",
-      "text": "Krizar is the video on this page."
+      "title": "Can your salespeople check how much a customer owes before giving them more goods on credit?",
+      "text": ""
     }
   ],
   "proofTitle": "A distributor in Managua",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Which distributor in Managua uses it?",
-      "a": "Distribuidora Krizar."
+      "q": "Can I organize delivery routes inside Managua?",
+      "a": "You can record sales and exits. A route map is not part of the system; the route is identified in the customer or sale record."
     },
     {
-      "q": "Is the video from Managua?",
-      "a": "Yes. It is Krizar."
+      "q": "Can I record customers from different districts of Managua?",
+      "a": "Yes. A credit sale asks for the customer’s name. Other customer details are confirmed at installation."
     },
     {
-      "q": "Does it fit a smaller warehouse?",
-      "a": "Yes. Receipts, issues, and quantity are the same jobs."
+      "q": "How do I keep two salespeople from committing the same stock?",
+      "a": "If sales are recorded on the same inventory, stock drops when the sale is made. That requires every sale to be entered in the system."
+    },
+    {
+      "q": "Can I review which customers have pending payments?",
+      "a": "Credit sales stay with the customer. The list of pending balances is confirmed at installation."
+    },
+    {
+      "q": "Can I control partial deliveries of an order?",
+      "a": "You can record what was actually delivered and charged. Leaving a quantity pending on the same order is confirmed at installation."
+    },
+    {
+      "q": "Can I see which route sells the most?",
+      "a": "If sales are identified, the report shows the movement. The breakdown by route is confirmed at installation."
+    },
+    {
+      "q": "Can I record fuel and delivery expenses?",
+      "a": "Mi Inventario focuses on sales, purchases, and stock. A fuel expense is confirmed if it can be noted in the installation."
+    },
+    {
+      "q": "Can I prepare the day’s load from the office?",
+      "a": "Yes. You review orders, if they are already noted, and stock before the truck leaves. Distribuidora Krizar, in Managua, uses the system for stock and exits."
+    },
+    {
+      "q": "Can I organize customers by delivery zones in Managua?",
+      "a": "You can record the customer and note the zone. Automatic grouping by district is confirmed at installation."
+    },
+    {
+      "q": "Can I review which products move the most on Managua routes?",
+      "a": "Yes. The sales report shows which products moved the most."
     }
   ],
   "related": [
@@ -52,6 +80,10 @@
     {
       "slug": "software-for-distributors-masatepe",
       "label": "Software for distributors in Masatepe"
+    },
+    {
+      "slug": "software-for-distributors-nicaragua",
+      "label": "Software for distributors in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-distribuidoras-managua",

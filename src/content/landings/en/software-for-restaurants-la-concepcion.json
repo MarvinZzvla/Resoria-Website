@@ -2,23 +2,23 @@
   "slug": "software-for-restaurants-la-concepcion",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for restaurants in La Concepción | Resoria",
-    "description": "Restaurant software in La Concepción. OfeMarket uses Easy Restaurant to take the order and charge it."
+    "title": "POS System for Restaurants in La Concepción | Easy Restaurant",
+    "description": "Looking for a POS system for restaurants in La Concepción? OfeMarket uses Easy Restaurant to record orders and charge from the register at a local business."
   },
   "title": "Software for restaurants in La Concepción",
-  "lede": "In La Concepción, OfeMarket already works with Easy Restaurant. The order does not stay in a notebook: it enters the system and the register charges what was actually requested.",
+  "lede": "Looking for a restaurant POS system in La Concepción? OfeMarket already uses Easy Restaurant to record orders and manage checkout. See how a local business uses the system to keep orders organized throughout service.",
   "pains": [
     {
-      "title": "Does the place run without a second waiter?",
-      "text": "When there is no backup, paper gets misplaced."
+      "title": "If you are serving almost everything yourself, what do you do when an order gets lost and you do not remember what the table ordered?",
+      "text": ""
     },
     {
-      "title": "Does checkout depend on who remembers the price?",
-      "text": "A dish with a new price gets charged wrong if it is not in the system."
+      "title": "Has it happened that you update the price of a dish, but someone keeps charging the previous price?",
+      "text": ""
     },
     {
-      "title": "Do you want an example in La Concepción?",
-      "text": "OfeMarket is the venue on this page."
+      "title": "When a customer asks for the check, do you have to review your notes to rebuild what they consumed?",
+      "text": ""
     }
   ],
   "proofTitle": "A venue in La Concepción",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Which place in La Concepción uses it?",
-      "a": "OfeMarket."
+      "q": "Can I use it if the owner also serves tables and charges?",
+      "a": "Yes. The same person can take the order and charge. A different waiter is not required for each task."
     },
     {
-      "q": "Is the video from that municipality?",
-      "a": "Yes. It is OfeMarket, in La Concepción."
+      "q": "How can I correct an order that was entered wrong?",
+      "a": "The order can be corrected. If the change reaches the kitchen, the screen shows the updated order."
     },
     {
-      "q": "Can I start with a few tables?",
-      "a": "Yes. You do not need a large room to use tables, kitchen, and checkout."
+      "q": "Can I change prices without reinstalling the system?",
+      "a": "Yes. You change the price on the menu and later sales use the new price."
+    },
+    {
+      "q": "Can I record deposits or partial payments on a check?",
+      "a": "The check can be split into several payments when charging. A deposit before closing the table is confirmed at installation, depending on how the restaurant charges."
+    },
+    {
+      "q": "Can I print a receipt for the customer?",
+      "a": "Yes, if the installation has a compatible thermal printer. The Easy Restaurant equipment plan includes printers."
+    },
+    {
+      "q": "How do I know how much each dish sold?",
+      "a": "The best-selling products report shows menu movement in the period you choose."
+    },
+    {
+      "q": "Can I set up a different user for each worker?",
+      "a": "Yes. The one-time payment for Easy Restaurant does not limit users."
+    },
+    {
+      "q": "What should I have ready before installation?",
+      "a": "The list of dishes and prices, the tables in the restaurant, and the equipment where it will be used. The rest is reviewed when scheduling."
+    },
+    {
+      "q": "Can I adapt the system to a family diner or small restaurant in La Concepción?",
+      "a": "Yes. It is set up with the tables and menu of that place. OfeMarket, in La Concepción, already uses it."
+    },
+    {
+      "q": "Can I record dishes ordered ahead for celebrations or groups?",
+      "a": "You can note the order and charge it. How deposits and delivery of that order are controlled is defined with the restaurant before installation."
     }
   ],
   "related": [

@@ -2,39 +2,59 @@
   "slug": "sistema-para-supermercado",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para supermercado | Resoria",
-    "description": "Sistema para supermercado. Varias cajas, código de barras y existencia compartida."
+    "title": "Sistema POS para supermercados | Mi Inventario",
+    "description": "Controla cajas y existencias con un sistema POS para supermercados. Mi Inventario registra ventas por código, descuenta lo vendido y ayuda a ver qué mercancía reponer."
   },
   "title": "Sistema para supermercado",
-  "lede": "Un supermercado no se lleva como una pulpería de un mostrador. Mi Inventario cobra con código, baja la existencia y deja ver qué hay que reponer en pasillo, no solo lo que se acabó en una caja.",
+  "lede": "Controla cajas y existencias con un sistema POS para supermercados. Mi Inventario registra las ventas por código, descuenta los productos vendidos y facilita identificar qué mercancía necesita reposición. Una solución para comercios con variedad de productos y más movimiento que una tienda de un solo mostrador.",
   "pains": [
     {
-      "title": "¿Dos cajas venden el mismo producto?",
-      "text": "Si cada quien anota aparte, el stock se duplica o desaparece."
+      "title": "Si tienes varias cajas, ¿cómo haces para mantener actualizado el inventario cuando todas venden los mismos productos?",
+      "text": ""
     },
     {
-      "title": "¿El pasillo se vacía y compras tarde?",
-      "text": "Sin alerta, el hueco se ve cuando el cliente ya dio la vuelta."
+      "title": "¿Te ha pasado que un producto se termina en el estante y no te das cuenta hasta que un cliente lo busca?",
+      "text": ""
     },
     {
-      "title": "¿El precio de góndola y el de caja no son el mismo?",
-      "text": "La diferencia se discute en el pasillo, con la fila mirando."
+      "title": "¿Alguna vez el precio de la góndola no coincide con el que aparece al cobrar en caja?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Aguanta muchos productos?",
-      "a": "Sí. Cada uno tiene código, precios y cantidad."
+      "q": "¿Puedo utilizar varias cajas conectadas al mismo inventario?",
+      "a": "El pago mensual permite varios dispositivos y sincroniza en tiempo real. Varias cajas en el pago único se confirman según la instalación."
     },
     {
-      "q": "¿Varias personas pueden cobrar?",
-      "a": "Sí. La venta queda en el sistema y la existencia es la misma."
+      "q": "¿Cómo evito que dos cajas vendan existencias que ya no hay?",
+      "a": "Si las cajas trabajan sobre el mismo inventario, la venta baja la existencia en el momento. Eso se confirma con la modalidad contratada."
     },
     {
-      "q": "¿Hay precio de mayoreo además del de sala?",
-      "a": "Sí, en el producto que lo necesite."
+      "q": "¿Puedo manejar productos con códigos de barras?",
+      "a": "Sí. Registras el código y cobras con un lector compatible."
+    },
+    {
+      "q": "¿Puedo controlar precios por presentación?",
+      "a": "Sí. Cada presentación lleva su código, su precio y su cantidad."
+    },
+    {
+      "q": "¿Puedo hacer devoluciones y cambios?",
+      "a": "La devolución se registra para devolver el producto al inventario. El procedimiento de caja se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo conocer las ventas por caja o cajero?",
+      "a": "Las ventas quedan registradas. El corte por caja o por cajero se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo administrar promociones y descuentos?",
+      "a": "Puedes cambiar el precio de venta. Un motor de promociones por horario o por cantidad se confirma si el supermercado lo necesita."
+    },
+    {
+      "q": "¿Qué equipo necesito para una caja de supermercado?",
+      "a": "Se revisan computadora, lector, impresora térmica y cajón. El plan con equipos de Mi Inventario incluye esos aparatos."
     }
   ],
   "related": [

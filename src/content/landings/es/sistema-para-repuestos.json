@@ -2,39 +2,59 @@
   "slug": "sistema-para-repuestos",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para repuestos | Resoria",
-    "description": "Sistema para repuestos. Cada pieza con código, compatible y cantidad en caja."
+    "title": "Sistema POS para repuestos y autopartes | Resoria",
+    "description": "Controla códigos, precios y existencias de repuestos. Mi Inventario facilita las consultas en mostrador y registra cada pieza vendida en tu negocio."
   },
   "title": "Sistema para repuestos",
-  "lede": "Un negocio de repuestos pierde la venta cuando no sabe si esa pieza está. Mi Inventario guarda el código, la cantidad y el precio para contestar en el mostrador sin abrir cajas.",
+  "lede": "Evita perder tiempo buscando piezas con un sistema POS para tiendas de repuestos. Mi Inventario organiza cada artículo por código, cantidad y precio, para que puedas consultar su disponibilidad desde el mostrador y registrar la salida cuando realizas una venta.",
   "pains": [
     {
-      "title": "¿La pieza existe pero nadie la encuentra?",
-      "text": "El cliente se va mientras se busca en estantería."
+      "title": "¿Tienes repuestos en el negocio, pero a veces cuesta encontrarlos cuando un cliente los necesita?",
+      "text": ""
     },
     {
-      "title": "¿Dos códigos parecidos se confunden?",
-      "text": "Se cobra un repuesto y se entrega otro."
+      "title": "¿Te ha pasado que confundes dos repuestos con códigos parecidos y entregas el que no era?",
+      "text": ""
     },
     {
-      "title": "¿No sabes cuál pieza pedir de nuevo?",
-      "text": "Se repone lo que se recuerda, no lo que sí salió."
+      "title": "Cuando vas a hacer un nuevo pedido, ¿sabes cuáles repuestos se vendieron más o compras según lo que recuerdas?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Cada repuesto lleva su código?",
-      "a": "Sí. Código, cantidad y precios quedan en la ficha."
+      "q": "¿Puedo registrar el número de parte de cada repuesto?",
+      "a": "Sí. El código y el nombre quedan en la ficha, y en caja se busca por cualquiera de los dos."
     },
     {
-      "q": "¿Puedo tener precio de taller y de mostrador?",
-      "a": "Sí. Mayoreo y mostrador pueden ir en el mismo producto."
+      "q": "¿Cómo diferencio repuestos compatibles con distintos modelos de vehículos?",
+      "a": "Pones marca, modelo o referencia en el nombre o la descripción del producto, para que quien vende confirme la pieza."
     },
     {
-      "q": "¿La venta baja esa pieza?",
-      "a": "Sí. Al cobrar, la existencia de ese código baja."
+      "q": "¿Puedo buscar una pieza por código original o alternativo?",
+      "a": "Buscas por el código que quedó registrado. Un segundo código alternativo en la misma ficha se confirma al cargar el catálogo."
+    },
+    {
+      "q": "¿Puedo controlar repuestos pequeños que son difíciles de contar?",
+      "a": "Sí. Cada venta baja la cantidad, y puedes ajustar el conteo cuando revisas el estante."
+    },
+    {
+      "q": "¿Puedo registrar compras a varios proveedores?",
+      "a": "Sí. Registras proveedores y compras."
+    },
+    {
+      "q": "¿Cómo identifico repuestos que llevan mucho tiempo sin venderse?",
+      "a": "El reporte de ventas muestra qué se movió. Lo que no aparece en el período es lo que lleva tiempo sin salir."
+    },
+    {
+      "q": "¿Puedo manejar repuestos nuevos y usados por separado?",
+      "a": "Sí. Van como productos o categorías distintas, con su precio y su cantidad."
+    },
+    {
+      "q": "¿Puedo imprimir una factura con el detalle de cada repuesto?",
+      "a": "Sí. El comprobante de la venta muestra los artículos cobrados, si hay impresora compatible. No es factura de la DGI."
     }
   ],
   "related": [

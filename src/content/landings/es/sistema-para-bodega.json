@@ -2,39 +2,59 @@
   "slug": "sistema-para-bodega",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para bodega | Resoria",
-    "description": "Sistema para bodega. Entradas, salidas y lo que realmente quedó guardado."
+    "title": "Sistema de inventario para bodegas | Resoria",
+    "description": "Controla entradas, salidas y existencias con un sistema de inventario para bodegas. Mi Inventario registra lo que recibes y descuenta lo que despachas."
   },
   "title": "Sistema para bodega",
-  "lede": "La bodega se desalinea cuando la mercancía entra por un lado y sale por otro sin un mismo número. Mi Inventario registra la entrada y descuenta la salida para que el conteo no empiece de cero cada semana.",
+  "lede": "Controla entradas, salidas y existencias con un sistema de inventario para bodegas. Mi Inventario registra la mercancía que recibes y descuenta lo que despachas, para que puedas consultar el movimiento de productos y mantener un conteo más ordenado durante la operación.",
   "pains": [
     {
-      "title": "¿Entra camión y nadie lo anota completo?",
-      "text": "Faltan cajas y el cuaderno dice que el pedido llegó entero."
+      "title": "Cuando llega un camión con mercancía, ¿llevas un registro de todo lo que recibiste para evitar diferencias después?",
+      "text": ""
     },
     {
-      "title": "¿La venta de afuera no baja la bodega?",
-      "text": "Mostrador y bodega terminan con dos existencias."
+      "title": "¿Te ha pasado que se vende un producto en el mostrador, pero la cantidad de bodega no se actualiza?",
+      "text": ""
     },
     {
-      "title": "¿El conteo mensual siempre sorprende?",
-      "text": "La diferencia se acumula porque la salida no quedó en el momento."
+      "title": "Cuando haces el inventario de fin de mes, ¿te aparecen diferencias que no sabes en qué momento ocurrieron?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Registro la entrada del pedido?",
-      "a": "Sí. Sumas lo que llegó, con su producto y cantidad."
+      "q": "¿Puedo registrar entradas y salidas de mercancía?",
+      "a": "Sí. La compra sube la existencia y la venta la baja. También puedes ajustar la cantidad."
     },
     {
-      "q": "¿La salida descuenta sola?",
-      "a": "La venta baja la existencia al cobrarse."
+      "q": "¿Puedo controlar productos almacenados en diferentes estantes?",
+      "a": "Puedes organizarlos por categoría. Una ubicación por estante se confirma al instalar."
     },
     {
-      "q": "¿Puedo ver qué está por acabarse en bodega?",
-      "a": "Sí. Filtras lo que está bajo antes de volver a comprar."
+      "q": "¿Cómo registro mercancía que sale para una sucursal?",
+      "a": "Registras la salida bajando la existencia. Un traslado formal entre sucursales se confirma si manejas más de un punto."
+    },
+    {
+      "q": "¿Puedo comparar el inventario físico con el sistema?",
+      "a": "Sí. Cuentas y ajustas la cantidad registrada cuando no coincide con lo que hay."
+    },
+    {
+      "q": "¿Puedo identificar quién retiró un producto?",
+      "a": "La venta queda registrada. Saber qué usuario hizo cada movimiento se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar productos dañados?",
+      "a": "Sí. Bajas esa cantidad para que no siga apareciendo como disponible."
+    },
+    {
+      "q": "¿Puedo consultar el historial de movimientos de un artículo?",
+      "a": "Las ventas y las compras quedan en los reportes. Un kardex línea por línea de cada producto se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo usar lectores de códigos en bodega?",
+      "a": "Sí, con un lector compatible."
     }
   ],
   "related": [

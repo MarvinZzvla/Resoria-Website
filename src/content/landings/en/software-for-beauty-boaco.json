@@ -2,39 +2,67 @@
   "slug": "software-for-beauty-boaco",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for beauty in Boaco | Resoria",
-    "description": "Beauty software in Boaco. The salon charges the service. The town’s makeup store has its own page."
+    "title": "POS System for Beauty Salons in Boaco | Resoria",
+    "description": "POS system for beauty salons in Boaco: service and product checkout. Maquillarte Cardova is the local makeup store; this page is not for that trade."
   },
   "title": "Software for beauty in Boaco",
-  "lede": "In Boaco a salon and a makeup store are not the same shop. This page is for the salon. Maquillarte Cardova is the makeup store.",
+  "lede": "If you run a beauty salon in Boaco, you need to keep track of service payments and retail products. This page is about a POS solution for beauty salons, not makeup stores; Maquillarte Cardova is the local makeup retailer referenced here.",
   "pains": [
     {
-      "title": "Does the product used in a service go unrecorded?",
-      "text": "It leaves the shelf and the weekly count cannot explain it."
+      "title": "When you use products to serve a client, do you deduct them from inventory, or do you sometimes forget to write them down?",
+      "text": ""
     },
     {
-      "title": "Looking for the Maquillarte video?",
-      "text": "It is on the makeup-store page, not on the salon page."
+      "title": "Does everyone charge the same price for a service, or does it depend on who is serving at that moment?",
+      "text": ""
     },
     {
-      "title": "Did the kit price change?",
-      "text": "The register has to charge today’s price, not the notebook’s."
+      "title": "Do you sometimes buy more products than needed because you are not clear how much you use during the week?",
+      "text": ""
     }
   ],
   "proofTitle": "The salon in Boaco",
   "videos": [],
   "faqs": [
     {
-      "q": "Is the Maquillarte video a salon?",
-      "a": "No. It is a makeup store and it has its own page."
+      "q": "Can I control products used in each service?",
+      "a": "Yes, if you record the exit of the dye or cream used. Charging the service does not deduct it by itself."
     },
     {
-      "q": "Is there a filmed salon in Boaco?",
-      "a": "No. This page is for installing the salon, apart from the store."
+      "q": "Can I have one price list for all stylists?",
+      "a": "Yes. The service price stays in the catalog, and the register charges that price."
     },
     {
-      "q": "Does it fit if I sell more product than services?",
-      "a": "Yes. Each product you charge leaves stock."
+      "q": "Can I record treatments that need several products?",
+      "a": "You charge the treatment and record each product used if you want it to come off inventory."
+    },
+    {
+      "q": "Can I control products I sell to clients after the service?",
+      "a": "Yes. A product for sale comes off stock when it is charged."
+    },
+    {
+      "q": "Can I see which treatments bring in more income?",
+      "a": "Yes. The report shows which services were charged and for how much."
+    },
+    {
+      "q": "Can I record purchases of professional products?",
+      "a": "Yes. The purchase raises stock and keeps the cost."
+    },
+    {
+      "q": "Can I review sales for each week?",
+      "a": "Yes. The report lets you review the period."
+    },
+    {
+      "q": "Can I install it on a computer I already use for the salon?",
+      "a": "That computer is reviewed before installation."
+    },
+    {
+      "q": "Can I set up the system with the services my salon offers in Boaco?",
+      "a": "Yes. The salon’s treatments, prices, and products are loaded. In Boaco, Maquillarte Cardova is a makeup store, not a filmed salon."
+    },
+    {
+      "q": "Can I record hair-product sales besides beauty services?",
+      "a": "Yes. Products and services are charged in the same system and can be reviewed separately."
     }
   ],
   "related": [
@@ -45,6 +73,10 @@
     {
       "slug": "software-for-beauty-salon",
       "label": "Software for a beauty salon"
+    },
+    {
+      "slug": "software-for-beauty-salons-nicaragua",
+      "label": "Software for beauty salons in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-belleza-boaco",

@@ -2,23 +2,23 @@
   "slug": "software-for-restaurants-masatepe",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for restaurants in Masatepe | Resoria",
-    "description": "Restaurant software in Masatepe. Portico and Flor de Pochote use Easy Restaurant for tables, kitchen, and checkout."
+    "title": "POS System for Restaurants in Masatepe | Easy Restaurant",
+    "description": "POS system for restaurants in Masatepe. Portico and Flor de Pochote use Easy Restaurant to send tickets to the kitchen and charge dining-room tables."
   },
   "title": "Software for restaurants in Masatepe",
-  "lede": "Masatepe fills up on weekends. Portico and Flor de Pochote already send the ticket to the kitchen with Easy Restaurant instead of shouting the order across the room.",
+  "lede": "Manage tables and kitchen tickets at your restaurant in Masatepe with a restaurant POS system. Portico and Flor de Pochote use Easy Restaurant to send orders from the dining room to the kitchen and keep each order recorded during service, including busy days.",
   "pains": [
     {
-      "title": "Do Saturday tables stack up?",
-      "text": "Two orders at once do not arrive the same way on paper."
+      "title": "On Saturdays, does the restaurant fill up and orders start running late because the paper tickets get mixed up?",
+      "text": ""
     },
     {
-      "title": "Does a group check take too long?",
-      "text": "Adding plates by hand leaves people standing at the door."
+      "title": "When a group wants to pay separately, does the waiter have to work out the amounts while the customers wait?",
+      "text": ""
     },
     {
-      "title": "Do you want to see it in a Masatepe dining room?",
-      "text": "Portico and Flor de Pochote are the videos on this page."
+      "title": "Does the kitchen sometimes cook first the order that was shouted the loudest, and leave waiting other customers who arrived earlier?",
+      "text": ""
     }
   ],
   "proofTitle": "Two restaurants in Masatepe",
@@ -38,16 +38,44 @@
   ],
   "faqs": [
     {
-      "q": "Which restaurants in Masatepe use it?",
-      "a": "Portico and Flor de Pochote."
+      "q": "Can I organize orders when the restaurant fills up on weekends?",
+      "a": "Yes. Each order stays with its table, which reduces mix-ups when the dining room is full."
     },
     {
-      "q": "Are those videos from town?",
-      "a": "Yes. Both are venues in Masatepe."
+      "q": "Can I see which tables have not paid yet?",
+      "a": "Yes. Tables with an open check stay visible until they are charged."
     },
     {
-      "q": "Does it fit a smaller room than theirs?",
-      "a": "Yes. You load your tables and dishes. The flow is the same."
+      "q": "How are the changes a customer asks for recorded?",
+      "a": "The change is noted on the order and the kitchen sees the instruction."
+    },
+    {
+      "q": "Can I handle a menu that changes by season?",
+      "a": "Yes. You update dishes and prices in the system. There is no need to reinstall."
+    },
+    {
+      "q": "Can I separate food sales from drink sales?",
+      "a": "Yes. The menu is organized by category, and the category report helps show what sold in each type."
+    },
+    {
+      "q": "Does the system help avoid duplicate orders?",
+      "a": "Each order stays tied to the table. Before charging, you review what that table consumed."
+    },
+    {
+      "q": "Can I see which products I should prepare or buy more often?",
+      "a": "Reports show which dishes sell the most. That is a reference for buying; it does not replace the kitchen count."
+    },
+    {
+      "q": "Can waiters be trained before they start using it?",
+      "a": "Yes. At installation, the staff is shown how to take the order, see the check, and charge."
+    },
+    {
+      "q": "Can I set up the menu with the typical dishes and prices my restaurant uses in Masatepe?",
+      "a": "Yes. The dishes, drinks, and prices of your restaurant in Masatepe are loaded. A preset menu is not used."
+    },
+    {
+      "q": "Can I organize orders for customers who visit on weekends?",
+      "a": "Yes. Each table or takeaway order is recorded, and open checks can be reviewed when there is more movement."
     }
   ],
   "related": [

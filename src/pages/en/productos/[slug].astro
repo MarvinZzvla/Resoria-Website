@@ -34,6 +34,11 @@ const whatsappText = productWhatsAppMessage('en', product.id);
   alternatePath={alternatePath}
   hideHeader={true}
   whatsappText={whatsappText}
+  softwareProductIds={[product.id]}
+  breadcrumbs={[
+    { name: 'Home', path: '/en/' },
+    { name: product.name, path: canonicalPath },
+  ]}
 >
   <ProductDetailPage
     product={product}

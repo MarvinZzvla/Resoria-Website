@@ -24,6 +24,7 @@ export interface ProductDetailStory {
   intro: string;
   quote: string;
   closing?: string;
+  publishedAt?: string;
 }
 
 export interface ProductDetailBenefit {

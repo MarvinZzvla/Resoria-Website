@@ -1,8 +1,8 @@
 {
   "slug": "mi-inventario",
   "seo": {
-    "title": "Mi Inventario — Inventory Software | Resoria",
-    "description": "Discover Mi Inventario: stock, lots, expiration dates, wholesale prices and the register. Demo and success stories."
+    "title": "Mi Inventario | Inventory and POS Software",
+    "description": "Mi Inventario tracks stock, lots, expiration dates and counter sales. Built for stores, pharmacies, hardware shops, warehouses and distributors."
   },
   "heroGif": "https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif",
   "backLabel": "Back to products",
@@ -88,12 +88,22 @@
     "title": "Success stories",
     "items": [
       {
-        "videoId": "3O_uIsx7nGU",
-        "business": "Barbershop Benthi",
-        "author": "Barbershop Benthi team",
-        "intro": "At Barbershop Benthi we installed Mi Inventario to control products, sales and daily business movement.",
-        "quote": "Mi Inventario helps us control products and daily sales at the barbershop.",
-        "closing": "A practical solution for barbershops and service businesses that need orderly inventory."
+        "videoId": "oEGwoQrp6fo",
+        "business": "Maquillarte Cardova",
+        "author": "Maquillarte Cardova team",
+        "intro": "In Boaco we installed Mi Inventario at Maquillarte Cardova to track products, stock and sales in one place.",
+        "quote": "Mi Inventario helps us know how much we have and when we need to restock.",
+        "closing": "Ideal for makeup stores that want to invoice and manage inventory in one place.",
+        "publishedAt": "2026-12-12T10:19:56-08:00"
+      },
+      {
+        "videoId": "6GhrwW2snlI",
+        "business": "Cardova Kids",
+        "author": "Cardova Kids team",
+        "intro": "In Boaco we installed Mi Inventario at Cardova Kids, a clothing store that needed to track income, outflow, cash expenses and stock.",
+        "quote": "With one button we have the cash close and we know which garment is there and how much is left.",
+        "closing": "A practical solution for clothing stores that want to leave the notebook behind and see inventory clearly.",
+        "publishedAt": "2026-12-10T16:07:34-08:00"
       },
       {
         "videoId": "t6ayRz5tLOY",
@@ -101,7 +111,17 @@
         "author": "Distribuidora Krizar team",
         "intro": "Distribuidora Krizar adopted Mi Inventario to track stock and product outflow digitally.",
         "quote": "Mi Inventario gives us clear control of stock and product outflow.",
-        "closing": "Ideal for distributors that want to leave manual tracking behind and gain accuracy."
+        "closing": "Ideal for distributors that want to leave manual tracking behind and gain accuracy.",
+        "publishedAt": "2026-11-18T14:10:24-08:00"
+      },
+      {
+        "videoId": "3O_uIsx7nGU",
+        "business": "Barbershop Benthi",
+        "author": "Barbershop Benthi team",
+        "intro": "At Barbershop Benthi we installed Mi Inventario to control products, sales and daily business movement.",
+        "quote": "Mi Inventario helps us control products and daily sales at the barbershop.",
+        "closing": "A practical solution for barbershops and service businesses that need orderly inventory.",
+        "publishedAt": "2026-10-05T20:47:46-07:00"
       },
       {
         "videoId": "2zifDAwHaIQ",
@@ -109,7 +129,8 @@
         "author": "Frederick Pavón, Owner",
         "intro": "In Masatepe we installed Mi Inventario at Distribuidora Cristal, a business focused on quality for its customers. After 30 minutes of training, the owner was already invoicing with keyboard shortcuts or a barcode scanner and printing a physical receipt when the customer needs one.",
         "quote": "I used to track finances, inventory and invoices in a notebook. Now we will run everything 100% with Mi Inventario. We will have exact control of sales, stock and profits without digging through papers or notebooks — everything digital, right at our fingertips.",
-        "closing": "Yes, I would recommend it. This way we keep exact inventory from the smallest item to the largest, with full control that works for us and for our customers."
+        "closing": "Yes, I would recommend it. This way we keep exact inventory from the smallest item to the largest, with full control that works for us and for our customers.",
+        "publishedAt": "2026-06-22T21:07:20-07:00"
       }
     ]
   },

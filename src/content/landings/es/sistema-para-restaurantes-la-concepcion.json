@@ -2,23 +2,23 @@
   "slug": "sistema-para-restaurantes-la-concepcion",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para restaurantes en La Concepción | Resoria",
-    "description": "Sistema para restaurantes en La Concepción. OfeMarket usa Easy Restaurant para tomar la orden y cobrar."
+    "title": "Sistema POS para restaurantes en La Concepción | Easy Restaurant",
+    "description": "¿Buscas un sistema POS para restaurantes en La Concepción? OfeMarket usa Easy Restaurant para registrar órdenes y cobrar desde caja en un negocio local."
   },
   "title": "Sistema para restaurantes en La Concepción",
-  "lede": "En La Concepción, OfeMarket ya trabaja con Easy Restaurant. La orden no se queda en una libreta: entra al sistema y la caja cobra lo que realmente se pidió.",
+  "lede": "¿Buscas un sistema POS para restaurantes en La Concepción? OfeMarket ya trabaja con Easy Restaurant para registrar las órdenes y gestionar los cobros desde caja. Conoce cómo un negocio de la localidad utiliza el sistema para mantener los pedidos organizados durante el servicio.",
   "pains": [
     {
-      "title": "¿El local atiende de corrido?",
-      "text": "Cuando no hay un segundo mesero, el papel se traspapela."
+      "title": "Si estás atendiendo casi todo vos, ¿qué haces cuando se pierde una orden y no recuerdas qué había pedido la mesa?",
+      "text": ""
     },
     {
-      "title": "¿La caja depende de quien recuerda el precio?",
-      "text": "Un plato con precio cambiado se cobra mal si no está en el sistema."
+      "title": "¿Te ha pasado que actualizas el precio de un plato, pero alguien sigue cobrando el precio anterior?",
+      "text": ""
     },
     {
-      "title": "¿Quieres un ejemplo en La Concepción?",
-      "text": "OfeMarket es el local de esta página."
+      "title": "Cuando un cliente pide la cuenta, ¿tienes que revisar tus apuntes para reconstruir lo que consumió?",
+      "text": ""
     }
   ],
   "proofTitle": "Un local en La Concepción",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Qué local de La Concepción lo usa?",
-      "a": "OfeMarket."
+      "q": "¿Puedo utilizarlo si el dueño también atiende mesas y cobra?",
+      "a": "Sí. Una misma persona puede tomar el pedido y cobrar. No hace falta un mesero distinto para cada tarea."
     },
     {
-      "q": "¿El video es de ese municipio?",
-      "a": "Sí. Es de OfeMarket, en La Concepción."
+      "q": "¿Cómo puedo corregir una orden que se registró mal?",
+      "a": "La orden se puede corregir. Si el cambio llega a cocina, la pantalla muestra el pedido actualizado."
     },
     {
-      "q": "¿Puedo empezar con pocas mesas?",
-      "a": "Sí. No hace falta un salón grande para usar mesas, cocina y caja."
+      "q": "¿Puedo cambiar los precios sin volver a instalar el sistema?",
+      "a": "Sí. Cambias el precio en el menú y las siguientes ventas usan el precio nuevo."
+    },
+    {
+      "q": "¿Puedo registrar anticipos o pagos parciales de una cuenta?",
+      "a": "La cuenta se puede dividir en varios pagos al cobrar. Un anticipo antes de cerrar la mesa se confirma al instalar, según cómo cobre el restaurante."
+    },
+    {
+      "q": "¿Puedo imprimir un comprobante para el cliente?",
+      "a": "Sí, si la instalación tiene una impresora térmica compatible. El plan con equipos de Easy Restaurant incluye impresoras."
+    },
+    {
+      "q": "¿Cómo sé cuánto vendió cada plato?",
+      "a": "El reporte de productos más vendidos muestra el movimiento del menú en el período que elijas."
+    },
+    {
+      "q": "¿Puedo registrar usuarios diferentes para cada trabajador?",
+      "a": "Sí. El pago único de Easy Restaurant no limita usuarios."
+    },
+    {
+      "q": "¿Qué debo tener listo antes de la instalación?",
+      "a": "La lista de platos y precios, las mesas del local y el equipo donde se va a usar. Lo demás se revisa al coordinar."
+    },
+    {
+      "q": "¿Puedo adaptar el sistema a un comedor familiar o restaurante pequeño de La Concepción?",
+      "a": "Sí. Se configura con las mesas y el menú de ese local. OfeMarket, en La Concepción, ya lo usa."
+    },
+    {
+      "q": "¿Puedo registrar platos por encargo para celebraciones o grupos?",
+      "a": "Puedes anotar el pedido y cobrarlo. Cómo se controlan anticipos y la entrega del encargo se define con el restaurante antes de instalar."
     }
   ],
   "related": [

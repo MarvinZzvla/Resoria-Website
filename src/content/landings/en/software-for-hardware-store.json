@@ -2,39 +2,59 @@
   "slug": "software-for-hardware-store",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a hardware store | Resoria",
-    "description": "Hardware-store software. Part code, quantity, and counter or wholesale price."
+    "title": "Inventory System for Hardware Stores | Resoria",
+    "description": "Look up codes, quantities and prices with an inventory system for hardware stores. Mi Inventario organizes screws, pipes and fittings so checkout stays orderly."
   },
   "title": "Software for a hardware store",
-  "lede": "A hardware store lives on the small part: screw, pipe, fitting. Mi Inventario gives it a code, a quantity, and a price so the counter is not searching boxes or charging last week’s price.",
+  "lede": "Find parts and check out customers more efficiently with a POS system for hardware stores. Mi Inventario lets you record screws, pipes, fittings, and other items by code, quantity, and price, so staff can look them up at the register without searching through boxes.",
   "pains": [
     {
-      "title": "Are there more parts than lines in the notebook?",
-      "text": "Without a code, two similar screws get sold as one."
+      "title": "Do you have so many similar screws, parts, and accessories that it is sometimes hard to tell them apart when selling?",
+      "text": ""
     },
     {
-      "title": "Does the same item have a wholesale price?",
-      "text": "The counter and the customer buying a case do not pay the same."
+      "title": "Do you have different prices for someone who buys by the box and someone who buys by the unit, and find it hard to remember them?",
+      "text": ""
     },
     {
-      "title": "Does incoming stock miss the warehouse?",
-      "text": "If the receipt is not recorded, quantity lies."
+      "title": "When new goods arrive, do you update the stock so you know exactly how much you have available?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Can each part have its own code?",
-      "a": "Yes. Code, prices, and quantity sit on the same item."
+      "q": "Can I record screws and parts sold by the unit?",
+      "a": "Yes. Each part has its quantity and its price."
     },
     {
-      "q": "Is there a wholesale price?",
-      "a": "Yes. Counter and wholesale can live on one product."
+      "q": "Can I handle retail and wholesale prices?",
+      "a": "Yes. The same product can have a counter price and a wholesale price."
     },
     {
-      "q": "Do I get warned when a part runs out?",
-      "a": "Yes. You see what is low so you reorder that reference, not the whole aisle."
+      "q": "How do I quickly find a part or material among so many products?",
+      "a": "You search by name, code, or category from the counter."
+    },
+    {
+      "q": "Can I control products sold by the meter?",
+      "a": "Yes. You record the meter as the unit you sell, and the quantity drops with that sale. Charging fractions of a meter is confirmed when the product is loaded."
+    },
+    {
+      "q": "Can I record materials that arrive in large boxes?",
+      "a": "You record the entry with the quantity you will track. Automatic conversion from box to unit is confirmed at installation."
+    },
+    {
+      "q": "Can I see which materials sell the most?",
+      "a": "Yes. The sales report shows the products with the most movement."
+    },
+    {
+      "q": "Can I track customers who buy on credit?",
+      "a": "Yes. A credit sale stays with the customer’s name."
+    },
+    {
+      "q": "Can I use a barcode scanner?",
+      "a": "Yes, with a compatible scanner."
     }
   ],
   "related": [

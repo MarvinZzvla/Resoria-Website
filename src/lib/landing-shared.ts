@@ -164,7 +164,7 @@ export const landingUi = {
     langLink: 'Read in English',
   },
   en: {
-    painsTitle: 'Sound familiar?',
+    painsTitle: 'Does this happen to you?',
     pricesTitle: 'Prices',
     popular: 'Most chosen',
     faqTitle: 'Questions',

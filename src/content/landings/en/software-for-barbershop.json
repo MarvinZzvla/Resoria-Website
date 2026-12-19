@@ -2,23 +2,23 @@
   "slug": "software-for-barbershop",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a barbershop | Resoria",
-    "description": "Barbershop software. Charge the cut and, if you sell product, lower that stock too."
+    "title": "POS System for Barbershops | Mi Inventario",
+    "description": "Charge haircuts and products with a POS system for barbershops. Mi Inventario records the service and counter sales. Barbershop Benthi in Masaya already uses it."
   },
   "title": "Software for a barbershop",
-  "lede": "A barbershop charges the service and sometimes the product on the shelf. Mi Inventario keeps that charge in the register. Barbershop Benthi, in Masaya, already uses it.",
+  "lede": "Make checkout easier with a POS system for barbershops. Record haircut services and retail products at the register in one place. Barbershop Benthi in Masaya already uses Mi Inventario to manage its sales.",
   "pains": [
     {
-      "title": "Is the cut written down and the product forgotten?",
-      "text": "Wax or shampoo leaves and inventory never hears about it."
+      "title": "When you do a haircut, do you also record the products you sell, like wax or shampoo, so they come off inventory?",
+      "text": ""
     },
     {
-      "title": "Does each barber charge their own way?",
-      "text": "At close you cannot tell services from product sales."
+      "title": "Do you keep separately what each barber earns from services and what is sold in products?",
+      "text": ""
     },
     {
-      "title": "Do you want a real barbershop?",
-      "text": "Benthi is the video. The Masaya page is only that shop."
+      "title": "On Saturdays, when several customers are waiting, do you have time to write down every service and product you sell?",
+      "text": ""
     }
   ],
   "proofTitle": "A barbershop in Masaya",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "Does it work if I charge cuts and products?",
-      "a": "Yes. A product you sell leaves stock. The cut is charged at the register."
+      "q": "Can I record each barber’s services?",
+      "a": "Yes. The service is charged with its price. Identifying which barber did it is confirmed at installation."
     },
     {
-      "q": "Is there a barbershop to watch?",
-      "a": "Yes. Barbershop Benthi, in Masaya."
+      "q": "Can I sell products such as wax, gel, and shampoo?",
+      "a": "Yes. A sold product comes off stock."
     },
     {
-      "q": "Do you install in my city?",
-      "a": "Yes. We coordinate on WhatsApp."
+      "q": "Can I track commissions?",
+      "a": "The service can carry a commission by percentage or fixed amount. Payment of that commission is reviewed with the barbershop."
+    },
+    {
+      "q": "Can I record different prices for a haircut, beard, and other services?",
+      "a": "Yes. Each service has its name and its price."
+    },
+    {
+      "q": "Can I see how much each barber sold during the week?",
+      "a": "The week’s sales stay in the report. The breakdown by barber is confirmed at installation."
+    },
+    {
+      "q": "Can I track products used during services?",
+      "a": "You can remove the product that is used from inventory. That has to be recorded; it does not drop by itself when the haircut is charged."
+    },
+    {
+      "q": "Can I print receipts for customers?",
+      "a": "Yes, with a compatible printer."
+    },
+    {
+      "q": "Can I use it in a one-chair barbershop?",
+      "a": "Yes. A one-chair barbershop can charge services and products the same way."
     }
   ],
   "related": [

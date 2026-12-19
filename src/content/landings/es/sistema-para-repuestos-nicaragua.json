@@ -2,39 +2,67 @@
   "slug": "sistema-para-repuestos-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para repuestos en Nicaragua | Resoria",
-    "description": "Sistema para repuestos en Nicaragua. Cada pieza con código, cantidad y precio en tu local."
+    "title": "Sistema POS para repuestos en Nicaragua | Resoria",
+    "description": "Sistema POS para tiendas de repuestos en Nicaragua. Mi Inventario registra piezas por código, precio y cantidad, y descuenta del stock lo vendido. Instalación en el local."
   },
   "title": "Sistema para repuestos en Nicaragua",
-  "lede": "Para negocios de repuestos en Nicaragua: la pieza se busca por código y la venta baja la existencia. Mi Inventario se instala en el mostrador; el soporte sigue por WhatsApp.",
+  "lede": "Organiza el mostrador de tu negocio con un sistema POS para tiendas de repuestos en Nicaragua. Mi Inventario permite registrar piezas por código, precio y cantidad, consultar la información al atender al cliente y descontar del inventario los repuestos vendidos. La instalación se coordina en el local y el soporte continúa por WhatsApp.",
   "pains": [
     {
-      "title": "¿El cliente se va mientras buscas la pieza?",
-      "text": "Sin código en el sistema, la estantería no responde a tiempo."
+      "title": "Cuando un mecánico llega buscando una pieza, ¿te toca revisar varios estantes antes de encontrarla?",
+      "text": ""
     },
     {
-      "title": "¿Dos códigos parecidos se confunden?",
-      "text": "Se cobra uno y se entrega otro."
+      "title": "¿Hay repuestos que tienen un código nuevo y otro antiguo y se te dificulta relacionarlos?",
+      "text": ""
     },
     {
-      "title": "¿Quieres instalación fuera de Managua?",
-      "text": "Sí. Coordinamos donde esté el negocio."
+      "title": "Cuando recibes un pedido del proveedor, ¿revisas que venga completo antes de guardar la mercancía?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Cada repuesto lleva su código?",
-      "a": "Sí. Código, cantidad y precios en la ficha."
+      "q": "¿Puedo registrar equivalencias entre códigos de repuestos?",
+      "a": "Puedes poner la referencia en el nombre o el código. Una tabla de equivalencias se confirma al cargar el catálogo."
     },
     {
-      "q": "¿Lo instalan en Nicaragua?",
-      "a": "Sí. En tu local de repuestos."
+      "q": "¿Cómo evito comprar un repuesto que todavía tengo en bodega?",
+      "a": "Consultas la existencia y las ventas antes de volver a pedir."
     },
     {
-      "q": "¿Hay video de repuestos?",
-      "a": "Todavía no. Por eso no rellenamos con otros rubros."
+      "q": "¿Puedo manejar repuestos para motos y vehículos en el mismo inventario?",
+      "a": "Sí. Los separas por categoría para encontrarlos más rápido."
+    },
+    {
+      "q": "¿Puedo llevar control de garantías y devoluciones?",
+      "a": "La devolución del producto se puede registrar en el inventario. Un control de garantía con plazo se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo registrar el proveedor y costo de cada pieza?",
+      "a": "Sí. La ficha lleva precio de compra, y las compras pueden quedar con el proveedor."
+    },
+    {
+      "q": "¿Puedo vender a talleres que compran con frecuencia?",
+      "a": "Sí. Puedes cobrar con precio de mayoreo y, si queda fiado, con el nombre del taller."
+    },
+    {
+      "q": "¿Puedo consultar existencias sin ir hasta la bodega?",
+      "a": "Sí. Si la existencia está actualizada, se consulta desde el equipo donde está el sistema."
+    },
+    {
+      "q": "¿Puedo importar mi lista actual de repuestos?",
+      "a": "Se revisa tu archivo al instalar para ver si se puede cargar. No se promete una importación automática sin revisar el formato."
+    },
+    {
+      "q": "¿Puedo registrar repuestos para motos y vehículos que circulan en Nicaragua?",
+      "a": "Sí. Organizas el catálogo por tipo de vehículo, marca o referencia."
+    },
+    {
+      "q": "¿Puedo identificar proveedores locales e importadores de repuestos?",
+      "a": "Sí. Guardas el proveedor y lo relacionas con las compras."
     }
   ],
   "related": [

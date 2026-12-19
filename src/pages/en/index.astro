@@ -11,7 +11,12 @@ import { getContent } from '../../lib/content';
 const content = await getContent('en');
 ---
 
-<BaseLayout content={content}>
+<BaseLayout
+  content={content}
+  canonicalPath="/en/"
+  alternatePath="/es/"
+  softwareProductIds={content.products.map((product) => product.id)}
+>
   <Hero content={content} />
   <AlliesCarousel content={content} />
   <ProductPricing content={content} />

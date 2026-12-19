@@ -2,23 +2,23 @@
   "slug": "sistema-para-barberia",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para barbería | Resoria",
-    "description": "Sistema para barbería. Cobras el corte y, si vendes producto, también baja del stock."
+    "title": "Sistema POS para barberías | Mi Inventario",
+    "description": "Cobra cortes y productos con un sistema POS para barberías. Mi Inventario registra el servicio y la venta de mostrador en caja. Barbershop Benthi, en Masaya, ya lo usa."
   },
   "title": "Sistema para barbería",
-  "lede": "Una barbería cobra el servicio y a veces el producto del estante. Mi Inventario deja ese cobro en caja. Barbershop Benthi, en Masaya, ya lo usa.",
+  "lede": "Agiliza los cobros de tu barbería con un sistema POS para barberías. Registra los servicios de corte y los productos que vendes en el mostrador desde caja. Barbershop Benthi, en Masaya, ya utiliza Mi Inventario para gestionar sus cobros.",
   "pains": [
     {
-      "title": "¿El corte se anota y el producto no?",
-      "text": "La cera o el shampoo salen y el inventario no se entera."
+      "title": "Cuando haces un corte, ¿también registras los productos que vendes, como cera o shampoo, para que bajen del inventario?",
+      "text": ""
     },
     {
-      "title": "¿Cada barbero cobra a su manera?",
-      "text": "Al cierre no se sabe cuánto entró de servicios y cuánto de productos."
+      "title": "¿Llevas por separado lo que gana cada barbero por sus servicios y lo que se vende en productos?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver una barbería real?",
-      "text": "Benthi está en el video. La página de Masaya es solo de ese local."
+      "title": "Los sábados, cuando hay varios clientes esperando, ¿te da tiempo de anotar todos los servicios y productos que vendes?",
+      "text": ""
     }
   ],
   "proofTitle": "Una barbería en Masaya",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Sirve si cobro cortes y productos?",
-      "a": "Sí. El producto que vendas baja de existencia. El corte se cobra en caja."
+      "q": "¿Puedo registrar los servicios de cada barbero?",
+      "a": "Sí. El servicio se cobra con su precio. Identificar qué barbero lo hizo se confirma al instalar."
     },
     {
-      "q": "¿Hay una barbería para verla?",
-      "a": "Sí. Barbershop Benthi, en Masaya, es un ejemplo."
+      "q": "¿Puedo vender productos como ceras, gel y shampoo?",
+      "a": "Sí. El producto vendido baja de existencia."
     },
     {
-      "q": "¿Lo instalan en mi ciudad?",
-      "a": "Sí. Coordinamos por WhatsApp."
+      "q": "¿Puedo llevar control de comisiones?",
+      "a": "El servicio puede llevar comisión por porcentaje o monto fijo. El pago de esa comisión se revisa con la barbería."
+    },
+    {
+      "q": "¿Puedo registrar diferentes precios para corte, barba y otros servicios?",
+      "a": "Sí. Cada servicio lleva su nombre y su precio."
+    },
+    {
+      "q": "¿Puedo saber cuánto vendió cada barbero durante la semana?",
+      "a": "Las ventas de la semana quedan en el reporte. El corte por barbero se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo llevar control de los productos que se usan durante los servicios?",
+      "a": "Puedes bajar del inventario el producto que se consume. Eso hay que registrarlo; no baja solo al cobrar el corte."
+    },
+    {
+      "q": "¿Puedo imprimir comprobantes para los clientes?",
+      "a": "Sí, con una impresora compatible."
+    },
+    {
+      "q": "¿Puedo usarlo en una barbería con una sola silla?",
+      "a": "Sí. Una barbería de una silla puede cobrar servicios y productos igual."
     }
   ],
   "related": [

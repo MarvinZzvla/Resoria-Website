@@ -159,6 +159,33 @@ const menuOrder: Record<
   },
 };
 
+export function orderedLandingSlugs(locale: 'es' | 'en'): string[] {
+  return (['easy-restaurant', 'mi-inventario'] as const).flatMap((productId) => [
+    ...menuOrder[locale][productId].general,
+    ...menuOrder[locale][productId].nicaragua,
+  ]);
+}
+
+export function orderedLandings(locale: 'es' | 'en'): LandingPage[] {
+  return orderedLandingSlugs(locale).map((slug) => {
+    const page = getLanding(locale, slug);
+    if (!page) throw new Error(`Missing landing: ${locale}/${slug}`);
+    return page;
+  });
+}
+
+export function landingsFor(
+  locale: 'es' | 'en',
+  productId: LandingPage['productId'],
+  region: 'general' | 'nicaragua',
+): LandingPage[] {
+  return menuOrder[locale][productId][region].map((slug) => {
+    const page = getLanding(locale, slug);
+    if (!page) throw new Error(`Missing landing: ${locale}/${slug}`);
+    return page;
+  });
+}
+
 export function landingMenu(locale: 'es' | 'en', regionLabels: { general: string; nicaragua: string }) {
   const bySlug = new Map(catalogs[locale].map((page) => [page.slug, page]));
   const linkFor = (slug: string) => {

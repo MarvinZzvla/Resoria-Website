@@ -2,23 +2,23 @@
   "slug": "sistema-para-bares-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para bares en Nicaragua | Resoria",
-    "description": "Sistema para bares en Nicaragua. Mesas abiertas, rondas a la barra e instalación en tu local."
+    "title": "Sistema POS para bares en Nicaragua | Easy Restaurant",
+    "description": "Sistema POS para bares en Nicaragua: mesas, cuentas abiertas y pedidos a la barra. Easy Restaurant se instala en el local y el acompañamiento sigue por WhatsApp."
   },
   "title": "Sistema para bares en Nicaragua",
-  "lede": "Para bares en Nicaragua que cobran por ronda y dejan la mesa abierta hasta el final. Easy Restaurant se instala en el local; el acompañamiento sigue por WhatsApp.",
+  "lede": "Encuentra un sistema POS para bares en Nicaragua que facilite el manejo de mesas y cuentas abiertas. Easy Restaurant permite agregar rondas a la cuenta de cada mesa y enviar los pedidos a la barra. La instalación se realiza en el local y el acompañamiento continúa por WhatsApp.",
   "pains": [
     {
-      "title": "¿Tu bar no está en una ciudad con video?",
-      "text": "No hace falta un caso filmado del mismo rubro para dejarlo cobrando."
+      "title": "¿Te ha pasado que un grupo se va y queda una cuenta pendiente que nadie revisó?",
+      "text": ""
     },
     {
-      "title": "¿Varias mesas abiertas al cierre?",
-      "text": "Sin un listado en el sistema, alguna cuenta se queda sin cobrar."
+      "title": "¿A veces se cobra un trago premium como si fuera uno normal porque no todos recuerdan los precios?",
+      "text": ""
     },
     {
-      "title": "¿La barra y el salón no se entienden?",
-      "text": "La comanda tiene que llegar a pantalla, no solo de viva voz."
+      "title": "Cuando el bar está lleno, ¿los pedidos llegan a la barra de palabra y terminan preparando algo diferente?",
+      "text": ""
     }
   ],
   "proofTitle": "Recorrido de Easy Restaurant",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Instalan en mi ciudad?",
-      "a": "Sí. Coordinamos la visita o el arranque remoto y el soporte por WhatsApp."
+      "q": "¿Puedo configurar precios distintos para bebidas nacionales e importadas?",
+      "a": "Sí. Cada bebida lleva su precio y puede ir en su categoría."
     },
     {
-      "q": "¿Puedo dejar la mesa abierta toda la noche?",
-      "a": "Sí. Sumas rondas y cobras cuando el cliente cierra."
+      "q": "¿Cómo evito que se olviden bebidas al momento de cobrar?",
+      "a": "Cada consumo se agrega a la cuenta de la mesa. Antes de cobrar se revisa lo pedido."
     },
     {
-      "q": "¿Es distinto al sistema de restaurante?",
-      "a": "Es Easy Restaurant. Esta página habla del cobro de bar, no de un menú de almuerzo."
+      "q": "¿Puedo manejar promociones de happy hour?",
+      "a": "Puedes cambiar el precio o aplicar un descuento o cupón al cobrar. Un precio que cambie solo por horario se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar las existencias de cerveza y licor?",
+      "a": "El programa completo lleva inventario por producto: al confirmar la orden baja lo disponible. No es el mismo control de lotes de Mi Inventario."
+    },
+    {
+      "q": "¿Puedo atender grupos grandes con una sola cuenta?",
+      "a": "Sí. Los consumos quedan en la mesa, y se pueden juntar mesas si el grupo ocupa más de una."
+    },
+    {
+      "q": "¿Se pueden imprimir órdenes para la barra?",
+      "a": "La barra ve el pedido en pantalla. Imprimir en barra se revisa con las impresoras del local."
+    },
+    {
+      "q": "¿Puedo revisar cuánto se vendió de cada bebida?",
+      "a": "Sí. El reporte de productos más vendidos muestra el movimiento de cada bebida."
+    },
+    {
+      "q": "¿El sistema sirve para un bar que también ofrece comida?",
+      "a": "Sí. Comida y bebida van en el mismo menú, y cocina o barra ven el pedido."
+    },
+    {
+      "q": "¿Puedo configurar el menú con cervezas nacionales, bebidas importadas y cócteles?",
+      "a": "Sí. Se registran las marcas, presentaciones y precios que vende el bar en Nicaragua."
+    },
+    {
+      "q": "¿Puedo manejar precios especiales para eventos o noches de promoción?",
+      "a": "Puedes actualizar precios o aplicar un descuento esa noche. La regla exacta de la promoción se deja definida al instalar."
     }
   ],
   "related": [

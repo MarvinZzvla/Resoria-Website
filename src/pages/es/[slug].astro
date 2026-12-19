@@ -31,6 +31,10 @@ const whatsappText = landingWhatsAppMessage('es', landing);
   canonicalPath={`/es/${landing.slug}/`}
   alternatePath={`/en/${landing.alternateSlug}/`}
   whatsappText={whatsappText}
+  breadcrumbs={[
+    { name: 'Inicio', path: '/es/' },
+    { name: landing.title, path: `/es/${landing.slug}/` },
+  ]}
 >
   <LandingArticle
     landing={landing}

@@ -2,39 +2,59 @@
   "slug": "software-for-convenience-store",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a convenience store | Resoria",
-    "description": "Convenience-store software. The counter sale lowers the product and leaves the day’s close."
+    "title": "POS System for Convenience Stores | Mi Inventario",
+    "description": "Keep fast sales organized with a POS system for convenience stores. Mi Inventario records candy, dairy and everyday goods, and deducts each item sold from stock."
   },
   "title": "Software for a convenience store",
-  "lede": "A pulpería rings up a bit of everything, fast: candy, dairy, whatever ran out in the afternoon. Mi Inventario deducts that sale so the notebook is not the inventory.",
+  "lede": "Keep fast-paced sales organized with a POS system for convenience stores. Mi Inventario records candy, dairy products, and everyday essentials, then deducts each item sold from stock. Check inventory without relying on memory or a handwritten notebook.",
   "pains": [
     {
-      "title": "Do cash sales and credit slips get mixed?",
-      "text": "A cash sale still has to be recorded even if credit stays on another note."
+      "title": "Do you still keep in a notebook what your customers ask for on credit?",
+      "text": "Is it hard to remember how much each one owes?"
     },
     {
-      "title": "Is the afternoon item already gone?",
-      "text": "You notice when the customer asks, not while there is still time to restock."
+      "title": "Has it happened that a customer comes to buy sugar or another product and you have just run out?",
+      "text": ""
     },
     {
-      "title": "Is the register on yesterday’s price?",
-      "text": "The staple went up and the counter still uses the old number."
+      "title": "When the supplier raises prices, do you also update the selling prices, or do you sometimes keep charging the same without noticing?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Does it fit a neighborhood pulpería?",
-      "a": "Yes. You do not need a supermarket aisle."
+      "q": "Can I keep each customer’s credit separate?",
+      "a": "Yes. A credit sale stays with the customer’s name and the payment date."
     },
     {
-      "q": "Can I mark something that expires, like dairy?",
-      "a": "Yes. Lot and date go on the product that needs them."
+      "q": "Can I pay part of a debt?",
+      "a": "The credit sale stays recorded with the customer. A partial payment and a balance that goes down are confirmed at installation, because that is not the same as charging the full sale."
     },
     {
-      "q": "Does close show what left today?",
-      "a": "Yes. Each sale hits the register and stock goes down."
+      "q": "Can I sell products by the unit even if I buy them by the pack?",
+      "a": "You record the size you sell, with its price and quantity. Automatic conversion from pack to unit is confirmed when the products are loaded."
+    },
+    {
+      "q": "Can I use a barcode scanner?",
+      "a": "Yes, if the scanner is compatible. The Mi Inventario equipment plan includes a scanner."
+    },
+    {
+      "q": "How do I identify the products I need to buy?",
+      "a": "Stock drops with each sale, and you see what is low or about to run out."
+    },
+    {
+      "q": "Can I record small business expenses?",
+      "a": "Mi Inventario records sales, purchases, and stock. A separate expense book is confirmed at installation if the pulpería needs it."
+    },
+    {
+      "q": "Can I change a product price when the cost goes up?",
+      "a": "Yes. You update the selling price and later sales use the new one."
+    },
+    {
+      "q": "Can I check how much each customer owes me?",
+      "a": "Credit sales stay with the customer’s name. The combined balance of all their credit sales is confirmed at installation."
     }
   ],
   "related": [

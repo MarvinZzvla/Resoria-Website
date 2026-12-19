@@ -2,23 +2,23 @@
   "slug": "sistema-para-distribuidora",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para distribuidora | Resoria",
-    "description": "Sistema para distribuidora. Lo que sale a ruta y lo que queda en bodega, en el mismo stock."
+    "title": "Software de inventario para distribuidoras | Resoria",
+    "description": "Organiza cargas, rutas y existencias con software de inventario para distribuidoras. Mi Inventario registra lo que entra, lo que sale a ruta y lo que queda en bodega."
   },
   "title": "Sistema para distribuidora",
-  "lede": "Una distribuidora mueve cajas, no unidades de mostrador. Mi Inventario registra lo que entra, lo que carga la ruta y lo que sigue en bodega. Krizar y Cristal ya trabajan así.",
+  "lede": "Organiza las ventas, cargas y existencias con un sistema de inventario para distribuidoras. Mi Inventario permite registrar la mercancía que ingresa, controlar lo que sale a ruta y consultar lo que permanece en bodega. Krizar y Cristal ya trabajan con este tipo de control.",
   "pains": [
     {
-      "title": "¿La ruta sale y la carga queda en una hoja?",
-      "text": "Al regreso, bodega y camión no cuadran."
+      "title": "Cuando sale un camión a repartir, ¿llevas un registro de los productos que van cargados?",
+      "text": ""
     },
     {
-      "title": "¿Facturación y bodega ven números distintos?",
-      "text": "Se promete producto que ya salió en otra ruta."
+      "title": "¿Te ha pasado que ofrecen a un cliente un producto que ya salió en otra ruta?",
+      "text": ""
     },
     {
-      "title": "¿Repones sin saber qué rota?",
-      "text": "Se llena de lo que no sale y falta lo que los clientes piden cada semana."
+      "title": "Al hacer nuevos pedidos, ¿revisas qué productos se están vendiendo más y cuáles llevan tiempo sin moverse?",
+      "text": ""
     }
   ],
   "proofTitle": "Distribuidoras en Nicaragua",
@@ -38,16 +38,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Puedo facturar con código de barras?",
-      "a": "Sí. Pasas el código, cobras y la existencia baja."
+      "q": "¿Puedo registrar la mercancía que lleva cada vendedor?",
+      "a": "Puedes registrar la salida de lo que sale a vender. Un módulo de carga por camión se confirma al instalar."
     },
     {
-      "q": "¿Bodega ve la misma cantidad que facturación?",
-      "a": "Sí. La salida queda descontada en el momento."
+      "q": "¿Cómo controlo las ventas que se hacen fuera del local?",
+      "a": "La venta tiene que quedar registrada para que baje la existencia. Si el vendedor cobra fuera, esa venta se anota en el sistema."
     },
     {
-      "q": "¿Hay distribuidoras para verlas?",
-      "a": "Sí. Krizar en Managua y Cristal en Masatepe tienen su página."
+      "q": "¿Puedo manejar precios diferentes por tipo de cliente?",
+      "a": "Sí. El producto puede llevar precio de mostrador y precio de mayoreo."
+    },
+    {
+      "q": "¿Puedo llevar cuentas por cobrar?",
+      "a": "Sí. La venta a crédito queda con el nombre del cliente y la fecha de pago."
+    },
+    {
+      "q": "¿Puedo registrar devoluciones de los clientes?",
+      "a": "Sí. Si el producto regresa, se vuelve a sumar a la existencia."
+    },
+    {
+      "q": "¿Puedo saber qué productos debo cargar en cada ruta?",
+      "a": "Revisas existencias y lo que más se vende. La carga de cada ruta se arma con esos datos."
+    },
+    {
+      "q": "¿Puedo consultar las ventas por vendedor?",
+      "a": "Las ventas quedan registradas. El corte por vendedor se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar las existencias de bodega y las de los vendedores?",
+      "a": "La existencia baja cuando la venta o la salida queda registrada. Separar lo que va en cada camión se confirma al instalar."
     }
   ],
   "related": [

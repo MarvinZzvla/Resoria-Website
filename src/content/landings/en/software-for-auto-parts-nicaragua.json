@@ -2,39 +2,67 @@
   "slug": "software-for-auto-parts-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for auto parts in Nicaragua | Resoria",
-    "description": "Auto-parts software for Nicaragua. Each part with a code, quantity, and price in your shop."
+    "title": "POS System for Auto Parts in Nicaragua | Resoria",
+    "description": "POS system for auto parts stores in Nicaragua. Mi Inventario records parts by code, price and quantity, and deducts sold items from stock. Installed at your shop."
   },
   "title": "Software for auto parts in Nicaragua",
-  "lede": "For auto-parts shops in Nicaragua: the part is found by code and the sale lowers stock. Mi Inventario is installed at the counter; WhatsApp support continues after.",
+  "lede": "Organize your parts counter with a POS system for auto parts stores in Nicaragua. Mi Inventario records parts by code, price, and quantity, makes product details easier to check, and deducts sold items from stock. On-site installation is arranged, with continued WhatsApp support.",
   "pains": [
     {
-      "title": "Does the customer leave while you search?",
-      "text": "Without a code in the system, the shelf cannot answer in time."
+      "title": "When a mechanic comes looking for a part, do you have to check several shelves before finding it?",
+      "text": ""
     },
     {
-      "title": "Do two similar codes get confused?",
-      "text": "You charge one part and hand over another."
+      "title": "Are there parts that have a new code and an old one, and is it hard to relate them?",
+      "text": ""
     },
     {
-      "title": "Do you want installation outside Managua?",
-      "text": "Yes. We arrange it wherever the shop is."
+      "title": "When you receive an order from the supplier, do you check that it arrived complete before putting the goods away?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Does each part get its own code?",
-      "a": "Yes. Code, quantity, and prices on the item."
+      "q": "Can I record equivalences between part codes?",
+      "a": "You can put the reference in the name or the code. An equivalence table is confirmed when the catalog is loaded."
     },
     {
-      "q": "Do you install in Nicaragua?",
-      "a": "Yes. In your auto-parts shop."
+      "q": "How do I avoid buying a part I still have in the warehouse?",
+      "a": "You check stock and sales before ordering again."
     },
     {
-      "q": "Is there an auto-parts video?",
-      "a": "Not yet. That is why we do not fill this page with other trades."
+      "q": "Can I handle parts for motorcycles and vehicles in the same inventory?",
+      "a": "Yes. You separate them by category to find them faster."
+    },
+    {
+      "q": "Can I track warranties and returns?",
+      "a": "A product return can be recorded in inventory. Warranty tracking with a time limit is confirmed at installation."
+    },
+    {
+      "q": "Can I record the supplier and cost of each part?",
+      "a": "Yes. The record carries the purchase price, and purchases can stay with the supplier."
+    },
+    {
+      "q": "Can I sell to workshops that buy often?",
+      "a": "Yes. You can charge the wholesale price and, if it stays on credit, with the workshop’s name."
+    },
+    {
+      "q": "Can I check stock without going to the warehouse?",
+      "a": "Yes. If stock is up to date, it is checked from the computer where the system is installed."
+    },
+    {
+      "q": "Can I import my current parts list?",
+      "a": "Your file is reviewed at installation to see whether it can be loaded. Automatic import is not promised without reviewing the format."
+    },
+    {
+      "q": "Can I record parts for motorcycles and vehicles that circulate in Nicaragua?",
+      "a": "Yes. You organize the catalog by vehicle type, brand, or reference."
+    },
+    {
+      "q": "Can I identify local suppliers and parts importers?",
+      "a": "Yes. You save the supplier and relate it to the purchases."
     }
   ],
   "related": [

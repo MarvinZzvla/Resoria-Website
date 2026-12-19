@@ -2,39 +2,67 @@
   "slug": "sistema-para-pulperias-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para pulperías en Nicaragua | Resoria",
-    "description": "Sistema para pulperías en Nicaragua. Lo instalamos en la pulpería de tu barrio, con tus precios y tu mostrador."
+    "title": "Sistema POS para pulperías en Nicaragua | Resoria",
+    "description": "Sistema POS para pulperías en Nicaragua. Mi Inventario registra las ventas del mostrador y actualiza existencias en pulperías de barrio y otros puntos del país."
   },
   "title": "Sistema para pulperías en Nicaragua",
-  "lede": "En Nicaragua la pulpería cambia de barrio en barrio, pero el problema es el mismo: se vende deprisa y el stock se lleva en la cabeza. Esta página es para instalar Mi Inventario en esa pulpería, esté donde esté.",
+  "lede": "Digitaliza el mostrador de tu pulpería con un sistema POS para pulperías en Nicaragua. Mi Inventario registra las ventas de productos variados y actualiza las existencias para que sepas qué se ha vendido y qué necesitas reponer, tanto en comercios de barrio como en otros puntos del país.",
   "pains": [
     {
-      "title": "¿Tu pulpería no sale en un video?",
-      "text": "Igual se instala. No mostramos locales de otro rubro como si fueran pulperías."
+      "title": "¿Anotas las ventas de contado y las que das fiadas en el mismo cuaderno?",
+      "text": "Después cuesta saber cuánto dinero entró realmente."
     },
     {
-      "title": "¿Quieres el sistema en el mostrador que ya tienes?",
-      "text": "Se deja cobrando en tu equipo o con el paquete de equipos."
+      "title": "¿Te das cuenta de que se acabó un producto pequeño, como jabón o gaseosa, hasta que alguien llega a pedirlo?",
+      "text": ""
     },
     {
-      "title": "¿Repones con el distribuidor del barrio?",
-      "text": "Ves qué está bajo antes de hacer el pedido."
+      "title": "Cuando sacas dinero de la caja para un gasto del negocio o de la casa, ¿lo anotas para que las cuentas cuadren al final del día?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Lo instalan en cualquier municipio?",
-      "a": "Sí. Coordinamos por WhatsApp y lo dejamos funcionando."
+      "q": "¿Puedo registrar ventas en córdobas?",
+      "a": "Sí. Los precios se manejan en córdobas. También se puede cobrar en dólares."
     },
     {
-      "q": "¿Es distinto al de una abarrotería grande?",
-      "a": "El programa es Mi Inventario. Esta página está escrita para el ritmo de pulpería."
+      "q": "¿Puedo llevar control de productos que vendo por unidad y por paquete?",
+      "a": "Sí. Cada presentación se registra por separado, con su precio y su cantidad, para no mezclar las existencias."
     },
     {
-      "q": "¿Puedo usarlo si vendo suelto y empacado?",
-      "a": "Sí. Registras lo que cobras y esa venta baja la cantidad."
+      "q": "¿Cómo controlo el dinero que entra por abonos de clientes?",
+      "a": "La venta fiada queda marcada como crédito. Separar el abono de una venta nueva se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo saber cuánto vendí al contado durante el día?",
+      "a": "Sí. El reporte de ventas muestra lo cobrado y el método de pago de cada venta."
+    },
+    {
+      "q": "¿Puedo registrar compras a proveedores?",
+      "a": "Sí. Hay registro de proveedores y de compras para actualizar lo que entró."
+    },
+    {
+      "q": "¿Puedo imprimir facturas o recibos?",
+      "a": "Sí, con una impresora compatible. Es el comprobante de la venta en el local, no la factura electrónica de la DGI."
+    },
+    {
+      "q": "¿El sistema sirve para una pulpería que vende fiado a clientes conocidos?",
+      "a": "Sí. La venta a crédito pide el nombre del cliente y puede llevar fecha de pago."
+    },
+    {
+      "q": "¿Qué debo preparar para comenzar a usarlo?",
+      "a": "La lista de productos, precios y cantidades. Si vendes fiado, los nombres de los clientes."
+    },
+    {
+      "q": "¿Puedo llevar las cuentas fiadas de vecinos y clientes frecuentes?",
+      "a": "Sí. Cada venta a crédito queda con el nombre del cliente, para saber quién quedó debiendo."
+    },
+    {
+      "q": "¿Puedo registrar compras a proveedores que visitan mi pulpería?",
+      "a": "Sí. Registras la compra y la existencia se actualiza con lo que recibiste."
     }
   ],
   "related": [

@@ -14,6 +14,10 @@ const alternate = getLegalAlternatePaths('terms');
   pageSeo={document.seo}
   canonicalPath="/en/terms/"
   alternatePath={alternate.es}
+  breadcrumbs={[
+    { name: 'Home', path: '/en/' },
+    { name: document.title, path: '/en/terms/' },
+  ]}
 >
   <LegalPage content={content} document={document} />
 </BaseLayout>

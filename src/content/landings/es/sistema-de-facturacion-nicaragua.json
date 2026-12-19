@@ -2,23 +2,23 @@
   "slug": "sistema-de-facturacion-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema de facturación para Nicaragua | Resoria",
-    "description": "Sistema para facturar la venta en tu local en Nicaragua. Ticket o factura del mostrador. No envía la factura a la DGI."
+    "title": "Sistema de facturación y POS en Nicaragua | Resoria",
+    "description": "Cobra ventas en tu negocio en Nicaragua, imprime tickets o facturas y registra cada jornada. Sistema de punto de venta, no facturación electrónica DGI."
   },
   "title": "Sistema de facturación para Nicaragua",
-  "lede": "Facturar en Nicaragua, en esta página, significa cobrar la venta en el local, imprimir el ticket o la factura y dejar el registro del día. No es la factura electrónica de la DGI. El sistema cambia si cobras mesas o si cobras productos.",
+  "lede": "¿Necesitas un sistema de facturación y punto de venta en Nicaragua? Cobra las ventas de tu negocio, imprime tickets o facturas y conserva el registro de cada jornada desde una misma caja. Elige la solución adecuada según vendas productos en mostrador o atiendas mesas; no se trata de facturación electrónica de la DGI.",
   "pains": [
     {
-      "title": "¿La factura del cliente sale de un cuaderno?",
-      "text": "Hay que armar el papel a mano, con precios de memoria."
+      "title": "¿Todavía haces las facturas a mano y tienes que buscar los precios cada vez que un cliente compra?",
+      "text": ""
     },
     {
-      "title": "¿Restaurante y tienda no facturan igual?",
-      "text": "En la mesa se cobra el consumo. En la tienda se cobra el producto y baja el stock."
+      "title": "Si tu negocio vende productos y también ofrece servicios, ¿puedes llevar las ventas de ambos por separado?",
+      "text": ""
     },
     {
-      "title": "¿Te pidieron la factura de la DGI?",
-      "text": "Este sistema imprime la factura de la venta en el local. No la envía a la DGI."
+      "title": "Cuando un cliente necesita revisar lo que compró, ¿puedes darle un comprobante claro sin tener que rehacer toda la cuenta?",
+      "text": ""
     }
   ],
   "proofTitle": "Negocios que ya lo usan en Nicaragua",
@@ -86,16 +86,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Es la factura electrónica de la DGI?",
-      "a": "No. Imprimes el ticket o la factura de la venta. No la enviamos a la DGI."
+      "q": "¿Puedo crear facturas con los datos de mi negocio?",
+      "a": "Puedes imprimir el comprobante de la venta. Qué datos del negocio salen en ese papel se confirma al configurar la impresión."
     },
     {
-      "q": "¿Restaurante y tienda usan el mismo sistema?",
-      "a": "No. Easy Restaurant es para comida servida. Mi Inventario es para productos."
+      "q": "¿Puedo registrar el nombre y datos del cliente en la factura?",
+      "a": "En Mi Inventario, la venta a crédito pide el nombre del cliente. Otros datos del cliente en el comprobante se confirman al instalar."
     },
     {
-      "q": "¿Puedo ver negocios que ya facturan así?",
-      "a": "Sí. En esta página hay videos de restaurantes y de tiendas en Nicaragua."
+      "q": "¿Puedo agregar varios productos a una misma factura?",
+      "a": "Sí. Una venta puede llevar varios productos y cantidades, y el comprobante muestra ese detalle."
+    },
+    {
+      "q": "¿Puedo corregir una factura si me equivoqué al registrar un producto?",
+      "a": "Una venta mal cobrada se corrige con el procedimiento del sistema. No se debe alterar un registro ya cerrado sin dejar rastro. El permiso para corregir se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo consultar las ventas de un día o mes específico?",
+      "a": "Sí. Los reportes muestran las ventas del día o del período que elijas."
+    },
+    {
+      "q": "¿Puedo manejar ventas al contado y al crédito?",
+      "a": "En Mi Inventario sí: contado o crédito con nombre del cliente. Easy Restaurant cobra la cuenta del consumo."
+    },
+    {
+      "q": "¿El sistema genera facturas fiscales autorizadas por la DGI?",
+      "a": "No. Se imprime el ticket o la factura de la venta en el local. No se envía a la DGI y no es factura electrónica."
+    },
+    {
+      "q": "¿Puedo imprimir los comprobantes en una impresora térmica?",
+      "a": "Sí, si la impresora es compatible y se configura la impresión."
+    },
+    {
+      "q": "¿Una factura impresa por el sistema cumple automáticamente con los requisitos de la DGI?",
+      "a": "No. Imprimir un comprobante no lo convierte en factura fiscal autorizada. Eso hay que confirmarlo aparte con los requisitos de la DGI."
+    },
+    {
+      "q": "¿Puedo adaptar los comprobantes a los datos comerciales de mi empresa en Nicaragua?",
+      "a": "Se puede configurar la impresión disponible. Los requisitos fiscales se validan antes de usar ese papel como documento oficial."
     }
   ],
   "related": [

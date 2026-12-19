@@ -2,23 +2,23 @@
   "slug": "software-for-restaurants-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for restaurants in Nicaragua | Resoria",
-    "description": "Restaurant software in Nicaragua. Already in Masatepe, La Concepción, and Juigalpa. Tickets, kitchen, and checkout."
+    "title": "POS System for Restaurants in Nicaragua | Easy Restaurant",
+    "description": "POS system for restaurants in Nicaragua: tables, kitchen and checkout. Easy Restaurant already runs in Masatepe, La Concepción and Juigalpa. See coverage and installation."
   },
   "title": "Software for restaurants in Nicaragua",
-  "lede": "Easy Restaurant already runs in restaurants across Nicaragua, not in a single city. This page shows venues in Masatepe, La Concepción, and Juigalpa on the same tables, kitchen, and checkout system.",
+  "lede": "Find a restaurant POS system in Nicaragua that connects tables, kitchen orders, and checkout. Easy Restaurant is already used by businesses in Masatepe, La Concepción, and Juigalpa. Explore these local examples and manage dining-room orders and checks in one system.",
   "pains": [
     {
-      "title": "Do you want something already used in the country?",
-      "text": "Installing a system nobody nearby knows is a hard sell."
+      "title": "Does the waiter sometimes tell the order to the kitchen and a detail gets lost, like a plate without onion?",
+      "text": ""
     },
     {
-      "title": "Is your city outside Managua?",
-      "text": "Support stays on WhatsApp and installation is arranged where the venue is."
+      "title": "When a large table asks for the check, do you have to review several little papers to know how much each person owes?",
+      "text": ""
     },
     {
-      "title": "Do you want real dining rooms before you write?",
-      "text": "There are videos of restaurants already charging with Easy Restaurant."
+      "title": "Has it happened that the cash does not match when the shift changes, and it is hard to know where the difference was?",
+      "text": ""
     }
   ],
   "proofTitle": "Restaurants already using it",
@@ -56,16 +56,44 @@
   ],
   "faqs": [
     {
-      "q": "Which cities in Nicaragua already have restaurants on it?",
-      "a": "There are venues in Masatepe, La Concepción, and Juigalpa. Each city has its own page."
+      "q": "Does the system work for small and large restaurants?",
+      "a": "Yes. The tables, menu, and prices of that restaurant are loaded, whether the dining room is small or has more tables."
     },
     {
-      "q": "Do you install outside those cities?",
-      "a": "Yes. We coordinate on WhatsApp and leave it running in your place."
+      "q": "Can I record takeaway orders and table orders?",
+      "a": "Yes. An order can be marked for takeaway or stay on the table, so they are not mixed when preparing or charging."
     },
     {
-      "q": "Does the system change by department?",
-      "a": "No. Tables, kitchen, and checkout stay the same. You load your own menu."
+      "q": "Can I control waiter and cashier permissions?",
+      "a": "Each person can have their own user. What each role can correct or void is confirmed at installation."
+    },
+    {
+      "q": "What happens if a customer changes the order after it was sent?",
+      "a": "The order can be corrected and the kitchen sees the change, so they do not prepare what is no longer wanted."
+    },
+    {
+      "q": "Can I review sales from previous days?",
+      "a": "Yes. Reports let you review a day or a date range, without adding up paper tickets."
+    },
+    {
+      "q": "Do I need to buy a special computer?",
+      "a": "Not necessarily. The equipment you already have is reviewed before installation. There is also a plan with a computer, printers, and a tablet."
+    },
+    {
+      "q": "Can I use printers for orders and receipts?",
+      "a": "The equipment plan includes two thermal printers. If you already have printers, compatibility is checked."
+    },
+    {
+      "q": "How does it adapt to the way a Nicaraguan restaurant works?",
+      "a": "The menu, prices in córdobas, tables, and the way the restaurant charges are loaded. It does not come with a fixed menu."
+    },
+    {
+      "q": "In which cities of Nicaragua are restaurants already using the system?",
+      "a": "There are restaurants in Masatepe, La Concepción, and Juigalpa. Each of those cities has its own page."
+    },
+    {
+      "q": "Do you install Easy Restaurant outside those cities?",
+      "a": "Yes. It is arranged by WhatsApp and left running in the restaurant, whichever department it is in."
     }
   ],
   "related": [

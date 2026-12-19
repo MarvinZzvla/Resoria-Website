@@ -1,8 +1,8 @@
 {
   "slug": "mi-inventario",
   "seo": {
-    "title": "Mi Inventario — Software de inventario | Resoria",
-    "description": "Conoce Mi Inventario: stock, lotes, vencimientos, precios de mayoreo y caja. Demo y casos de éxito."
+    "title": "Mi Inventario | Software de inventario y POS",
+    "description": "Mi Inventario controla stock, lotes, vencimientos y ventas de mostrador. Pensado para tiendas, farmacias, ferreterías, bodegas y distribuidoras."
   },
   "heroGif": "https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif",
   "backLabel": "Volver a productos",
@@ -88,12 +88,22 @@
     "title": "Historias de éxito",
     "items": [
       {
-        "videoId": "3O_uIsx7nGU",
-        "business": "Barbershop Benthi",
-        "author": "Equipo de Barbershop Benthi",
-        "intro": "En Barbershop Benthi instalamos Mi Inventario para controlar productos, ventas y el movimiento diario del negocio.",
-        "quote": "Mi Inventario nos ayuda a controlar productos y ventas del día a día en la barbería.",
-        "closing": "Una solución práctica para barberías y negocios de servicio que necesitan orden en su inventario."
+        "videoId": "oEGwoQrp6fo",
+        "business": "Maquillarte Cardova",
+        "author": "Equipo de Maquillarte Cardova",
+        "intro": "En Boaco instalamos Mi Inventario en Maquillarte Cardova para llevar el control de productos, existencias y ventas en un mismo punto.",
+        "quote": "Mi Inventario nos ayuda a saber cuánto tenemos y cuándo necesitamos reabastecer.",
+        "closing": "Ideal para tiendas de maquillaje que quieren facturar y administrar el inventario en un solo lugar.",
+        "publishedAt": "2026-12-12T10:19:56-08:00"
+      },
+      {
+        "videoId": "6GhrwW2snlI",
+        "business": "Cardova Kids",
+        "author": "Equipo de Cardova Kids",
+        "intro": "En Boaco instalamos Mi Inventario en Cardova Kids, una tienda de ropa que necesitaba controlar ingresos, salidas, gastos de caja y existencias.",
+        "quote": "Con un solo botón tenemos el cierre de caja y sabemos qué prenda hay y cuánto queda.",
+        "closing": "Una solución práctica para tiendas de ropa que quieren dejar el cuaderno y ver el inventario con claridad.",
+        "publishedAt": "2026-12-10T16:07:34-08:00"
       },
       {
         "videoId": "t6ayRz5tLOY",
@@ -101,7 +111,17 @@
         "author": "Equipo de Distribuidora Krizar",
         "intro": "Distribuidora Krizar adoptó Mi Inventario para llevar el control de stock y salidas de mercancía de forma digital.",
         "quote": "Mi Inventario nos da control claro del stock y de las salidas de mercancía.",
-        "closing": "Ideal para distribuidoras que quieren dejar atrás el control manual y ganar precisión."
+        "closing": "Ideal para distribuidoras que quieren dejar atrás el control manual y ganar precisión.",
+        "publishedAt": "2026-11-18T14:10:24-08:00"
+      },
+      {
+        "videoId": "3O_uIsx7nGU",
+        "business": "Barbershop Benthi",
+        "author": "Equipo de Barbershop Benthi",
+        "intro": "En Barbershop Benthi instalamos Mi Inventario para controlar productos, ventas y el movimiento diario del negocio.",
+        "quote": "Mi Inventario nos ayuda a controlar productos y ventas del día a día en la barbería.",
+        "closing": "Una solución práctica para barberías y negocios de servicio que necesitan orden en su inventario.",
+        "publishedAt": "2026-10-05T20:47:46-07:00"
       },
       {
         "videoId": "2zifDAwHaIQ",
@@ -109,7 +129,8 @@
         "author": "Frederick Pavón, Propietario",
         "intro": "En Masatepe instalamos Mi Inventario en Distribuidora Cristal, un negocio que prioriza la calidad con sus clientes. Tras 30 minutos de capacitación, el propietario ya factura con atajos de teclado o lector de código de barras e imprime la factura física cuando el cliente la necesita.",
         "quote": "Antes llevaba finanzas, inventario y facturas en un cuaderno. Ahora lo vamos a manejar al 100% con Mi Inventario. Tendremos el control exacto de ventas, inventarios y ganancias sin buscar papeles ni cuadernos: todo digital, a la palma de la mano.",
-        "closing": "Sí, la recomiendo. Así llevamos el inventario exacto de lo más pequeño a lo más grande, con un control completamente exacto y satisfactorio para nosotros y para nuestros clientes."
+        "closing": "Sí, la recomiendo. Así llevamos el inventario exacto de lo más pequeño a lo más grande, con un control completamente exacto y satisfactorio para nosotros y para nuestros clientes.",
+        "publishedAt": "2026-06-22T21:07:20-07:00"
       }
     ]
   },

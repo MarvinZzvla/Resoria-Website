@@ -2,39 +2,59 @@
   "slug": "software-for-pharmacy",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a pharmacy | Resoria",
-    "description": "Pharmacy software. Stock, expiration, and the counter price on every sale."
+    "title": "POS System for Pharmacies | Mi Inventario",
+    "description": "Manage sales and stock with a POS system for pharmacies. Mi Inventario records the product, the counter price and deducts the unit sold from inventory."
   },
   "title": "Software for a pharmacy",
-  "lede": "A pharmacy cannot sell from memory: the box leaves, the date matters, and today’s price has to be the one charged. Mi Inventario records that sale as it is rung up.",
+  "lede": "Manage pharmacy sales and stock with a POS system for pharmacies. Mi Inventario records each product and its selling price at checkout, helping staff access product information and deduct the item sold from inventory as it leaves the counter.",
   "pains": [
     {
-      "title": "Do the shelf and the register disagree?",
-      "text": "A box is sold and the notebook still says it is there."
+      "title": "Has it happened that you sell a box of medicine, but in your notes it still shows as available?",
+      "text": ""
     },
     {
-      "title": "Is something expiring behind another box?",
-      "text": "Without a date, you find out when the customer brings it back."
+      "title": "Do you track expiration dates so you sell first the medicines that are closest to expiring?",
+      "text": ""
     },
     {
-      "title": "Did the antibiotic price change and the register did not?",
-      "text": "Charging the old price eats that sale’s margin."
+      "title": "When the price of a medicine changes, do you update the information so the register does not keep charging the previous price?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Can I track expiration?",
-      "a": "Yes. You record lot and date, and see what is getting close."
+      "q": "Can I record the expiration date of medicines?",
+      "a": "Yes. The product can carry a lot and an expiration date, and you see what is about to expire."
     },
     {
-      "q": "Does the sale lower stock when you charge?",
-      "a": "Yes. That exit does not need a separate count."
+      "q": "Can I tell apart medicines with the same brand but a different presentation?",
+      "a": "Yes. Each presentation is recorded as a separate product, with its price and quantity."
     },
     {
-      "q": "Does barcode work?",
-      "a": "Yes. Scan the code or search by name."
+      "q": "Can I search for a medicine by name or code?",
+      "a": "Yes. You search by name or by code."
+    },
+    {
+      "q": "Can I control medicines that need refrigeration?",
+      "a": "You can put them in their category to find them. Temperature control of the refrigerator remains a pharmacy procedure."
+    },
+    {
+      "q": "Can I record purchases from different laboratories?",
+      "a": "Yes. You record the purchase and the supplier, and stock rises."
+    },
+    {
+      "q": "Can I see which medicines sell most often?",
+      "a": "Yes. The sales report shows the products with the most movement."
+    },
+    {
+      "q": "Can I handle personal-care products besides medicines?",
+      "a": "Yes. The catalog can include hygiene, personal care, and anything else the pharmacy sells."
+    },
+    {
+      "q": "Does the system replace the pharmacy’s health controls?",
+      "a": "No. It is a sales and inventory tool. The pharmacy still meets the health controls that apply to it."
     }
   ],
   "related": [

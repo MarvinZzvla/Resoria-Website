@@ -2,23 +2,23 @@
   "slug": "software-for-my-business",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for my business | Resoria",
-    "description": "Software for your business. Easy Restaurant if you charge tables. Mi Inventario if you sell products."
+    "title": "POS System for Your Business: Tables or Counter | Resoria",
+    "description": "Choose the POS system for your business based on how you sell. Easy Restaurant manages tables and orders; Mi Inventario records product sales and deducts stock."
   },
   "title": "Software for my business",
-  "lede": "If you still do not know which system fits, both paths are here. One charges what is served at the table. The other charges the product and lowers stock.",
+  "lede": "Find the right POS system for your business based on how you sell. Easy Restaurant manages orders and table tabs, while Mi Inventario records product sales and deducts stock. Choose the solution that matches table service or counter-based retail.",
   "pains": [
     {
-      "title": "Food and a shop are not run the same way?",
-      "text": "A table accumulates a check. A shelf deducts a piece."
+      "title": "In your business, do you sell different kinds of products or services and find it hard to keep all the accounts in one place?",
+      "text": ""
     },
     {
-      "title": "Do you want both prices before you write?",
-      "text": "Each system has a monthly plan and a one-time plan."
+      "title": "When the day ends, can you easily see what you sold, or do you have to review your notes?",
+      "text": ""
     },
     {
-      "title": "Do you want real cases, not an empty demo?",
-      "text": "This page has videos of restaurants and of businesses already on Mi Inventario."
+      "title": "Has it happened that two people charge the same product or service at different prices?",
+      "text": ""
     }
   ],
   "proofTitle": "Businesses already using it",
@@ -86,16 +86,36 @@
   ],
   "faqs": [
     {
-      "q": "Which one if I have a restaurant?",
-      "a": "Easy Restaurant. Tables, kitchen, and checkout."
+      "q": "Does the system work if I sell products and also offer services?",
+      "a": "It depends. If you charge tables and tickets, it is Easy Restaurant. If you sell products or charge services with inventory, it is Mi Inventario. A business may need one or the other, not both mixed on the same register."
     },
     {
-      "q": "What if I sell products?",
-      "a": "Mi Inventario. Price, stock, and the invoice for the sale in the store."
+      "q": "Can I adapt the catalog to my type of business?",
+      "a": "Yes. The products or the menu, the categories, and the prices of your business are loaded."
     },
     {
-      "q": "Can I write before I have chosen?",
-      "a": "Yes. Tell us what you sell and we say which one fits."
+      "q": "Can I see how much I sold and how much I spent?",
+      "a": "Sales stay in the reports. Easy Restaurant records cash expenses. In Mi Inventario, spending shows in the cost of purchases; other expenses are confirmed at installation."
+    },
+    {
+      "q": "Can I control inventory even if I have many different products?",
+      "a": "Yes, with Mi Inventario. Each sale lowers stock. Easy Restaurant also keeps stock by product in the full program, meant for the menu."
+    },
+    {
+      "q": "Can I record my customers?",
+      "a": "In Mi Inventario, a credit sale asks for the customer’s name. In Easy Restaurant, an order can go in the customer’s name."
+    },
+    {
+      "q": "Can I use the system on a computer I already have?",
+      "a": "The computer is reviewed before installation. If needed, there are plans that include a computer and peripherals."
+    },
+    {
+      "q": "Can I add new products and change prices whenever I want?",
+      "a": "Yes. The catalog is updated when what you sell changes."
+    },
+    {
+      "q": "Do I get help learning to use it?",
+      "a": "Yes. At installation, charging and the main tasks are explained."
     }
   ],
   "related": [

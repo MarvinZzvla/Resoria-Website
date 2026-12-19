@@ -2,39 +2,59 @@
   "slug": "sistema-para-ferreteria",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para ferretería | Resoria",
-    "description": "Sistema para ferretería. Código de pieza, existencia y precio de mostrador o mayoreo."
+    "title": "Sistema de inventario para ferreterías | Resoria",
+    "description": "Consulta códigos, cantidades y precios con un sistema de inventario para ferreterías. Mi Inventario organiza tornillos, tubos y conexiones para cobrar en caja con más orden."
   },
   "title": "Sistema para ferretería",
-  "lede": "Una ferretería vive de la pieza chica: tornillo, tubo, conexión. Mi Inventario le pone código, cantidad y precio para que caja no busque en cajas ni cobre el precio de la semana pasada.",
+  "lede": "Encuentra piezas y cobra con mayor orden usando un sistema POS para ferreterías. Mi Inventario permite registrar tornillos, tubos, conexiones y otros artículos por código, cantidad y precio, para consultar la información desde caja sin buscar cada producto entre las cajas.",
   "pains": [
     {
-      "title": "¿Hay más piezas que líneas en el cuaderno?",
-      "text": "Sin código, dos tornillos parecidos se venden como si fueran uno."
+      "title": "¿Tienes tantos tornillos, piezas y accesorios parecidos que a veces cuesta distinguirlos al vender?",
+      "text": ""
     },
     {
-      "title": "¿El mismo producto tiene precio de mayoreo?",
-      "text": "El mostrador y el cliente que lleva caja no pagan igual."
+      "title": "¿Manejas precios diferentes para quien compra por caja y quien compra por unidad, y se te complica recordarlos?",
+      "text": ""
     },
     {
-      "title": "¿Entra mercancía y bodega no la ve?",
-      "text": "Si la entrada no se registra, la existencia miente."
+      "title": "Cuando llega mercancía nueva, ¿actualizas las existencias para saber exactamente cuánto tienes disponible?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Cada pieza puede tener su código?",
-      "a": "Sí. Código, precios y cantidad van en el mismo producto."
+      "q": "¿Puedo registrar tornillos y piezas que se venden por unidad?",
+      "a": "Sí. Cada pieza lleva su cantidad y su precio."
     },
     {
-      "q": "¿Hay precio de mayoreo?",
-      "a": "Sí. Mostrador y mayorista pueden vivir en el mismo artículo."
+      "q": "¿Puedo manejar precios al detalle y al por mayor?",
+      "a": "Sí. El mismo producto puede llevar precio de mostrador y precio de mayoreo."
     },
     {
-      "q": "¿Aviso cuando una pieza se acaba?",
-      "a": "Sí. Ves lo que está bajo para reponer esa referencia, no todo el pasillo."
+      "q": "¿Cómo encuentro rápido un repuesto o material entre tantos productos?",
+      "a": "Buscas por nombre, código o categoría desde el mostrador."
+    },
+    {
+      "q": "¿Puedo controlar productos que se venden por metro?",
+      "a": "Sí. Registras el metro como la unidad que vendes y la cantidad baja con esa venta. Cobrar fracciones de metro se confirma al cargar el producto."
+    },
+    {
+      "q": "¿Puedo registrar materiales que llegan en cajas grandes?",
+      "a": "Registras la entrada con la cantidad que vas a controlar. La conversión automática de caja a unidad se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo saber qué materiales se venden más?",
+      "a": "Sí. El reporte de ventas muestra los productos con más movimiento."
+    },
+    {
+      "q": "¿Puedo llevar control de clientes que compran fiado?",
+      "a": "Sí. La venta a crédito queda con el nombre del cliente."
+    },
+    {
+      "q": "¿Puedo utilizar un lector de códigos de barras?",
+      "a": "Sí, con un lector compatible."
     }
   ],
   "related": [

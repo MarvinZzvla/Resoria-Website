@@ -2,23 +2,23 @@
   "slug": "software-for-distributor",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a distributor | Resoria",
-    "description": "Distributor software. What left on the route and what stayed in the warehouse, on one stock count."
+    "title": "Inventory Software for Distributors | Resoria",
+    "description": "Organize loads, routes and stock with inventory software for distributors. Mi Inventario records incoming goods, route dispatches and what remains in the warehouse."
   },
   "title": "Software for a distributor",
-  "lede": "A distributor moves cases, not single counter units. Mi Inventario records what comes in, what the route loads, and what remains. Krizar and Cristal already work this way.",
+  "lede": "Organize sales, deliveries, and stock with inventory software for distributors. Mi Inventario records incoming goods, tracks what is loaded for delivery routes, and helps monitor what remains in the warehouse. Krizar and Cristal already use this type of inventory workflow.",
   "pains": [
     {
-      "title": "Does the route leave and the load stay on a sheet?",
-      "text": "When it returns, warehouse and truck do not match."
+      "title": "When a truck goes out to deliver, do you keep a record of the products that are loaded?",
+      "text": ""
     },
     {
-      "title": "Do billing and the warehouse see different numbers?",
-      "text": "You promise product that already left on another route."
+      "title": "Has it happened that a customer is offered a product that already left on another route?",
+      "text": ""
     },
     {
-      "title": "Do you restock without knowing what moves?",
-      "text": "You fill up on what sits and run out of what customers ask for every week."
+      "title": "When placing new orders, do you review which products are selling the most and which have gone a long time without moving?",
+      "text": ""
     }
   ],
   "proofTitle": "Distributors in Nicaragua",
@@ -38,16 +38,36 @@
   ],
   "faqs": [
     {
-      "q": "Can I invoice with a barcode?",
-      "a": "Yes. Scan, charge, and stock goes down."
+      "q": "Can I record the goods each salesperson takes?",
+      "a": "You can record the exit of what goes out to sell. A truck-load module is confirmed at installation."
     },
     {
-      "q": "Does the warehouse see the same quantity as billing?",
-      "a": "Yes. The issue is deducted at that moment."
+      "q": "How do I control sales made outside the warehouse?",
+      "a": "The sale has to be recorded so stock goes down. If the salesperson charges outside, that sale is entered in the system."
     },
     {
-      "q": "Are there distributors to watch?",
-      "a": "Yes. Krizar in Managua and Cristal in Masatepe each have a page."
+      "q": "Can I handle different prices by customer type?",
+      "a": "Yes. The product can have a counter price and a wholesale price."
+    },
+    {
+      "q": "Can I keep accounts receivable?",
+      "a": "Yes. A credit sale stays with the customer’s name and the payment date."
+    },
+    {
+      "q": "Can I record customer returns?",
+      "a": "Yes. If the product comes back, it is added to stock again."
+    },
+    {
+      "q": "Can I see which products I should load on each route?",
+      "a": "You review stock and what sells the most. Each route’s load is prepared with that information."
+    },
+    {
+      "q": "Can I review sales by salesperson?",
+      "a": "Sales are recorded. The breakdown by salesperson is confirmed at installation."
+    },
+    {
+      "q": "Can I control warehouse stock and the salespeople’s stock?",
+      "a": "Stock drops when the sale or the exit is recorded. Separating what goes on each truck is confirmed at installation."
     }
   ],
   "related": [

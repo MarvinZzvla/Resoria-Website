@@ -2,39 +2,59 @@
   "slug": "sistema-para-abarroteria",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para abarrotería | Resoria",
-    "description": "Sistema para abarrotería. Arroz, aceite y jabón con precio y existencia al cobrar."
+    "title": "Sistema POS para abarroterías | Mi Inventario",
+    "description": "Controla ventas y existencias con un sistema POS para abarroterías. Mi Inventario guarda el precio y descuenta la cantidad cobrada de lo que vendes por bolsa, libra o unidad."
   },
   "title": "Sistema para abarrotería",
-  "lede": "La abarrotería compra bulto y vende bolsa, libra o unidad. Mi Inventario guarda el precio de lo que sí se cobra en mostrador y baja esa cantidad en cada venta.",
+  "lede": "Controla las ventas y existencias de tu abarrotería con un sistema POS para abarroterías. Registra productos que compras por bulto y vendes por bolsa, libra o unidad; Mi Inventario guarda el precio de venta y descuenta la cantidad correspondiente cada vez que cobras.",
   "pains": [
     {
-      "title": "¿El bulto entra y la bolsa sale sin registro?",
-      "text": "El cuaderno no sigue el ritmo del estante."
+      "title": "¿Te cuesta llevar la cuenta de lo que entra por bulto y sale por bolsa o por unidad?",
+      "text": ""
     },
     {
-      "title": "¿Azúcar o aceite se acaban con el cliente enfrente?",
-      "text": "La falta se nota tarde, cuando ya no hay qué despachar."
+      "title": "¿Te ha pasado que un cliente pide arroz, aceite u otro producto y justo ya no tienes en existencia?",
+      "text": ""
     },
     {
-      "title": "¿El básico subió y caja no?",
-      "text": "Se cobra el precio de la semana pasada y el margen se va en esa venta."
+      "title": "Si el proveedor cambia sus precios, ¿puedes actualizar fácilmente el precio de venta para no perder ganancia?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Compro el bulto y vendo la libra: cómo lo llevo?",
-      "a": "Registras la presentación que vendes, con su precio. Cada venta baja esa cantidad."
+      "q": "¿Puedo controlar productos que compro por saco y vendo por libra?",
+      "a": "Registras la libra o la bolsa que cobras, con su precio. La conversión automática del saco a libras se confirma al cargar el producto."
     },
     {
-      "q": "¿Aceite o jabón pueden tener precio de mayoreo?",
-      "a": "Sí. Mostrador y mayorista van en el mismo producto."
+      "q": "¿Puedo registrar productos pesables?",
+      "a": "Puedes cobrar la cantidad que vendes. Una báscula conectada se confirma según el equipo de la abarrotería."
     },
     {
-      "q": "¿Me avisa si el azúcar está baja?",
-      "a": "Sí. Ves lo que hay que reponer antes de que el estante quede vacío."
+      "q": "¿Cómo controlo las compras por volumen?",
+      "a": "Registras la entrada de la compra y la cantidad disponible. Cada venta baja esa existencia."
+    },
+    {
+      "q": "¿Puedo manejar diferentes marcas del mismo producto?",
+      "a": "Sí. Cada marca o presentación va como producto aparte, con su precio y su cantidad."
+    },
+    {
+      "q": "¿Puedo saber cuánto capital tengo en mercancía?",
+      "a": "Sí. Con costo, precio y cantidad, el reporte muestra el valor del inventario y la ganancia de las ventas."
+    },
+    {
+      "q": "¿Puedo detectar productos que se venden poco?",
+      "a": "Sí. El reporte de ventas muestra qué productos se movieron y cuáles casi no."
+    },
+    {
+      "q": "¿Puedo actualizar los costos cuando cambia el proveedor?",
+      "a": "Sí. Actualizas el precio de compra y el de venta en la ficha del producto."
+    },
+    {
+      "q": "¿Puedo manejar ventas al por mayor y al detalle?",
+      "a": "Sí. El mismo producto puede llevar precio de mostrador y precio de mayoreo."
     }
   ],
   "related": [

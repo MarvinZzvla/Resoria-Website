@@ -2,23 +2,23 @@
   "slug": "software-for-cafes-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for cafes in Nicaragua | Resoria",
-    "description": "Cafe software for Nicaragua. We install Easy Restaurant at your counter and on the tables inside."
+    "title": "POS System for Cafes in Nicaragua | Easy Restaurant",
+    "description": "POS system for cafes in Nicaragua, for counter and table service. Easy Restaurant records takeaway coffee and tabs for customers who stay in the cafe."
   },
   "title": "Software for cafes in Nicaragua",
-  "lede": "If your cafe is in Nicaragua, this page is about installing Easy Restaurant at the counter and, when you have tables, keeping those checks separate from takeaway coffee.",
+  "lede": "Equip your cafe in Nicaragua with a POS system for counter and table service. Easy Restaurant records takeaway coffee sales and keeps open tabs for customers dining in, making it easier to manage both types of orders.",
   "pains": [
     {
-      "title": "Is there no cafe video for your city?",
-      "text": "It can still be installed. We do not show a restaurant as if it were your cafe."
+      "title": "When there is a line for breakfast, do you sometimes forget to charge an extra, like cheese or another coffee?",
+      "text": ""
     },
     {
-      "title": "Do you need a fast morning charge?",
-      "text": "The breakfast line will not wait for a paper ticket."
+      "title": "Has it happened that you mix up the order of someone passing by with the order of someone sitting in the café?",
+      "text": ""
     },
     {
-      "title": "Is support far from the shop?",
-      "text": "We coordinate installation and follow-up on WhatsApp across the country."
+      "title": "Do you know which products are running out during the day, or do you notice only when a customer asks for them?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Do you install in any municipality?",
-      "a": "Yes. We coordinate on WhatsApp and leave it charging in the cafe."
+      "q": "Can I set prices in córdobas?",
+      "a": "Yes. Prices are charged in córdobas. Payment in dollars is also possible, with the rate at that moment."
     },
     {
-      "q": "Is it the same system as for restaurants?",
-      "a": "Yes, Easy Restaurant. This page is written for a cafe’s pace."
+      "q": "Can I record full breakfasts and promotions?",
+      "a": "You can load the breakfast as a product with its price. Coupons and discounts are applied when charging."
     },
     {
-      "q": "Can I start with counter only?",
-      "a": "Yes. Tables can be added when you have them."
+      "q": "How do I control products that run out during the morning?",
+      "a": "In the full program, inventory by product drops when the order is confirmed and warns when stock is low. Ingredient-level detail is confirmed at installation."
+    },
+    {
+      "q": "Can I take orders by WhatsApp and enter them later?",
+      "a": "An order that arrives by WhatsApp can be entered in the system by hand, so it stays with the other sales. There is no automatic WhatsApp connection."
+    },
+    {
+      "q": "Can I print a receipt for each customer?",
+      "a": "Yes, with a compatible thermal printer set up during installation."
+    },
+    {
+      "q": "Can I review breakfast sales separately?",
+      "a": "Yes, if breakfasts are in their own category. The category report shows that movement."
+    },
+    {
+      "q": "Do I need internet to charge?",
+      "a": "It depends on the plan. The monthly plan works from devices with internet. The one-time payment is installed on the café’s computer. If charging must continue without internet, that is confirmed before purchase."
+    },
+    {
+      "q": "Can you train my staff at the café?",
+      "a": "Yes. At startup, the staff is shown how to record the order and charge."
+    },
+    {
+      "q": "Can I set prices in córdobas and record breakfast promotions?",
+      "a": "Yes. The menu is loaded with the café’s prices in córdobas. Promotions are left as a price or as a discount when charging."
+    },
+    {
+      "q": "Can I track sales of cold drinks and hot drinks separately?",
+      "a": "Yes. You put them in different categories and review the movement of each one."
     }
   ],
   "related": [

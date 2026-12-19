@@ -2,23 +2,23 @@
   "slug": "sistema-para-bar",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para bar | Resoria",
-    "description": "Sistema para bar. Mesas abiertas, rondas a la barra y cobro al final de la noche."
+    "title": "Sistema POS para bares | Easy Restaurant",
+    "description": "Administra cuentas abiertas y rondas con un sistema POS para bares. Easy Restaurant mantiene la cuenta de cada mesa y envía los pedidos a la barra hasta el cobro."
   },
   "title": "Sistema para bar",
-  "lede": "En un bar la cuenta no se cobra plato por plato: se abre y se le suman rondas hasta que el cliente pide la cuenta. Easy Restaurant deja esa mesa abierta y manda el pedido a la barra.",
+  "lede": "Administra las cuentas abiertas y los pedidos de tu bar con un sistema POS para bares. Easy Restaurant permite mantener la cuenta de una mesa mientras se agregan rondas y enviar los pedidos a la barra, para que el consumo quede registrado hasta que el cliente solicite la cuenta.",
   "pains": [
     {
-      "title": "¿Se quedan tragos fuera de la cuenta?",
-      "text": "Si la ronda no se anota en la mesa, al cobro falta dinero."
+      "title": "Cuando una mesa pide otra ronda, ¿te ha pasado que algún trago no queda anotado y después no aparece en la cuenta?",
+      "text": ""
     },
     {
-      "title": "¿La barra prepara de memoria?",
-      "text": "El salón pide y la barra no tiene la comanda a la vista."
+      "title": "¿A veces el bartender entiende algo distinto porque los pedidos se hacen a gritos desde el salón?",
+      "text": ""
     },
     {
-      "title": "¿Varias mesas siguen abiertas al cierre?",
-      "text": "Sin un listado, no se sabe cuál cuenta quedó sin cobrar."
+      "title": "¿Al cerrar el bar te cuesta revisar qué mesas todavía tienen cuentas pendientes?",
+      "text": ""
     }
   ],
   "proofTitle": "Recorrido de Easy Restaurant",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Puedo dejar la mesa abierta toda la noche?",
-      "a": "Sí. Sumas rondas y cobras cuando el cliente cierra."
+      "q": "¿Puedo llevar una cuenta abierta por mesa?",
+      "a": "Sí. La mesa sigue abierta y se le suman consumos hasta que el cliente pide pagar."
     },
     {
-      "q": "¿La barra ve el pedido del salón?",
-      "a": "Sí. La comanda llega a la pantalla, no se queda en la cabeza del mesero."
+      "q": "¿Cómo registro rondas adicionales de bebidas?",
+      "a": "Cada ronda se agrega a la cuenta de la mesa, y entra en el cobro."
     },
     {
-      "q": "¿El cierre muestra lo que sí entró?",
-      "a": "Sí. Ves las ventas cobradas de esa noche."
+      "q": "¿Puedo manejar bebidas con diferentes tamaños?",
+      "a": "Sí. Cada presentación se registra con su precio."
+    },
+    {
+      "q": "¿Puedo controlar las ventas de cada bartender o mesero?",
+      "a": "Las ventas quedan registradas. Un corte por cada bartender se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo registrar alimentos además de bebidas?",
+      "a": "Sí. El menú puede incluir bebidas, comidas y lo demás que venda el bar."
+    },
+    {
+      "q": "¿Cómo identifico las cuentas que siguen abiertas?",
+      "a": "Las mesas con cuenta abierta siguen en el salón hasta que se cobran."
+    },
+    {
+      "q": "¿Puedo hacer cierres por turno?",
+      "a": "Sí. Abres y cierras caja, y el resumen del día muestra lo cobrado en ese turno."
+    },
+    {
+      "q": "¿Puedo cambiar los precios de las bebidas cuando sea necesario?",
+      "a": "Sí. Actualizas el precio y las siguientes ventas usan el nuevo."
     }
   ],
   "related": [

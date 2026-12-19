@@ -2,39 +2,59 @@
   "slug": "software-for-supermarket",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a supermarket | Resoria",
-    "description": "Supermarket software. More than one register, barcodes, and shared stock."
+    "title": "POS System for Supermarkets | Mi Inventario",
+    "description": "Manage registers and stock with a POS system for supermarkets. Mi Inventario records sales by code, deducts sold items and helps you see which merchandise to restock."
   },
   "title": "Software for a supermarket",
-  "lede": "A supermarket is not a one-counter pulpería. Mi Inventario charges with a barcode, lowers stock, and shows what to restock in the aisle, not only what one register ran out of.",
+  "lede": "Manage checkout and stock with a POS system for supermarkets. Mi Inventario records sales by code, deducts sold products, and helps identify merchandise that needs restocking. A solution for stores with a broad product range and more activity than a single-counter shop.",
   "pains": [
     {
-      "title": "Do two registers sell the same product?",
-      "text": "If each person writes it down separately, stock doubles or vanishes."
+      "title": "If you have several registers, how do you keep inventory updated when all of them sell the same products?",
+      "text": ""
     },
     {
-      "title": "Does the aisle empty before you reorder?",
-      "text": "Without a warning, the gap shows up after the customer has walked past."
+      "title": "Has it happened that a product runs out on the shelf and you do not notice until a customer looks for it?",
+      "text": ""
     },
     {
-      "title": "Do the shelf price and the register disagree?",
-      "text": "The argument happens in the aisle, with the line watching."
+      "title": "Has the shelf price ever not matched the price that shows up when charging at the register?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Can it hold a lot of products?",
-      "a": "Yes. Each one has a code, prices, and a quantity."
+      "q": "Can I use several registers connected to the same inventory?",
+      "a": "The monthly plan allows several devices and syncs in real time. Several registers on the one-time payment are confirmed according to the installation."
     },
     {
-      "q": "Can several people charge?",
-      "a": "Yes. The sale stays in the system and the quantity is shared."
+      "q": "How do I keep two registers from selling stock that is already gone?",
+      "a": "If the registers work on the same inventory, the sale lowers stock at that moment. That is confirmed with the plan you buy."
     },
     {
-      "q": "Is there a wholesale price besides the floor price?",
-      "a": "Yes, on the product that needs it."
+      "q": "Can I handle products with barcodes?",
+      "a": "Yes. You record the code and charge with a compatible scanner."
+    },
+    {
+      "q": "Can I control prices by size?",
+      "a": "Yes. Each size has its code, price, and quantity."
+    },
+    {
+      "q": "Can I handle returns and exchanges?",
+      "a": "A return is recorded to put the product back in inventory. The register procedure is confirmed at installation."
+    },
+    {
+      "q": "Can I see sales by register or cashier?",
+      "a": "Sales are recorded. The breakdown by register or cashier is confirmed at installation."
+    },
+    {
+      "q": "Can I manage promotions and discounts?",
+      "a": "You can change the selling price. A promotion engine by hour or by quantity is confirmed if the supermarket needs it."
+    },
+    {
+      "q": "What equipment do I need for a supermarket register?",
+      "a": "Computer, scanner, thermal printer, and cash drawer are reviewed. The Mi Inventario equipment plan includes those devices."
     }
   ],
   "related": [

@@ -2,23 +2,23 @@
   "slug": "software-for-my-business-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for my business in Nicaragua | Resoria",
-    "description": "Software for your business in Nicaragua. Easy Restaurant or Mi Inventario, with installation in the country."
+    "title": "POS System for Businesses in Nicaragua | Resoria",
+    "description": "Which POS system does your business in Nicaragua need? Easy Restaurant handles tables and orders; Mi Inventario tracks retail sales and stock. Compare both options."
   },
   "title": "Software for my business in Nicaragua",
-  "lede": "If your business is in Nicaragua and you have not chosen a system yet, both paths are here with a focus on local installation: Easy Restaurant for tables, Mi Inventario for products.",
+  "lede": "Which POS system does your business in Nicaragua need? If you serve tables and manage orders, Easy Restaurant is designed for restaurants and bars. If you sell products and need to track stock, Mi Inventario is built for retail businesses. Compare both options and choose based on how you operate.",
   "pains": [
     {
-      "title": "Not sure if you need food service or inventory?",
-      "text": "A table accumulates a check. A shelf deducts a piece."
+      "title": "When you close the business, do you know how much money came in and which products were sold, or do you have to review everything separately?",
+      "text": ""
     },
     {
-      "title": "Do you want someone to install in your city?",
-      "text": "We coordinate on WhatsApp and leave the system charging."
+      "title": "Do you write down business expenses and products taken home so they do not mix with the sales?",
+      "text": ""
     },
     {
-      "title": "Do you want real cases from the country?",
-      "text": "This page has videos of restaurants and of businesses on Mi Inventario."
+      "title": "When a customer asks how much something costs, do you have the prices at hand, or do you have to look them up in a notebook?",
+      "text": ""
     }
   ],
   "proofTitle": "Businesses already using it in Nicaragua",
@@ -86,16 +86,44 @@
   ],
   "faqs": [
     {
-      "q": "Which one if I have a restaurant in Nicaragua?",
-      "a": "Easy Restaurant. Tables, kitchen, and checkout."
+      "q": "Can I keep my sales in córdobas?",
+      "a": "Yes. Both systems charge in córdobas and can also charge in dollars."
     },
     {
-      "q": "What if I sell products?",
-      "a": "Mi Inventario. Price, stock, and the invoice for the sale in the store."
+      "q": "Can I record cash sales and credit sales?",
+      "a": "In Mi Inventario, yes: cash, card, transfer, or credit with the customer’s name. Easy Restaurant charges the table check; customer credit belongs to Mi Inventario."
     },
     {
-      "q": "Can I write before I choose?",
-      "a": "Yes. Tell us what you sell and which city you are in."
+      "q": "Can I print invoices or receipts for my customers?",
+      "a": "Yes, with a compatible printer. It is the receipt for the sale. Nothing is sent to the DGI."
+    },
+    {
+      "q": "Can I control the shop’s daily expenses?",
+      "a": "Easy Restaurant has expense records and cash opening. In Mi Inventario, expenses that are not merchandise purchases are confirmed."
+    },
+    {
+      "q": "Can I review my sales from a computer connected to the local network?",
+      "a": "The one-time payment is installed on the business computer. Seeing sales from another computer on the network is confirmed at installation. The monthly plan works from devices with internet."
+    },
+    {
+      "q": "Can I use it if my internet connection fails?",
+      "a": "The monthly plan needs internet. The one-time payment is installed on site. If charging must continue when the internet drops, that plan is confirmed before purchase."
+    },
+    {
+      "q": "Can I receive training after installation?",
+      "a": "Yes. Charging and the main tasks of the system that fits you are explained."
+    },
+    {
+      "q": "How do I know which version or equipment I need?",
+      "a": "It is reviewed whether you charge tables or products, how many people use the system, and what equipment you already have. With that, Easy Restaurant or Mi Inventario is chosen, and the plan."
+    },
+    {
+      "q": "Can I set up my business to sell in córdobas and record local customers?",
+      "a": "Yes. The catalog is in córdobas. In Mi Inventario, the customer stays on the credit sale."
+    },
+    {
+      "q": "Can I get support if my business is outside Managua?",
+      "a": "Yes. Installation and support are arranged by WhatsApp, whether the business is in Managua or in another department."
     }
   ],
   "related": [

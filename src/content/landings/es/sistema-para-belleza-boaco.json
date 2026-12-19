@@ -2,39 +2,67 @@
   "slug": "sistema-para-belleza-boaco",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para belleza en Boaco | Resoria",
-    "description": "Sistema para belleza en Boaco. El salón cobra el servicio. La tienda de maquillaje del pueblo es otra página."
+    "title": "Sistema POS para salones de belleza en Boaco | Resoria",
+    "description": "Sistema POS para salones de belleza en Boaco: cobro de servicios y productos. Maquillarte Cardova es la tienda de maquillaje local; esta página no es para ese rubro."
   },
   "title": "Sistema para belleza en Boaco",
-  "lede": "En Boaco el salón y la tienda de maquillaje no son el mismo local. Esta página es para el salón. Maquillarte Cardova es la tienda de maquillaje.",
+  "lede": "Si administras un salón de belleza en Boaco, necesitas controlar los cobros de servicios y los productos que vendes. Esta página presenta una solución POS para salones de belleza, no para tiendas de maquillaje: Maquillarte Cardova es el comercio de maquillaje mencionado como referencia local.",
   "pains": [
     {
-      "title": "¿El producto del servicio no se anota?",
-      "text": "Sale del estante y el conteo de la semana no lo explica."
+      "title": "Cuando utilizas productos para atender a una clienta, ¿los descuentas del inventario o a veces se te olvida anotarlos?",
+      "text": ""
     },
     {
-      "title": "¿Buscas el video de Maquillarte?",
-      "text": "Está en la página de tienda de maquillaje, no en la del salón."
+      "title": "¿Todos cobran el mismo precio por un servicio o depende de quién esté atendiendo en ese momento?",
+      "text": ""
     },
     {
-      "title": "¿El precio del kit cambió?",
-      "text": "Caja tiene que cobrar el de hoy, no el de la libreta."
+      "title": "¿A veces compras más productos de los necesarios porque no tienes claro cuánto utilizas durante la semana?",
+      "text": ""
     }
   ],
   "proofTitle": "El salón en Boaco",
   "videos": [],
   "faqs": [
     {
-      "q": "¿El video de Maquillarte es de un salón?",
-      "a": "No. Es una tienda de maquillaje y tiene su propia página."
+      "q": "¿Puedo controlar los productos que se gastan en cada servicio?",
+      "a": "Sí, si registras la salida del tinte o la crema usada. El cobro del servicio no la descuenta solo."
     },
     {
-      "q": "¿Hay un salón filmado en Boaco?",
-      "a": "No. Esta página es para instalar el salón, aparte de la tienda."
+      "q": "¿Puedo tener una lista de precios para todos los estilistas?",
+      "a": "Sí. El precio del servicio queda en el catálogo, y caja cobra ese precio."
     },
     {
-      "q": "¿Sirve si vendo más producto que servicio?",
-      "a": "Sí. Cada producto que cobras baja de existencia."
+      "q": "¿Puedo registrar tratamientos que requieren varios productos?",
+      "a": "Cobras el tratamiento y registras cada producto usado si quieres que baje del inventario."
+    },
+    {
+      "q": "¿Puedo controlar productos que vendo a mis clientas después del servicio?",
+      "a": "Sí. El producto de venta baja de existencia al cobrarlo."
+    },
+    {
+      "q": "¿Puedo saber qué tratamientos dejan más ingresos?",
+      "a": "Sí. El reporte muestra qué servicios se cobraron y por cuánto."
+    },
+    {
+      "q": "¿Puedo registrar compras de productos profesionales?",
+      "a": "Sí. La compra sube la existencia y deja el costo."
+    },
+    {
+      "q": "¿Puedo revisar las ventas de cada semana?",
+      "a": "Sí. El reporte permite revisar el período."
+    },
+    {
+      "q": "¿Puedo instalarlo en una computadora que ya uso para el salón?",
+      "a": "Se revisa ese equipo antes de instalar."
+    },
+    {
+      "q": "¿Puedo configurar el sistema con los servicios que ofrece mi salón en Boaco?",
+      "a": "Sí. Se cargan los tratamientos, precios y productos del salón. En Boaco, Maquillarte Cardova es una tienda de maquillaje, no un salón filmado."
+    },
+    {
+      "q": "¿Puedo registrar las ventas de productos para el cabello además de los servicios de belleza?",
+      "a": "Sí. Productos y servicios se cobran en el mismo sistema y se pueden revisar por separado."
     }
   ],
   "related": [
@@ -45,6 +73,10 @@
     {
       "slug": "sistema-para-belleza",
       "label": "Sistema para belleza"
+    },
+    {
+      "slug": "sistema-para-belleza-nicaragua",
+      "label": "Sistema para belleza en Nicaragua"
     }
   ],
   "alternateSlug": "software-for-beauty-boaco",

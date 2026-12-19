@@ -2,23 +2,23 @@
   "slug": "software-for-pizzerias-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for pizzerias in Nicaragua | Resoria",
-    "description": "Pizzeria software for Nicaragua. Dine-in or to go, size and extras on the ticket."
+    "title": "POS System for Pizzerias in Nicaragua | Easy Restaurant",
+    "description": "POS system for pizzerias in Nicaragua: dine-in, takeaway, sizes and toppings. Easy Restaurant is installed at your location, with continued WhatsApp support."
   },
   "title": "Software for pizzerias in Nicaragua",
-  "lede": "If your pizzeria is in Nicaragua, Easy Restaurant records size, extras, and whether the order is for the table or to go. We install it on site and support continues on WhatsApp.",
+  "lede": "If you run a pizzeria in Nicaragua, organize dine-in and takeaway orders with a POS system for pizzerias. Easy Restaurant records pizza sizes and toppings, is installed at your location, and comes with continued support through WhatsApp.",
   "pains": [
     {
-      "title": "Do dine-in and takeaway cross at peak hour?",
-      "text": "Without a destination mark, the kitchen cooks whatever was shouted loudest."
+      "title": "In the busiest hours, do table orders get mixed with takeaway orders?",
+      "text": ""
     },
     {
-      "title": "Do extras get lost on paper?",
-      "text": "Half-and-half or one extra cheese does not survive a wet ticket."
+      "title": "Has an order ever reached the kitchen with the size or dough type unclear, so they have to ask the customer again?",
+      "text": ""
     },
     {
-      "title": "Do you want installation in your city?",
-      "text": "We coordinate on WhatsApp in any department."
+      "title": "When several orders are pending, is it hard to know which pizza should come out first?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Do you leave it running in my pizzeria?",
-      "a": "Yes. We install and stay with you on WhatsApp."
+      "q": "Can I handle delivery orders and pickup orders?",
+      "a": "The order can be marked for takeaway. A full delivery flow, with a driver, is confirmed at installation. It is not a delivery app."
     },
     {
-      "q": "Can I mark takeaway apart from the table?",
-      "a": "Yes. Each order carries its destination."
+      "q": "Can I record the customer’s address and phone number?",
+      "a": "You can create an order in the customer’s name. Saving address and phone as a delivery record is confirmed if the pizzeria needs it."
     },
     {
-      "q": "Is there a pizzeria video?",
-      "a": "Not yet. That is why this page only shows the system tour, not another trade’s venue."
+      "q": "How do I control orders that leave with drivers?",
+      "a": "The sale is recorded. Tracking which driver left with each order is defined with the restaurant; the system does not assign drivers."
+    },
+    {
+      "q": "Can I set different prices by size and specialty?",
+      "a": "Yes. Each size and each pizza has its price."
+    },
+    {
+      "q": "Can I add two-pizza promotions?",
+      "a": "You can load the promotion as a product with its price, or apply a discount when charging."
+    },
+    {
+      "q": "Can I see how much I sold in deliveries compared with sales in the restaurant?",
+      "a": "Takeaway orders are marked. A separate delivery report is confirmed if that mark is enough for what you need to see."
+    },
+    {
+      "q": "Can the system work on the pizzeria’s local network?",
+      "a": "The one-time payment is installed on the restaurant computer. Several devices on the same network are reviewed at installation. The monthly plan uses internet."
+    },
+    {
+      "q": "Can I get help installing kitchen printers?",
+      "a": "Yes. At installation, printer compatibility is checked. The equipment plan includes thermal printers."
+    },
+    {
+      "q": "Can I record delivery orders for different neighborhoods or towns?",
+      "a": "The sale can be recorded. Organizing orders by neighborhood or town is not a separate module; it is noted on the order if the restaurant needs it."
+    },
+    {
+      "q": "Can I set up family combos and weekend promotions?",
+      "a": "Yes. The combo is loaded with its price, and the price can be changed for the weekend."
     }
   ],
   "related": [

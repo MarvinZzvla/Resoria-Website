@@ -2,23 +2,23 @@
   "slug": "sistema-para-restaurantes-masatepe",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para restaurantes en Masatepe | Resoria",
-    "description": "Sistema para restaurantes en Masatepe. Portico y Flor de Pochote usan Easy Restaurant en mesas, cocina y caja."
+    "title": "Sistema POS para restaurantes en Masatepe | Easy Restaurant",
+    "description": "Sistema POS para restaurantes en Masatepe. Portico y Flor de Pochote usan Easy Restaurant para enviar comandas a cocina y cobrar las mesas del salón."
   },
   "title": "Sistema para restaurantes en Masatepe",
-  "lede": "Masatepe se llena de mesas el fin de semana. Portico y Flor de Pochote ya pasan la comanda a cocina con Easy Restaurant, en vez de gritar el pedido desde el salón.",
+  "lede": "Gestiona las mesas y comandas de tu restaurante en Masatepe con un sistema POS para restaurantes. Portico y Flor de Pochote utilizan Easy Restaurant para enviar los pedidos a cocina desde el salón y mantener la orden registrada durante el servicio, incluso en los días de mayor movimiento.",
   "pains": [
     {
-      "title": "¿El sábado se juntan las mesas?",
-      "text": "Dos órdenes al mismo tiempo no llegan igual si van en papel."
+      "title": "¿Los sábados se llena el restaurante y empiezan a atrasarse los pedidos porque las órdenes en papel se confunden?",
+      "text": ""
     },
     {
-      "title": "¿La cuenta de un grupo se hace larga?",
-      "text": "Sumar platos a mano deja al cliente parado en la puerta."
+      "title": "Cuando un grupo quiere pagar por separado, ¿el mesero tiene que ponerse a sacar cuentas mientras los clientes esperan?",
+      "text": ""
     },
     {
-      "title": "¿Quieres verlo en un salón de Masatepe?",
-      "text": "Portico y Flor de Pochote están en los videos de esta página."
+      "title": "¿A veces cocina prepara primero el pedido que le gritaron más fuerte y deja esperando a otros clientes que llegaron antes?",
+      "text": ""
     }
   ],
   "proofTitle": "Dos restaurantes en Masatepe",
@@ -38,16 +38,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Qué restaurantes de Masatepe lo usan?",
-      "a": "Portico y Flor de Pochote."
+      "q": "¿Puedo organizar los pedidos cuando el restaurante se llena los fines de semana?",
+      "a": "Sí. Cada orden queda con su mesa, así se reduce la confusión cuando el salón está lleno."
     },
     {
-      "q": "¿Esos videos son del pueblo?",
-      "a": "Sí. Los dos son de locales en Masatepe."
+      "q": "¿Puedo ver qué mesas todavía no han pagado?",
+      "a": "Sí. Las mesas con cuenta abierta siguen visibles hasta que se cobran."
     },
     {
-      "q": "¿Sirve si mi salón es más chico que esos?",
-      "a": "Sí. Cargas tus mesas y tus platos. El flujo es el mismo."
+      "q": "¿Cómo se registran los cambios que pide un cliente?",
+      "a": "Se anota el cambio en el pedido y cocina ve la indicación."
+    },
+    {
+      "q": "¿Puedo manejar un menú que cambia por temporada?",
+      "a": "Sí. Actualizas platos y precios en el sistema. No hace falta reinstalar."
+    },
+    {
+      "q": "¿Puedo separar las ventas de comida y bebidas?",
+      "a": "Sí. El menú se organiza por categorías y el reporte por categoría ayuda a ver qué se vendió de cada tipo."
+    },
+    {
+      "q": "¿El sistema ayuda a evitar pedidos duplicados?",
+      "a": "Cada pedido queda asociado a la mesa. Antes de cobrar se revisa lo que esa mesa consumió."
+    },
+    {
+      "q": "¿Puedo saber qué productos debo preparar o comprar con más frecuencia?",
+      "a": "Los reportes muestran qué platos se venden más. Eso sirve de referencia para comprar, no reemplaza el conteo de cocina."
+    },
+    {
+      "q": "¿Se puede capacitar a los meseros antes de comenzar a usarlo?",
+      "a": "Sí. En la instalación se explica cómo tomar el pedido, ver la cuenta y cobrar."
+    },
+    {
+      "q": "¿Puedo configurar el menú con los platos típicos y precios que maneja mi restaurante en Masatepe?",
+      "a": "Sí. Se cargan los platos, bebidas y precios de tu restaurante en Masatepe. No se usa un menú predeterminado."
+    },
+    {
+      "q": "¿Puedo organizar pedidos para clientes que vienen de visita los fines de semana?",
+      "a": "Sí. Cada mesa o pedido para llevar queda registrado, y las cuentas abiertas se pueden revisar cuando hay más movimiento."
     }
   ],
   "related": [

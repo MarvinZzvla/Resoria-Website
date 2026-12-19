@@ -2,39 +2,59 @@
   "slug": "sistema-para-belleza",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para belleza | Resoria",
-    "description": "Sistema para belleza. Cobras el servicio y descuentas el producto que salió del estante."
+    "title": "Sistema POS para salones de belleza | Resoria",
+    "description": "Registra servicios y productos con un sistema POS para salones de belleza. Mi Inventario descuenta tintes, cremas o kits al cobrar, sin depender de una libreta."
   },
   "title": "Sistema para belleza",
-  "lede": "Un local de belleza cobra el servicio y, si vende producto, baja esa existencia. El tinte, la crema o el kit no se quedan en la libreta.",
+  "lede": "Un sistema POS para salones de belleza te ayuda a registrar tanto los servicios como los productos vendidos en el local. Con Mi Inventario, cuando cobras un tinte, una crema o un kit, la salida se refleja en las existencias y no depende de anotaciones en una libreta.",
   "pains": [
     {
-      "title": "¿El servicio se cobra y el producto se olvida?",
-      "text": "El estante baja y la caja no lo muestra."
+      "title": "Cuando haces un servicio, ¿registras los tintes, cremas y otros productos que utilizas para mantener actualizado el inventario?",
+      "text": ""
     },
     {
-      "title": "¿Hay productos parecidos a distinto precio?",
-      "text": "Se cobra el frasco equivocado."
+      "title": "¿Te ha pasado que hay dos productos parecidos con precios diferentes y se termina cobrando el que no corresponde?",
+      "text": ""
     },
     {
-      "title": "¿Buscas la tienda de maquillaje de Boaco?",
-      "text": "Esa es Maquillarte Cardova, y tiene su propia página. El salón no es lo mismo."
+      "title": "Cuando actualizas el precio de un tratamiento, ¿te aseguras de que también quede cambiado en caja?",
+      "text": ""
     }
   ],
   "proofTitle": "El salón, aparte de la tienda",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Puedo cobrar servicio y producto?",
+      "q": "¿Puedo registrar servicios como tinte, corte, uñas y keratina?",
+      "a": "Sí. Cada servicio lleva su precio y se cobra en caja."
+    },
+    {
+      "q": "¿Puedo controlar los productos que se utilizan en cada tratamiento?",
+      "a": "Puedes registrar la salida del tinte o la crema. No se descuenta solo al cobrar el servicio."
+    },
+    {
+      "q": "¿Puedo vender productos para el cuidado del cabello?",
       "a": "Sí. El producto vendido baja de existencia."
     },
     {
-      "q": "¿Hay un salón filmado?",
-      "a": "No. Maquillarte Cardova, en Boaco, es una tienda de maquillaje."
+      "q": "¿Puedo diferenciar el ingreso por servicios y por venta de productos?",
+      "a": "Sí. Servicios y productos se cobran por separado y el reporte muestra las ventas."
     },
     {
-      "q": "¿Llevo vencimiento en tintes o cremas?",
-      "a": "Sí. Lote y fecha van en el producto que lo necesite."
+      "q": "¿Puedo registrar qué estilista atendió a cada cliente?",
+      "a": "El servicio puede llevar comisión. Dejar el nombre de la estilista en cada cobro se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo manejar precios distintos según el largo del cabello?",
+      "a": "Sí. Cada tarifa se registra como un servicio distinto, con su precio."
+    },
+    {
+      "q": "¿Puedo revisar cuáles tratamientos se solicitan más?",
+      "a": "Sí. El reporte de ventas muestra qué servicios se cobraron más."
+    },
+    {
+      "q": "¿Puedo actualizar el catálogo cuando agrego un nuevo tratamiento?",
+      "a": "Sí. Agregas el servicio y su precio sin reinstalar."
     }
   ],
   "related": [

@@ -2,23 +2,23 @@
   "slug": "software-for-clothing-store",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a clothing store | Resoria",
-    "description": "Clothing-store software. Size, price, and quantity per piece when you charge."
+    "title": "POS System for Clothing Stores | Mi Inventario",
+    "description": "Track garments and sales with a POS system for clothing stores. Mi Inventario deducts each piece at checkout. Cardova Kids in Boaco already uses the system."
   },
   "title": "Software for a clothing store",
-  "lede": "A clothing store should not count garments on Sunday. Mi Inventario lowers the piece you sold and keeps the price. Cardova Kids, in Boaco, already does this.",
+  "lede": "Track clothing items and sales with a POS system for clothing stores. Mi Inventario records products and deducts each piece when it is sold, helping stock levels reflect store activity. Cardova Kids in Boaco already uses Mi Inventario.",
   "pains": [
     {
-      "title": "Did the size sell and still live in your head?",
-      "text": "Without a record, you offer a size that already left."
+      "title": "Has it happened that a customer asks for a size and it turns out it was already sold, even though it still shows as available?",
+      "text": ""
     },
     {
-      "title": "Do season price and the old price coexist?",
-      "text": "The marked-down piece gets charged at the previous price."
+      "title": "When you put clothing on sale, do the prices update at the register so there is no confusion when charging?",
+      "text": ""
     },
     {
-      "title": "Do you want a clothing store, not a distributor?",
-      "text": "Cardova Kids is the clothing case. Boaco has its own page."
+      "title": "If a customer exchanges a garment for another size, do you update the stock so inventory does not get mixed up?",
+      "text": ""
     }
   ],
   "proofTitle": "A clothing store in Boaco",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "Does each piece drop when it sells?",
-      "a": "Yes. That item’s quantity is deducted at the register."
+      "q": "Can I keep inventory by size and color?",
+      "a": "Yes. Each size and color is recorded as a separate product, with its quantity. There is no automatic size matrix."
     },
     {
-      "q": "Is there a clothing store?",
-      "a": "Yes. Cardova Kids, in Boaco."
+      "q": "How do I record a size exchange?",
+      "a": "The garment that comes back is added again, and the new size drops when it is handed over."
     },
     {
-      "q": "Can I change seasonal prices?",
-      "a": "Yes. Update the price and the register charges the new one."
+      "q": "Can I handle seasonal discounts?",
+      "a": "Yes. You change the price of the garments that go on discount."
+    },
+    {
+      "q": "Can I search for a garment by code?",
+      "a": "Yes. You search by code or name, and you can use a compatible scanner."
+    },
+    {
+      "q": "Can I see which styles sell the most?",
+      "a": "Yes. The sales report shows the products with the most movement."
+    },
+    {
+      "q": "Can I record purchases by supplier?",
+      "a": "Yes. You record the purchase and stock rises."
+    },
+    {
+      "q": "Can I handle clothing from different brands?",
+      "a": "Yes. The brand can go in the name or the category."
+    },
+    {
+      "q": "Can I print sales receipts?",
+      "a": "Yes, with a compatible printer."
     }
   ],
   "related": [

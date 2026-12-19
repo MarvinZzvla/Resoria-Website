@@ -2,39 +2,67 @@
   "slug": "software-for-warehouses-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for warehouses in Nicaragua | Resoria",
-    "description": "Warehouse software for Nicaragua. Receipts, issues, and real quantity in your warehouse."
+    "title": "Inventory System for Warehouses in Nicaragua | Resoria",
+    "description": "Inventory system for warehouses in Nicaragua. Mi Inventario records incoming and outgoing goods, keeps stock updated, and installation is arranged through WhatsApp."
   },
   "title": "Software for warehouses in Nicaragua",
-  "lede": "If you run a warehouse in Nicaragua, Mi Inventario records what comes in and what leaves so the count does not restart from zero every month. Installation is arranged on WhatsApp.",
+  "lede": "If you manage a warehouse in Nicaragua, use inventory software to record incoming and outgoing goods. Mi Inventario helps keep stock information updated and product movements organized. Installation is arranged through WhatsApp.",
   "pains": [
     {
-      "title": "Does the truck arrive and never get fully recorded?",
-      "text": "Cases are missing and the notebook says the order arrived complete."
+      "title": "Do you sometimes receive a box as a unit when it actually came by the dozen, and that throws off the stock?",
+      "text": ""
     },
     {
-      "title": "Do counter and warehouse disagree?",
-      "text": "The issue has to lower the same number on both sides."
+      "title": "When goods are taken out of the warehouse to go somewhere else, is it recorded where they went?",
+      "text": ""
     },
     {
-      "title": "Is your warehouse outside Managua?",
-      "text": "It can still be installed. Support does not depend on the capital."
+      "title": "Is it hard to find some products because you do not always remember where in the warehouse they were stored?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Can I record an incoming order?",
-      "a": "Yes. You add what arrived with product and quantity."
+      "q": "Can I receive goods by the dozen and ship them by the unit?",
+      "a": "You can record the unit you track. Automatic conversion from dozen to unit is confirmed when the product is loaded."
     },
     {
-      "q": "Do you install in my warehouse?",
-      "a": "Yes. We coordinate on WhatsApp."
+      "q": "How do I control transfers between warehouses?",
+      "a": "The product page covers several locations. A transfer between two warehouses is confirmed according to the installation."
     },
     {
-      "q": "Is there a warehouse video?",
-      "a": "Not yet. We do not show another trade as if it were a warehouse."
+      "q": "Can I record differences between the invoice and what the supplier delivered?",
+      "a": "Yes. You record the quantity that actually arrived, not only what the paper said."
+    },
+    {
+      "q": "Can I see which products have been stored for a long time?",
+      "a": "You review stock and sales. If the product has an expiration date, you also see that date."
+    },
+    {
+      "q": "Can I separate available goods from reserved goods?",
+      "a": "Available stock is a single figure. Setting aside reserved goods is confirmed if the warehouse needs it."
+    },
+    {
+      "q": "Can I prepare a list of products for dispatch?",
+      "a": "Yes. You check products and quantities before taking the goods out."
+    },
+    {
+      "q": "Can I control returns that come back to the warehouse?",
+      "a": "Yes. If the product comes back in good condition, you add it to stock again."
+    },
+    {
+      "q": "Can I work with one computer in the warehouse and another in the office?",
+      "a": "The monthly plan allows several devices with internet. On the one-time payment, two computers are confirmed at installation."
+    },
+    {
+      "q": "Can I control goods I receive from local suppliers and importers?",
+      "a": "Yes. You record the entry and the supplier, whether they are in Nicaragua or abroad."
+    },
+    {
+      "q": "Can I prepare dispatches to branches or customers in other departments?",
+      "a": "You can record the exit and the customer. Tracking the shipment to another department stays with the business’s dispatch."
     }
   ],
   "related": [

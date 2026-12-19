@@ -2,23 +2,23 @@
   "slug": "sistema-para-restaurantes-juigalpa",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para restaurantes en Juigalpa | Resoria",
-    "description": "Sistema para restaurantes en Juigalpa. Paris Rica Tentación usa Easy Restaurant para la cuenta del salón."
+    "title": "Sistema POS para restaurantes en Juigalpa | Easy Restaurant",
+    "description": "Sistema POS para restaurantes en Juigalpa. Paris Rica Tentación usa Easy Restaurant para registrar las órdenes del salón y cobrar lo que el cliente pidió."
   },
   "title": "Sistema para restaurantes en Juigalpa",
-  "lede": "Juigalpa no tiene que esperar un sistema armado solo para Managua. Paris Rica Tentación ya cobra su salón con Easy Restaurant: la mesa queda registrada y la caja no reescribe la orden.",
+  "lede": "Los restaurantes de Juigalpa pueden gestionar mesas, pedidos y cobros con un sistema POS para restaurantes. Paris Rica Tentación utiliza Easy Restaurant para registrar las órdenes del salón y cobrar desde caja lo que el cliente pidió. Conoce este caso de uso local.",
   "pains": [
     {
-      "title": "¿El soporte queda lejos?",
-      "text": "Coordinamos la instalación y el seguimiento por WhatsApp, estés en Chontales."
+      "title": "¿Te toca anotar el mismo pedido en dos lugares, uno para cocina y otro para caja?",
+      "text": ""
     },
     {
-      "title": "¿La cuenta se arma dos veces?",
-      "text": "Si cocina y caja no ven la misma orden, se cobra de menos o de más."
+      "title": "Cuando el restaurante está lleno, ¿se te ha perdido alguna orden entre tantos papeles y mesas?",
+      "text": ""
     },
     {
-      "title": "¿Hay un restaurante de Juigalpa para verlo?",
-      "text": "Paris Rica Tentación está en el video de esta página."
+      "title": "¿Al cerrar el negocio te cuesta saber qué platos se vendieron más porque toda la información quedó anotada por separado?",
+      "text": ""
     }
   ],
   "proofTitle": "Un restaurante en Juigalpa",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Qué restaurante de Juigalpa lo usa?",
-      "a": "Paris Rica Tentación."
+      "q": "¿Puedo manejar diferentes áreas, como salón y terraza?",
+      "a": "Sí. Las mesas se cargan según el local. Easy Restaurant está pensado para trabajar con varias zonas."
     },
     {
-      "q": "¿Viajan a dejarlo instalado?",
-      "a": "Sí. Se coordina la visita y después el soporte sigue por WhatsApp."
+      "q": "¿Qué hago si una mesa agrega más productos después de pedir la cuenta?",
+      "a": "Mientras la cuenta sigue abierta, se pueden agregar consumos antes de cobrar."
     },
     {
-      "q": "¿Sirve para un menú de la zona?",
-      "a": "Sí. Tú cargas los platos y los precios. El sistema no trae un menú fijo."
+      "q": "¿Puedo revisar las anulaciones o correcciones de ventas?",
+      "a": "Las correcciones quedan en el flujo del pedido. Qué usuario puede anular se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo registrar combos o promociones?",
+      "a": "Puedes cargar el combo como producto con su precio. También hay cupones y descuentos al cobrar. La forma exacta se revisa con el menú del local."
+    },
+    {
+      "q": "¿El sistema me ayuda a cerrar caja?",
+      "a": "Sí. El cierre muestra lo cobrado en el turno, separado en córdobas y dólares si hubo pagos en dólares."
+    },
+    {
+      "q": "¿Puedo imprimir las órdenes en un área distinta de caja?",
+      "a": "Cocina ve el pedido en pantalla. Si además quieres imprimir en cocina, se revisan las impresoras y la red al instalar."
+    },
+    {
+      "q": "¿Puedo consultar las ventas sin revisar cada factura?",
+      "a": "Sí. Los reportes resumen las ventas del período."
+    },
+    {
+      "q": "¿Qué pasa cuando cambia el menú?",
+      "a": "Actualizas platos y precios. El personal cobra con el menú vigente."
+    },
+    {
+      "q": "¿Puedo configurar el menú según los platos y bebidas que se ofrecen en Juigalpa?",
+      "a": "Sí. Se cargan los platos, bebidas y precios de tu restaurante. Paris Rica Tentación, en Juigalpa, ya trabaja así."
+    },
+    {
+      "q": "¿Puedo controlar pedidos de grupos que llegan por actividades o reuniones?",
+      "a": "Sí. El consumo queda en la mesa o en las mesas juntadas, y la cuenta se revisa antes de cobrar."
     }
   ],
   "related": [

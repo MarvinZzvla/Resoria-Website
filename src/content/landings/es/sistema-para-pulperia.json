@@ -2,39 +2,59 @@
   "slug": "sistema-para-pulperia",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para pulpería | Resoria",
-    "description": "Sistema para pulpería. La venta del mostrador baja el producto y deja el cierre del día."
+    "title": "Sistema POS para pulperías | Mi Inventario",
+    "description": "Controla ventas rápidas con un sistema POS para pulperías. Mi Inventario registra golosinas, lácteos y productos diarios, y descuenta del stock cada artículo vendido."
   },
   "title": "Sistema para pulpería",
-  "lede": "La pulpería cobra rápido y de todo un poco: golosina, lácteo, recarga de lo que se acabó en la tarde. Mi Inventario descuenta esa venta para que el cuaderno no sea el inventario.",
+  "lede": "Controla las ventas rápidas de tu pulpería con un sistema POS para pulperías. Mi Inventario registra golosinas, lácteos y productos de consumo diario, y descuenta del stock cada artículo vendido. Así puedes consultar las existencias sin depender de la memoria o de un cuaderno.",
   "pains": [
     {
-      "title": "¿El fiado y el contado se revuelven?",
-      "text": "La venta de contado tiene que quedar registrada aunque el fiado siga en otra nota."
+      "title": "¿Todavía llevas en un cuaderno lo que tus clientes te piden fiado?",
+      "text": "¿Te cuesta recordar cuánto debe cada uno?"
     },
     {
-      "title": "¿El producto de la tarde ya no está?",
-      "text": "Te enteras cuando el cliente lo pide, no cuando todavía da tiempo de reponer."
+      "title": "¿Te ha pasado que un cliente llega a comprar azúcar u otro producto y justo se te acaba?",
+      "text": ""
     },
     {
-      "title": "¿Caja cobra un precio que ya subió?",
-      "text": "El básico cambia y el mostrador sigue con el número viejo."
+      "title": "Cuando el proveedor sube los precios, ¿actualizas también los precios de venta o a veces sigues cobrando lo mismo sin darte cuenta?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Sirve para una pulpería de barrio?",
-      "a": "Sí. No hace falta un pasillo de supermercado."
+      "q": "¿Puedo llevar el fiado de cada cliente por separado?",
+      "a": "Sí. La venta a crédito queda con el nombre del cliente y la fecha de pago."
     },
     {
-      "q": "¿Puedo marcar algo que se vence, como lácteos?",
-      "a": "Sí. Lote y fecha van en el producto que lo necesita."
+      "q": "¿Puedo abonar una parte de una deuda?",
+      "a": "El fiado queda registrado con el cliente. El abono parcial y el saldo que va bajando se confirman al instalar, porque no es lo mismo que cobrar la venta completa."
     },
     {
-      "q": "¿El cierre me dice qué salió hoy?",
-      "a": "Sí. Cada venta queda en caja y la existencia baja."
+      "q": "¿Puedo vender productos por unidad aunque los compre por paquete?",
+      "a": "Registras la presentación que vendes, con su precio y su cantidad. La conversión automática de paquete a unidad se confirma al cargar los productos."
+    },
+    {
+      "q": "¿Puedo usar un lector de código de barras?",
+      "a": "Sí, si el lector es compatible. El plan con equipos de Mi Inventario incluye lector."
+    },
+    {
+      "q": "¿Cómo identifico los productos que necesito comprar?",
+      "a": "La existencia baja con cada venta y ves lo que está bajo o por acabarse."
+    },
+    {
+      "q": "¿Puedo registrar gastos pequeños del negocio?",
+      "a": "Mi Inventario registra ventas, compras y existencias. Un libro de gastos aparte se confirma al instalar si la pulpería lo necesita."
+    },
+    {
+      "q": "¿Puedo cambiar el precio de un producto cuando sube el costo?",
+      "a": "Sí. Actualizas el precio de venta y las siguientes ventas usan el nuevo."
+    },
+    {
+      "q": "¿Puedo consultar cuánto me debe cada cliente?",
+      "a": "Las ventas a crédito quedan con el nombre del cliente. El saldo acumulado de todos sus fiados se confirma al instalar."
     }
   ],
   "related": [

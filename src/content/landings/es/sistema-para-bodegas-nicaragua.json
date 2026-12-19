@@ -2,39 +2,67 @@
   "slug": "sistema-para-bodegas-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para bodegas en Nicaragua | Resoria",
-    "description": "Sistema para bodegas en Nicaragua. Entradas, salidas y existencia real en tu bodega."
+    "title": "Sistema de inventario para bodegas en Nicaragua | Resoria",
+    "description": "Sistema de inventario para bodegas en Nicaragua. Mi Inventario registra la mercancía que entra y sale, mantiene el stock actualizado y la instalación se coordina por WhatsApp."
   },
   "title": "Sistema para bodegas en Nicaragua",
-  "lede": "Si manejas bodega en Nicaragua, Mi Inventario registra lo que entra y lo que sale para que el conteo no empiece de cero cada mes. La instalación se coordina por WhatsApp.",
+  "lede": "Si administras una bodega en Nicaragua, utiliza un sistema de inventario para registrar la mercancía que entra y sale. Mi Inventario ayuda a mantener actualizado el stock y a organizar los movimientos de productos. La instalación se coordina por WhatsApp.",
   "pains": [
     {
-      "title": "¿El camión llega y no se anota completo?",
-      "text": "Faltan cajas y el cuaderno dice que el pedido llegó entero."
+      "title": "¿A veces recibes una caja por unidad cuando en realidad venía por docena y eso te altera las existencias?",
+      "text": ""
     },
     {
-      "title": "¿Mostrador y bodega no coinciden?",
-      "text": "La salida tiene que bajar el mismo número en ambos lados."
+      "title": "Cuando sacan mercancía de bodega para llevarla a otro lugar, ¿queda registrado a dónde fue?",
+      "text": ""
     },
     {
-      "title": "¿Tu bodega está fuera de Managua?",
-      "text": "Igual se instala. El acompañamiento no depende de la capital."
+      "title": "¿Te cuesta encontrar algunos productos porque no siempre recuerdas en qué parte de la bodega quedaron guardados?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Registro la entrada del pedido?",
-      "a": "Sí. Sumas lo que llegó con producto y cantidad."
+      "q": "¿Puedo recibir mercancía por docena y despacharla por unidad?",
+      "a": "Puedes registrar la unidad que controlas. La conversión automática de docena a unidad se confirma al cargar el producto."
     },
     {
-      "q": "¿Lo instalan en mi bodega?",
-      "a": "Sí. Coordinamos por WhatsApp."
+      "q": "¿Cómo controlo los traslados entre bodegas?",
+      "a": "La ficha del producto contempla varios puntos. El traslado entre dos bodegas se confirma según la instalación."
     },
     {
-      "q": "¿Hay video de bodega?",
-      "a": "Todavía no. No mostramos un local de otro rubro como si fuera bodega."
+      "q": "¿Puedo registrar diferencias entre la factura y lo que entregó el proveedor?",
+      "a": "Sí. Registras la cantidad que realmente llegó, no solo la que decía el papel."
+    },
+    {
+      "q": "¿Puedo saber qué productos llevan mucho tiempo almacenados?",
+      "a": "Revisas existencias y ventas. Si el producto tiene vencimiento, también ves esa fecha."
+    },
+    {
+      "q": "¿Puedo separar mercancía disponible de mercancía reservada?",
+      "a": "La existencia disponible es una sola. Apartar mercancía reservada se confirma si la bodega lo necesita."
+    },
+    {
+      "q": "¿Puedo preparar un listado de productos para despacho?",
+      "a": "Sí. Consultas productos y cantidades antes de sacar la mercancía."
+    },
+    {
+      "q": "¿Puedo controlar devoluciones que regresan a bodega?",
+      "a": "Sí. Si el producto vuelve en buen estado, subes otra vez la existencia."
+    },
+    {
+      "q": "¿Puedo trabajar con una computadora en bodega y otra en oficina?",
+      "a": "El pago mensual permite varios dispositivos con internet. En el pago único, dos equipos se confirman al instalar."
+    },
+    {
+      "q": "¿Puedo controlar mercancía que recibo de proveedores nacionales e importadores?",
+      "a": "Sí. Registras la entrada y el proveedor, venga de Nicaragua o de fuera."
+    },
+    {
+      "q": "¿Puedo preparar despachos hacia sucursales o clientes de otros departamentos?",
+      "a": "Puedes registrar la salida y el cliente. El seguimiento del envío a otro departamento se lleva con el despacho del negocio."
     }
   ],
   "related": [

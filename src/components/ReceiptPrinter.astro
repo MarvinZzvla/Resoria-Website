@@ -1,0 +1,266 @@
+---
+import type { LandingPage } from '../types/landing';
+import { publicAsset } from '../lib/assets';
+import { getReceiptProfile } from '../lib/receipt-profiles';
+
+interface Props {
+  locale: 'es' | 'en';
+  landing?: LandingPage;
+  productId?: LandingPage['productId'];
+}
+
+const { landing, locale, productId } = Astro.props;
+const profile = getReceiptProfile(
+  landing ?? {
+    slug: productId === 'easy-restaurant' ? 'easy-restaurant' : 'mi-inventario',
+    productId: productId ?? 'mi-inventario',
+  },
+  locale,
+);
+const logoSrc = publicAsset('/recibos/logo-ticket.jpg');
+const configJson = JSON.stringify(profile).replaceAll('<', '\\u003c');
+---
+
+<section class="mt-14" aria-labelledby="receipt-title" data-receipt-printer>
+  <script type="application/json" data-receipt-config set:html={configJson} />
+  <h2 id="receipt-title" class="text-2xl font-bold text-white">{profile.copy.heading}</h2>
+  <p class="mt-3 max-w-3xl leading-relaxed text-resoria-muted">
+    {profile.copy.intro}
+  </p>
+
+  <div class="receipt-stage mt-8">
+    <div class="printer" aria-hidden="true">
+      <div class="printer-roll"></div>
+      <div class="printer-body">
+        <div class="printer-brand">{profile.brand}</div>
+        <div class="printer-slot"></div>
+        <div class="printer-led"></div>
+      </div>
+    </div>
+
+    <div class="receipt-feed" data-receipt-feed>
+      <article class="receipt-paper" data-receipt-paper>
+        <img
+          src={logoSrc}
+          alt={profile.copy.logoAlt}
+          width="180"
+          height="180"
+          class="receipt-logo"
+        />
+        <p class="receipt-shop">{profile.shopName}</p>
+        <p class="receipt-shop-sub">RUC: J0310000888262</p>
+        <p class="receipt-shop-sub"><span class="receipt-emoji" aria-hidden="true">📞</span> 8262 2565</p>
+        <p class="receipt-shop-sub"><span class="receipt-emoji" aria-hidden="true">📍</span> {profile.address}</p>
+        <p class="receipt-shop-sub">{profile.city}</p>
+        <div data-receipt-body></div>
+      </article>
+    </div>
+
+    <div class="mt-6 flex flex-col items-center gap-3">
+      <button
+        type="button"
+        data-print-receipt
+        class="inline-flex items-center justify-center rounded-full bg-resoria-orange px-6 py-3 text-sm font-bold text-white transition hover:brightness-110 disabled:cursor-wait disabled:opacity-70"
+      >
+        {profile.copy.print}
+      </button>
+      <p class="text-sm text-resoria-dim" data-receipt-status aria-live="polite">
+        {profile.copy.idle}
+      </p>
+    </div>
+  </div>
+</section>
+
+<script>
+  import '../scripts/receipt-printer.ts';
+</script>
+
+<style>
+  .receipt-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .printer {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 23rem);
+    scroll-margin-top: 8rem;
+  }
+
+  .printer-roll {
+    height: 1.1rem;
+    margin: 0 1.4rem;
+    border-radius: 999px 999px 0 0;
+    background: linear-gradient(#d7d2c8, #b9b3a8);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.45);
+  }
+
+  .printer-body {
+    position: relative;
+    border-radius: 1.1rem;
+    padding: 1rem 1.1rem 1.15rem;
+    background: linear-gradient(180deg, #3a3d46, #23252c);
+    box-shadow:
+      0 16px 30px rgb(0 0 0 / 0.35),
+      inset 0 1px 0 rgb(255 255 255 / 0.12);
+  }
+
+  .printer-brand {
+    margin-bottom: 0.7rem;
+    text-align: center;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #f3f4f6;
+  }
+
+  .printer-slot {
+    height: 0.55rem;
+    border-radius: 999px;
+    background: #0b0c10;
+    box-shadow: inset 0 2px 4px rgb(0 0 0 / 0.7);
+  }
+
+  .printer-led {
+    position: absolute;
+    right: 1rem;
+    top: 1rem;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 999px;
+    background: #4b5563;
+  }
+
+  [data-receipt-printer].is-printing .printer-led {
+    background: #f97316;
+    box-shadow: 0 0 10px #f97316;
+    animation: printer-blink 0.45s steps(2, end) infinite;
+  }
+
+  [data-receipt-printer].is-printed .printer-led {
+    background: #34d399;
+    box-shadow: 0 0 8px #34d399;
+  }
+
+  .receipt-feed {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 21rem);
+    height: 0;
+    overflow: hidden;
+    margin-top: -0.35rem;
+  }
+
+  .receipt-paper {
+    padding: 1.1rem 0.95rem 1.3rem;
+    background:
+      linear-gradient(90deg, rgb(0 0 0 / 0.04), transparent 8%, transparent 92%, rgb(0 0 0 / 0.05)),
+      #f7f4ec;
+    color: #1f1f1f;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 0 14px 24px rgb(0 0 0 / 0.28);
+    transform: translateY(-12px);
+  }
+
+  .receipt-logo {
+    width: 7.6rem;
+    height: 7.6rem;
+    margin: 0 auto 0.35rem;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+  }
+
+  .receipt-shop,
+  .receipt-shop-sub,
+  .receipt-thanks,
+  :global(.receipt-thanks) {
+    text-align: center;
+  }
+
+  .receipt-shop {
+    font-size: 0.92rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+
+  .receipt-shop-sub,
+  :global(.receipt-meta),
+  :global(.receipt-order) {
+    font-size: 0.78rem;
+    line-height: 1.35;
+  }
+
+  .receipt-emoji {
+    filter: grayscale(1);
+    font-style: normal;
+  }
+
+  :global(.receipt-order) {
+    margin-top: 0.45rem;
+    font-weight: 700;
+  }
+
+  :global(.receipt-dash) {
+    margin: 0.45rem 0;
+    border: 0;
+    border-top: 1px dashed #444;
+  }
+
+  :global(.receipt-dash-strong) {
+    border-top-style: solid;
+    border-top-width: 2px;
+  }
+
+  :global(.receipt-row) {
+    display: grid;
+    grid-template-columns: 1.35fr 0.95fr 0.38fr 0.95fr;
+    gap: 0.25rem;
+    font-size: 0.72rem;
+    line-height: 1.35;
+  }
+
+  :global(.receipt-head) {
+    font-weight: 700;
+  }
+
+  :global(.receipt-item) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  :global(.receipt-sum),
+  :global(.receipt-total) {
+    text-align: right;
+    font-size: 0.78rem;
+  }
+
+  :global(.receipt-total) {
+    margin-top: 0.15rem;
+    font-weight: 700;
+  }
+
+  :global(.receipt-thanks) {
+    margin-top: 0.9rem;
+    font-size: 0.8rem;
+  }
+
+  :global(.receipt-thanks + .receipt-thanks) {
+    margin-top: 0.15rem;
+  }
+
+  @keyframes printer-blink {
+    50% {
+      opacity: 0.25;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    [data-receipt-printer].is-printing .printer-led {
+      animation: none;
+    }
+  }
+</style>

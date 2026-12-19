@@ -2,23 +2,23 @@
   "slug": "sistema-para-restaurante",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para restaurante | Resoria",
-    "description": "Sistema para restaurante: mesas, comanda a cocina y caja del turno. Easy Restaurant en tu salón."
+    "title": "Sistema POS para restaurantes | Easy Restaurant",
+    "description": "Gestiona mesas, comandas a cocina y cobros con Easy Restaurant, un sistema POS para restaurantes que organiza los pedidos y facilita el cierre de cada turno."
   },
   "title": "Sistema para restaurante",
-  "lede": "Un restaurante vive de la mesa llena y de la cuenta bien cobrada. Easy Restaurant deja el pedido pegado a la mesa, lo manda a cocina y cierra el turno sin sumar en un cuaderno.",
+  "lede": "Mejora el control de mesas, comandas y cobros con un sistema POS para restaurantes. Easy Restaurant mantiene cada pedido asociado a su mesa, envía la comanda a cocina y facilita el cierre de la cuenta y del turno. Gestiona el servicio sin depender de sumar pedidos en una libreta.",
   "pains": [
     {
-      "title": "¿La comanda llega distinta a cocina?",
-      "text": "El mesero dice una cosa y la cocina prepara otra. En hora de almuerzo eso se vuelve queja."
+      "title": "¿Te ha pasado que el mesero lleva la orden a cocina y no se entiende bien lo que pidió el cliente?",
+      "text": ""
     },
     {
-      "title": "¿Una mesa grande se parte la cuenta?",
-      "text": "Dividir platos a mano atrasa a quien ya quiere irse."
+      "title": "Cuando una mesa pide dividir la cuenta, ¿terminas haciendo las sumas a mano y tardas más en atenderlos?",
+      "text": ""
     },
     {
-      "title": "¿El turno cierra y no cuadra la caja?",
-      "text": "Varios meseros cobrando sin un mismo registro dejan un hueco al final."
+      "title": "¿Al final del día revisas la caja y no sabes de dónde salió el dinero que falta o sobra?",
+      "text": ""
     }
   ],
   "proofTitle": "Restaurantes que ya lo usan",
@@ -56,16 +56,36 @@
   ],
   "faqs": [
     {
-      "q": "¿La cocina ve si el mesero se equivocó de mesa?",
-      "a": "El pedido queda con la mesa. Si se corrige, cocina ve el cambio."
+      "q": "¿Puedo enviar las órdenes directamente a cocina?",
+      "a": "Sí. El pedido queda con la mesa y cocina lo ve en la pantalla, sin depender de una comanda escrita a mano."
     },
     {
-      "q": "¿Puedo dividir la cuenta de una mesa?",
-      "a": "Sí. Cobras por persona o por plato sin rehacer el papel."
+      "q": "¿Puedo manejar varias mesas al mismo tiempo?",
+      "a": "Sí. Cada mesa puede tener su cuenta abierta, con los consumos, hasta que se cobra."
     },
     {
-      "q": "¿Al cerrar sé cuánto vendió el turno?",
-      "a": "Sí. El cierre muestra las ventas del día, no una suma de memoria."
+      "q": "¿Se puede dividir la cuenta entre varias personas?",
+      "a": "Sí. Al cobrar puedes dividir la cuenta en varios pagos, sin rehacer el total a mano."
+    },
+    {
+      "q": "¿Puedo agregar notas especiales a un plato?",
+      "a": "Sí. Puedes anotar un cambio, como quitar un ingrediente, para que cocina lo vea en el pedido."
+    },
+    {
+      "q": "¿El sistema permite controlar las ventas de cada mesero?",
+      "a": "El pago único no limita usuarios. Un reporte de ventas separado por cada mesero se confirma al instalar, según cómo trabaje el local."
+    },
+    {
+      "q": "¿Puedo saber cuáles platos se venden más?",
+      "a": "Sí. Los reportes muestran los productos con más movimiento en el período que elijas."
+    },
+    {
+      "q": "¿Cómo evito que se cobren precios diferentes por el mismo plato?",
+      "a": "El precio queda en el menú. Caja cobra ese precio, no uno de memoria."
+    },
+    {
+      "q": "¿Puedo revisar cuánto se vendió durante un turno?",
+      "a": "Sí. El cierre de caja y los reportes muestran las ventas del día o del período."
     }
   ],
   "related": [

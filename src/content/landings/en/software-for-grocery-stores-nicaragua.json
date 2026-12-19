@@ -2,39 +2,67 @@
   "slug": "software-for-grocery-stores-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for grocery stores in Nicaragua | Resoria",
-    "description": "Grocery software for Nicaragua. We install inventory and checkout with your staples and prices."
+    "title": "POS System for Grocery Stores in Nicaragua | Resoria",
+    "description": "POS system for grocery stores in Nicaragua. Mi Inventario is set up with rice, oil, soap and your staples, records each sale and updates stock."
   },
   "title": "Software for grocery stores in Nicaragua",
-  "lede": "If your grocery store is in Nicaragua, Mi Inventario is installed with the rice, oil, and soap you already sell. You do not need a filmed case in the same trade to leave it charging.",
+  "lede": "If you need a POS system for grocery stores in Nicaragua, Mi Inventario can be set up with the products you already sell, from rice and cooking oil to soap and everyday essentials. Record counter sales and update stock to keep your inventory organized.",
   "pains": [
     {
-      "title": "Do you buy by the sack and sell by the bag in more than one town?",
-      "text": "The program is the same; your products and prices change."
+      "title": "When the delivery person arrives, do you write down what you received so you do not have trouble later when reviewing the invoice?",
+      "text": ""
     },
     {
-      "title": "Do you want to restock before the shelf is empty?",
-      "text": "You see what is low and order from the distributor in time."
+      "title": "In your business, are products taken home and sometimes forgotten and not written down?",
+      "text": ""
     },
     {
-      "title": "Is there no filmed grocery case?",
-      "text": "That is why this page does not show a barbershop or a clothing store."
+      "title": "When a product expires or is damaged, do you record that loss, or does it keep showing as available in inventory?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Do you install in my city?",
-      "a": "Yes. We coordinate on WhatsApp and leave it running."
+      "q": "Can I record goods that arrive from different suppliers?",
+      "a": "Yes. You record suppliers and purchases, and stock rises with what was received."
     },
     {
-      "q": "Can I keep a wholesale price?",
-      "a": "Yes. Counter and wholesale sit on the same product."
+      "q": "How do I track damaged or expired products?",
+      "a": "You can mark lot and expiration, and adjust the quantity so what can no longer be sold stops showing as available."
     },
     {
-      "q": "Is this different from the general grocery page?",
-      "a": "Yes. Here the focus is installation and coverage in Nicaragua."
+      "q": "Can I handle products in boxes, packs, and units?",
+      "a": "Yes. Each size is recorded with its quantity. Equivalences are made clear when the product is loaded."
+    },
+    {
+      "q": "Can I check how much I owe each supplier?",
+      "a": "You can record suppliers and purchases. A balance of accounts payable is confirmed at installation."
+    },
+    {
+      "q": "Can I control goods used at home?",
+      "a": "You can lower that quantity from inventory so it is not confused with a sale. The reason for the exit is noted when adjusting."
+    },
+    {
+      "q": "Can I review which products leave a better margin?",
+      "a": "Yes. Each product has a cost and a selling price, and the report shows the profit."
+    },
+    {
+      "q": "Can I do a physical inventory and correct differences?",
+      "a": "Yes. You adjust the recorded quantity so it matches what is on the shelf."
+    },
+    {
+      "q": "Can I print labels or receipts?",
+      "a": "The sale receipt prints with a compatible printer. Label printing depends on the printer and is confirmed beforehand."
+    },
+    {
+      "q": "Can I handle selling prices by the pound, kilo, bag, and sack?",
+      "a": "Yes. Each unit you charge is recorded with its price. The equivalence among them is defined when the product is loaded."
+    },
+    {
+      "q": "Can I review movement of basic products when supplier prices change?",
+      "a": "Yes. You update cost and price, and the sales report shows whether that staple is still selling."
     }
   ],
   "related": [

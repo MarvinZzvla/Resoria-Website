@@ -2,23 +2,23 @@
   "slug": "software-for-barbershops-masaya",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for barbershops in Masaya | Resoria",
-    "description": "Barbershop software in Masaya. Barbershop Benthi charges with Mi Inventario."
+    "title": "POS System for Barbershops in Masaya | Resoria",
+    "description": "Manage payments for haircuts and products at your barbershop in Masaya. Barbershop Benthi already uses Mi Inventario to record its sales."
   },
   "title": "Software for barbershops in Masaya",
-  "lede": "In Masaya, Barbershop Benthi already charges with Mi Inventario. This page is that municipality: the video is Benthi, not another kind of business.",
+  "lede": "Own a barbershop in Masaya? Explore this POS system for barbershops and manage payments for haircuts and grooming products at the register. Barbershop Benthi in Masaya uses Mi Inventario, so this page features a local business example.",
   "pains": [
     {
-      "title": "On Saturday in Masaya, is the chair full?",
-      "text": "Charging in a notebook with a line outside leaves services unrecorded."
+      "title": "On Saturdays, when the barbershop fills up, do charges pile up and is it hard to keep track of each service?",
+      "text": ""
     },
     {
-      "title": "Do you sell product besides the cut?",
-      "text": "That unit has to leave the shelf the same day."
+      "title": "Besides haircuts, do you sell waxes or shampoos and sometimes forget to record those sales?",
+      "text": ""
     },
     {
-      "title": "Do you want the barbershop, not a generic catalog?",
-      "text": "The video on this page is Benthi."
+      "title": "Does each barber keep their own accounts, and then you have to put all the numbers together to close the day?",
+      "text": ""
     }
   ],
   "proofTitle": "A barbershop in Masaya",
@@ -32,22 +32,54 @@
   ],
   "faqs": [
     {
-      "q": "Which barbershop in Masaya uses it?",
-      "a": "Barbershop Benthi."
+      "q": "Can I record several barbers working at the same time?",
+      "a": "Yes. Services are charged in the system. Identifying each barber on each charge is confirmed at installation."
     },
     {
-      "q": "Is the video from Masaya?",
-      "a": "Yes. It is that shop."
+      "q": "Can I handle different prices by type of haircut?",
+      "a": "Yes. Each type of haircut has its price."
     },
     {
-      "q": "Does it fit a one-chair shop?",
-      "a": "Yes. Charges and products are recorded the same way."
+      "q": "Can I control sales of waxes, pomades, and shampoos?",
+      "a": "Yes. Those products come off inventory when they are sold."
+    },
+    {
+      "q": "Can I review how much each chair produced on Saturday?",
+      "a": "Saturday sales stay recorded. The breakdown by chair or barber is confirmed at installation."
+    },
+    {
+      "q": "Can I keep a record of barbershop expenses?",
+      "a": "Product purchases stay recorded. A record of other expenses is confirmed at installation."
+    },
+    {
+      "q": "Can I update prices when product costs go up?",
+      "a": "Yes. You change the selling price in the catalog."
+    },
+    {
+      "q": "Can I use a small printer for receipts?",
+      "a": "Yes, with a compatible thermal printer."
+    },
+    {
+      "q": "Can I add new services without losing earlier records?",
+      "a": "Yes. You add the new service and earlier sales stay in the history."
+    },
+    {
+      "q": "Can I organize the services of several barbers in a barbershop in Masaya?",
+      "a": "Yes. Barbershop Benthi, in Masaya, uses Mi Inventario for products and daily sales."
+    },
+    {
+      "q": "Can I record barbershop products I sell to my customers in Masaya?",
+      "a": "Yes. Those products are loaded in the catalog and stock drops when they are sold."
     }
   ],
   "related": [
     {
       "slug": "software-for-barbershop",
       "label": "Software for a barbershop"
+    },
+    {
+      "slug": "software-for-barbershops-nicaragua",
+      "label": "Software for barbershops in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-barberias-masaya",

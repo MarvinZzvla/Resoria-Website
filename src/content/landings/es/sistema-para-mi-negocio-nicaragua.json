@@ -2,23 +2,23 @@
   "slug": "sistema-para-mi-negocio-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para mi negocio en Nicaragua | Resoria",
-    "description": "Sistema para tu negocio en Nicaragua. Easy Restaurant o Mi Inventario, con instalación en el país."
+    "title": "Sistema POS para negocios en Nicaragua | Resoria",
+    "description": "¿Qué sistema POS necesita tu negocio en Nicaragua? Easy Restaurant atiende mesas y pedidos; Mi Inventario controla ventas y existencias de comercios. Compara ambas opciones."
   },
   "title": "Sistema para mi negocio en Nicaragua",
-  "lede": "Si tu negocio está en Nicaragua y aún no eliges sistema, aquí están las dos vías con foco en instalación local: Easy Restaurant para mesas, Mi Inventario para productos.",
+  "lede": "¿Qué sistema POS necesita tu negocio en Nicaragua? Si atiendes mesas y gestionas pedidos, Easy Restaurant está orientado a restaurantes y bares. Si vendes productos y necesitas controlar existencias, Mi Inventario está diseñado para comercios. Compara las dos opciones y elige según tu operación.",
   "pains": [
     {
-      "title": "¿No sabes si te toca comida o inventario?",
-      "text": "La mesa acumula un consumo. El estante descuenta una pieza."
+      "title": "¿Al cerrar el negocio sabes cuánto dinero entró y qué productos se vendieron, o tienes que revisar todo por separado?",
+      "text": ""
     },
     {
-      "title": "¿Quieres alguien que instale en tu ciudad?",
-      "text": "Coordinamos por WhatsApp y dejamos el sistema cobrando."
+      "title": "¿Anotas los gastos del negocio y los productos que se llevan para la casa para que no se mezclen con las ventas?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver casos reales del país?",
-      "text": "En esta página hay videos de restaurantes y de negocios con Mi Inventario."
+      "title": "Cuando un cliente pregunta cuánto cuesta algo, ¿tienes los precios a mano o te toca buscarlos en una libreta?",
+      "text": ""
     }
   ],
   "proofTitle": "Negocios que ya lo usan en Nicaragua",
@@ -86,16 +86,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Cuál elijo si tengo restaurante en Nicaragua?",
-      "a": "Easy Restaurant. Mesas, cocina y caja."
+      "q": "¿Puedo llevar mis ventas en córdobas?",
+      "a": "Sí. Los dos sistemas cobran en córdobas y también pueden cobrar en dólares."
     },
     {
-      "q": "¿Y si vendo productos?",
-      "a": "Mi Inventario. Precio, existencia y factura de la venta en el local."
+      "q": "¿Puedo registrar ventas al contado y al crédito?",
+      "a": "En Mi Inventario sí: efectivo, tarjeta, transferencia o crédito con el nombre del cliente. Easy Restaurant cobra la cuenta de la mesa; el fiado de clientes es de Mi Inventario."
     },
     {
-      "q": "¿Puedo escribir sin haber elegido?",
-      "a": "Sí. Cuéntanos qué vendes y en qué ciudad estás."
+      "q": "¿Puedo imprimir facturas o recibos para mis clientes?",
+      "a": "Sí, con una impresora compatible. Es el comprobante de la venta. No se envía a la DGI."
+    },
+    {
+      "q": "¿Puedo controlar los gastos diarios del local?",
+      "a": "Easy Restaurant tiene registro de gastos y apertura de caja. En Mi Inventario se confirman los gastos que no son compras de mercancía."
+    },
+    {
+      "q": "¿Puedo revisar mis ventas desde una computadora conectada a la red local?",
+      "a": "El pago único se instala en el equipo del negocio. Ver las ventas desde otro equipo de la red se confirma al instalar. El pago mensual funciona desde dispositivos con internet."
+    },
+    {
+      "q": "¿Puedo usarlo si mi conexión a internet falla?",
+      "a": "El pago mensual necesita internet. El pago único se instala en el local. Si tiene que seguir cobrando cuando se cae internet, se confirma esa modalidad antes de contratar."
+    },
+    {
+      "q": "¿Puedo recibir capacitación después de la instalación?",
+      "a": "Sí. Se explica el cobro y las tareas principales del sistema que te corresponde."
+    },
+    {
+      "q": "¿Cómo sé qué versión o equipo necesito?",
+      "a": "Se revisa si cobras mesas o productos, cuántas personas usan el sistema y qué equipo ya tienes. Con eso se elige Easy Restaurant o Mi Inventario, y el plan."
+    },
+    {
+      "q": "¿Puedo configurar mi negocio para vender en córdobas y registrar clientes locales?",
+      "a": "Sí. El catálogo va en córdobas. En Mi Inventario, el cliente queda en la venta a crédito."
+    },
+    {
+      "q": "¿Puedo recibir soporte si mi negocio está fuera de Managua?",
+      "a": "Sí. La instalación y el soporte se coordinan por WhatsApp, esté el local en Managua o en otro departamento."
     }
   ],
   "related": [

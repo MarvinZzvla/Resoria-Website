@@ -2,23 +2,23 @@
   "slug": "software-for-restaurants-juigalpa",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for restaurants in Juigalpa | Resoria",
-    "description": "Restaurant software in Juigalpa. Paris Rica Tentación uses Easy Restaurant for the dining-room check."
+    "title": "POS System for Restaurants in Juigalpa | Easy Restaurant",
+    "description": "POS system for restaurants in Juigalpa. Paris Rica Tentación uses Easy Restaurant to record dining-room orders and charge what the customer actually ordered."
   },
   "title": "Software for restaurants in Juigalpa",
-  "lede": "Juigalpa does not have to wait for a system built only for Managua. Paris Rica Tentación already charges its dining room with Easy Restaurant: the table is recorded and checkout does not rewrite the order.",
+  "lede": "Restaurants in Juigalpa can manage tables, orders, and payments with a restaurant POS system. Paris Rica Tentación uses Easy Restaurant to record dining-room orders and charge customers for the items they actually ordered. Explore this local business example.",
   "pains": [
     {
-      "title": "Is support far away?",
-      "text": "We coordinate installation and follow-up on WhatsApp, including Chontales."
+      "title": "Do you have to write the same order in two places, one for the kitchen and one for the register?",
+      "text": ""
     },
     {
-      "title": "Is the check written twice?",
-      "text": "If kitchen and checkout do not see the same order, the bill is short or high."
+      "title": "When the restaurant is full, have you lost an order among so many papers and tables?",
+      "text": ""
     },
     {
-      "title": "Is there a Juigalpa restaurant to watch?",
-      "text": "Paris Rica Tentación is the video on this page."
+      "title": "When you close, is it hard to know which dishes sold the most because all the information was written down separately?",
+      "text": ""
     }
   ],
   "proofTitle": "A restaurant in Juigalpa",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Which restaurant in Juigalpa uses it?",
-      "a": "Paris Rica Tentación."
+      "q": "Can I handle different areas, such as the dining room and the terrace?",
+      "a": "Yes. Tables are loaded to match the restaurant. Easy Restaurant is meant to work with several zones."
     },
     {
-      "q": "Do you travel to install it?",
-      "a": "Yes. The visit is scheduled, and support continues on WhatsApp."
+      "q": "What do I do if a table adds more items after asking for the check?",
+      "a": "While the check is still open, more items can be added before charging."
     },
     {
-      "q": "Does it fit a local menu?",
-      "a": "Yes. You load the dishes and prices. The system does not ship a fixed menu."
+      "q": "Can I review voids or corrections of sales?",
+      "a": "Corrections stay in the order flow. Which user can void a sale is confirmed at installation."
+    },
+    {
+      "q": "Can I record combos or promotions?",
+      "a": "You can load the combo as a product with its price. Coupons and discounts are also available when charging. The exact setup is reviewed with the restaurant menu."
+    },
+    {
+      "q": "Does the system help me close the register?",
+      "a": "Yes. The close shows what was charged in the shift, separated into córdobas and dollars if there were dollar payments."
+    },
+    {
+      "q": "Can I print orders in an area other than the register?",
+      "a": "The kitchen sees the order on screen. If you also want to print in the kitchen, printers and the network are reviewed at installation."
+    },
+    {
+      "q": "Can I review sales without checking every invoice?",
+      "a": "Yes. Reports summarize the sales for the period."
+    },
+    {
+      "q": "What happens when the menu changes?",
+      "a": "You update dishes and prices. Staff charge with the current menu."
+    },
+    {
+      "q": "Can I set up the menu with the dishes and drinks offered in Juigalpa?",
+      "a": "Yes. The dishes, drinks, and prices of your restaurant are loaded. Paris Rica Tentación, in Juigalpa, already works this way."
+    },
+    {
+      "q": "Can I control orders from groups that arrive for activities or meetings?",
+      "a": "Yes. Consumption stays on the table, or on joined tables, and the check is reviewed before charging."
     }
   ],
   "related": [

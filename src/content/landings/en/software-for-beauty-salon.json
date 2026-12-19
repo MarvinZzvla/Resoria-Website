@@ -2,39 +2,59 @@
   "slug": "software-for-beauty-salon",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a beauty salon | Resoria",
-    "description": "Beauty-salon software. Charge the service and deduct the product that left the shelf."
+    "title": "POS System for Beauty Salons | Mi Inventario",
+    "description": "Record services and products with a POS system for beauty salons. Mi Inventario deducts dye, cream or kits at checkout, without relying on a handwritten notebook."
   },
   "title": "Software for a beauty salon",
-  "lede": "A beauty salon charges the appointment and, when a bottle leaves the shelf, that stock drops too. Dye, cream, and kits should not live in a notebook.",
+  "lede": "A POS system for beauty salons helps you record both services and products sold at your salon. With Mi Inventario, when you sell hair dye, cream, or a kit, the item is deducted from stock instead of relying on handwritten notes.",
   "pains": [
     {
-      "title": "Is the service charged and the product forgotten?",
-      "text": "The shelf drops and the register never shows it."
+      "title": "When you do a service, do you record the dyes, creams, and other products you use to keep inventory updated?",
+      "text": ""
     },
     {
-      "title": "Are similar products priced differently?",
-      "text": "The wrong bottle gets charged."
+      "title": "Has it happened that there are two similar products with different prices and the wrong one ends up being charged?",
+      "text": ""
     },
     {
-      "title": "Looking for the makeup store in Boaco?",
-      "text": "That is Maquillarte Cardova, on its own page. A salon is a different trade."
+      "title": "When you update the price of a treatment, do you make sure it is also changed at the register?",
+      "text": ""
     }
   ],
   "proofTitle": "The salon, separate from the store",
   "videos": [],
   "faqs": [
     {
-      "q": "Can I charge a service and a product?",
-      "a": "Yes. The product you sell leaves stock."
+      "q": "Can I record services such as dye, haircut, nails, and keratin?",
+      "a": "Yes. Each service has its price and is charged at the register."
     },
     {
-      "q": "Is there a filmed salon?",
-      "a": "No. Maquillarte Cardova, in Boaco, is a makeup store."
+      "q": "Can I control products used in each treatment?",
+      "a": "You can record the exit of the dye or cream. It is not deducted by itself when the service is charged."
     },
     {
-      "q": "Can I track expiration on dye or cream?",
-      "a": "Yes. Lot and date go on the product that needs them."
+      "q": "Can I sell hair-care products?",
+      "a": "Yes. A sold product comes off stock."
+    },
+    {
+      "q": "Can I separate income from services and from product sales?",
+      "a": "Yes. Services and products are charged separately, and the report shows the sales."
+    },
+    {
+      "q": "Can I record which stylist served each client?",
+      "a": "The service can carry a commission. Leaving the stylist’s name on each charge is confirmed at installation."
+    },
+    {
+      "q": "Can I handle different prices by hair length?",
+      "a": "Yes. Each rate is recorded as a different service, with its price."
+    },
+    {
+      "q": "Can I review which treatments are requested most?",
+      "a": "Yes. The sales report shows which services were charged the most."
+    },
+    {
+      "q": "Can I update the catalog when I add a new treatment?",
+      "a": "Yes. You add the service and its price without reinstalling."
     }
   ],
   "related": [

@@ -3,8 +3,8 @@
   "locale": "es",
   "alternateLocale": "en",
   "seo": {
-    "title": "Resoria — Software para restaurantes, inventarios y auditorías | Easy Restaurant, Mi Inventario & AuditSoft",
-    "description": "Resoria crea software simple para restaurantes, inventarios y auditorías. Elige pago único o pago mensual. Easy Restaurant, Mi Inventario y AuditSoft.",
+    "title": "Resoria | Software POS, inventario y auditorías",
+    "description": "Descubre Resoria: software para restaurantes, puntos de venta, control de inventario y auditorías. Soluciones Easy Restaurant, Mi Inventario y AuditSoft.",
     "ogImageAlt": "Resoria Software Solutions — Easy Restaurant, Mi Inventario y AuditSoft"
   },
   "nav": {
@@ -195,46 +195,67 @@
     "subtitle": "Negocios que ya confían en el software de Resoria.",
     "stories": [
       {
-        "videoId": "t8EVyd6Bdyc",
-        "title": "Portico",
-        "quote": "Con Easy Restaurant agilizamos mesas, pedidos y caja. El servicio queda más ordenado y rápido.",
-        "author": "Portico — Easy Restaurant"
+        "videoId": "oEGwoQrp6fo",
+        "title": "Maquillarte Cardova",
+        "quote": "Mi Inventario nos permite saber cuánto tenemos y cuándo reponer cada producto.",
+        "author": "Maquillarte Cardova — Mi Inventario",
+        "publishedAt": "2026-12-12T10:19:56-08:00"
       },
       {
-        "videoId": "3O_uIsx7nGU",
-        "title": "Barbershop Benthi",
-        "quote": "Mi Inventario nos ayuda a controlar productos y ventas del día a día en la barbería.",
-        "author": "Barbershop Benthi — Mi Inventario"
-      },
-      {
-        "videoId": "7wtBDYfLELk",
-        "title": "Flor de Pochote",
-        "quote": "Easy Restaurant nos facilitó comandas, cocina y facturación en un solo sistema.",
-        "author": "Flor de Pochote — Easy Restaurant"
-      },
-      {
-        "videoId": "4Otap7FbPBI",
-        "title": "OfeMarket",
-        "quote": "Con Easy Restaurant organizamos el punto de venta y atendemos a los clientes con más rapidez.",
-        "author": "OfeMarket — Easy Restaurant"
-      },
-      {
-        "videoId": "t6ayRz5tLOY",
-        "title": "Distribuidora Krizar",
-        "quote": "Mi Inventario nos da control claro del stock y de las salidas de mercancía.",
-        "author": "Distribuidora Krizar — Mi Inventario"
-      },
-      {
-        "videoId": "2zifDAwHaIQ",
-        "title": "Distribuidora Cristal",
-        "quote": "Mi Inventario nos permite controlar el stock con claridad y reponer a tiempo cada producto.",
-        "author": "Distribuidora Cristal — Mi Inventario"
+        "videoId": "6GhrwW2snlI",
+        "title": "Cardova Kids",
+        "quote": "Mi Inventario nos ayuda a controlar prendas, ventas y el cierre de caja en la tienda.",
+        "author": "Cardova Kids — Mi Inventario",
+        "publishedAt": "2026-12-10T16:07:34-08:00"
       },
       {
         "videoId": "3Du9BVvZFhI",
         "title": "Paris Rica Tentación",
         "quote": "Easy Restaurant nos ayudó a ordenar pedidos, cocina y cobro en Juigalpa.",
-        "author": "Paris Rica Tentación — Easy Restaurant"
+        "author": "Paris Rica Tentación — Easy Restaurant",
+        "publishedAt": "2026-11-18T14:12:20-08:00"
+      },
+      {
+        "videoId": "t6ayRz5tLOY",
+        "title": "Distribuidora Krizar",
+        "quote": "Mi Inventario nos da control claro del stock y de las salidas de mercancía.",
+        "author": "Distribuidora Krizar — Mi Inventario",
+        "publishedAt": "2026-11-18T14:10:24-08:00"
+      },
+      {
+        "videoId": "4Otap7FbPBI",
+        "title": "OfeMarket",
+        "quote": "Con Easy Restaurant organizamos el punto de venta y atendemos a los clientes con más rapidez.",
+        "author": "OfeMarket — Easy Restaurant",
+        "publishedAt": "2026-11-06T09:40:21-08:00"
+      },
+      {
+        "videoId": "7wtBDYfLELk",
+        "title": "Flor de Pochote",
+        "quote": "Easy Restaurant nos facilitó comandas, cocina y facturación en un solo sistema.",
+        "author": "Flor de Pochote — Easy Restaurant",
+        "publishedAt": "2026-10-07T14:59:45-07:00"
+      },
+      {
+        "videoId": "3O_uIsx7nGU",
+        "title": "Barbershop Benthi",
+        "quote": "Mi Inventario nos ayuda a controlar productos y ventas del día a día en la barbería.",
+        "author": "Barbershop Benthi — Mi Inventario",
+        "publishedAt": "2026-10-05T20:47:46-07:00"
+      },
+      {
+        "videoId": "t8EVyd6Bdyc",
+        "title": "Portico",
+        "quote": "Con Easy Restaurant agilizamos mesas, pedidos y caja. El servicio queda más ordenado y rápido.",
+        "author": "Portico — Easy Restaurant",
+        "publishedAt": "2026-08-25T18:48:23-07:00"
+      },
+      {
+        "videoId": "2zifDAwHaIQ",
+        "title": "Distribuidora Cristal",
+        "quote": "Mi Inventario nos permite controlar el stock con claridad y reponer a tiempo cada producto.",
+        "author": "Distribuidora Cristal — Mi Inventario",
+        "publishedAt": "2026-06-22T21:07:20-07:00"
       }
     ]
   },
@@ -277,7 +298,7 @@
       ]
     },
     "contactInfo": {
-      "email": "ventas@resorias.com",
+      "email": "zavaladev0405@gmail.com",
       "phone": "+505 8262 2565",
       "whatsapp": "+505 8262 2565"
     },
@@ -369,6 +390,12 @@
         "name": "Maquillarte Cardova",
         "logo": "/images/allies/maquillarte-cardova.png?v=1",
         "logoAlt": "Logo de Maquillarte Cardova"
+      },
+      {
+        "id": "brc-repuestos",
+        "name": "BRC Repuestos y Accesorios",
+        "logo": "/images/allies/brc-repuestos.png?v=1",
+        "logoAlt": "Logo de BRC Repuestos y Accesorios"
       }
     ]
   },

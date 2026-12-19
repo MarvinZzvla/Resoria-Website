@@ -2,23 +2,23 @@
   "slug": "software-for-clothing-stores-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for clothing stores in Nicaragua | Resoria",
-    "description": "Clothing-store software for Nicaragua. Size, price, and stock. There is a case in Boaco."
+    "title": "POS System for Clothing Stores in Nicaragua | Resoria",
+    "description": "POS system for clothing stores in Nicaragua. Mi Inventario deducts each garment at checkout. Cardova Kids in Boaco already uses it; other cities are arranged on WhatsApp."
   },
   "title": "Software for clothing stores in Nicaragua",
-  "lede": "For clothing stores in Nicaragua. Mi Inventario lowers the piece when you charge. Cardova Kids, in Boaco, already uses it; in other cities installation is arranged on WhatsApp.",
+  "lede": "Manage sales and stock with a POS system for clothing stores in Nicaragua. Mi Inventario deducts each garment at checkout and helps keep inventory updated. Cardova Kids in Boaco already uses it; installation in other cities is arranged through WhatsApp.",
   "pains": [
     {
-      "title": "Do you offer a size that already left?",
-      "text": "Without a record, the size in your head is wrong."
+      "title": "Do you keep inventory of each garment by size, or do you record the blouse as a single product?",
+      "text": ""
     },
     {
-      "title": "Is your store outside Boaco?",
-      "text": "It can still be installed. Boaco is a local example, not the limit."
+      "title": "When few sizes of a style are left, can you tell which ones still sell well before applying discounts?",
+      "text": ""
     },
     {
-      "title": "Does the seasonal price miss the register?",
-      "text": "Update the price and the system charges the new one."
+      "title": "If a customer returns a garment, do you record it again so it shows as available in inventory?",
+      "text": ""
     }
   ],
   "proofTitle": "A clothing store in Boaco",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Is there a clothing store in Nicaragua?",
-      "a": "Yes. Cardova Kids, in Boaco."
+      "q": "Can I control garments by size, color, and style?",
+      "a": "Yes. Each combination is loaded as a separate product, with its quantity and price."
     },
     {
-      "q": "Do you install in my city?",
-      "a": "Yes. We coordinate on WhatsApp."
+      "q": "How do I record a return when a customer changes her mind?",
+      "a": "If the garment comes back in sellable condition, you add it to inventory again."
     },
     {
-      "q": "Does each piece drop when it sells?",
-      "a": "Yes. That item’s quantity is deducted at the register."
+      "q": "Can I handle prices in córdobas and dollars?",
+      "a": "Prices are handled in córdobas, and payment in dollars is also possible, with the rate at that moment."
+    },
+    {
+      "q": "Can I control clothing I buy by the dozen and sell by the unit?",
+      "a": "You record the number of pieces you receive and sell by the unit. The dozen as packaging is noted when the purchase is loaded."
+    },
+    {
+      "q": "Can I identify the sizes that sell the most?",
+      "a": "Yes, if each size is a product. The report shows which ones sold the most."
+    },
+    {
+      "q": "Can I handle school-season or Christmas promotions?",
+      "a": "Yes. You change the price of the garments on promotion and later put it back."
+    },
+    {
+      "q": "Can I record credit sales?",
+      "a": "Yes. A credit sale stays with the customer’s name."
+    },
+    {
+      "q": "Can I use barcodes on clothing tags?",
+      "a": "You can save the code and charge with a scanner. Printing the tag is confirmed according to the printer."
+    },
+    {
+      "q": "Can I record imported clothing with different sizes and supplier codes?",
+      "a": "Yes. Each size has its code, name, and quantity. Cardova Kids, in Boaco, is the clothing-store example in Nicaragua."
+    },
+    {
+      "q": "Can I prepare promotions for seasons such as Christmas, back to school, or holidays?",
+      "a": "Yes. You update the prices of those garments and later review what sold."
     }
   ],
   "related": [

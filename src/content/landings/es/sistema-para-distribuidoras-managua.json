@@ -2,23 +2,23 @@
   "slug": "sistema-para-distribuidoras-managua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para distribuidoras en Managua | Resoria",
-    "description": "Sistema para distribuidoras en Managua. Distribuidora Krizar usa Mi Inventario para salidas y stock."
+    "title": "Software de inventario para distribuidoras en Managua | Resoria",
+    "description": "¿Buscas software de inventario para distribuidoras en Managua? Distribuidora Krizar usa Mi Inventario para registrar salidas de mercancía y conectar bodega con ventas."
   },
   "title": "Sistema para distribuidoras en Managua",
-  "lede": "En Managua, Distribuidora Krizar ya registra sus salidas con Mi Inventario. La carga no se queda en una hoja suelta: la venta descuenta lo que salió de bodega.",
+  "lede": "¿Buscas un sistema de inventario para distribuidoras en Managua? Distribuidora Krizar utiliza Mi Inventario para registrar las salidas de mercancía y mantener conectado el movimiento de bodega con las ventas. Controla lo que se despacha y evita depender de hojas sueltas para registrar cada carga.",
   "pains": [
     {
-      "title": "¿En Managua la ruta sale temprano?",
-      "text": "Si la carga no quedó en el sistema, el regreso no cuadra."
+      "title": "Cuando tus rutas salen temprano en Managua, ¿queda anotado todo lo que lleva cada camión?",
+      "text": ""
     },
     {
-      "title": "¿Varias facturas tocan el mismo producto?",
-      "text": "Sin un stock único, se vende de más."
+      "title": "Si varios vendedores facturan el mismo producto durante el día, ¿puedes ver las existencias actualizadas para evitar vender más de lo que tienes?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver una distribuidora de Managua?",
-      "text": "Krizar es el video de esta página."
+      "title": "¿Tus vendedores pueden consultar cuánto debe un cliente antes de darle más mercancía fiada?",
+      "text": ""
     }
   ],
   "proofTitle": "Una distribuidora en Managua",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Qué distribuidora de Managua lo usa?",
-      "a": "Distribuidora Krizar."
+      "q": "¿Puedo organizar rutas de reparto dentro de Managua?",
+      "a": "Puedes registrar las ventas y las salidas. Un mapa de rutas no forma parte del sistema; la ruta se identifica en el registro del cliente o de la venta."
     },
     {
-      "q": "¿El video es de Managua?",
-      "a": "Sí. Es de Krizar."
+      "q": "¿Puedo registrar clientes de distintos distritos de Managua?",
+      "a": "Sí. La venta a crédito pide el nombre del cliente. Otros datos del cliente se confirman al instalar."
     },
     {
-      "q": "¿Sirve si mi bodega es más chica?",
-      "a": "Sí. Entradas, salidas y existencia son las mismas tareas."
+      "q": "¿Cómo evito que dos vendedores comprometan la misma existencia?",
+      "a": "Si las ventas se registran sobre el mismo inventario, la existencia baja al vender. Eso exige que cada venta quede en el sistema."
+    },
+    {
+      "q": "¿Puedo revisar qué clientes tienen pagos pendientes?",
+      "a": "Las ventas a crédito quedan con el cliente. El listado de saldos pendientes se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar entregas parciales de un pedido?",
+      "a": "Puedes registrar lo que sí se entregó y cobró. Dejar una cantidad pendiente de un mismo pedido se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo conocer qué ruta vende más?",
+      "a": "Si las ventas quedan identificadas, el reporte muestra el movimiento. El corte por ruta se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo registrar gastos de combustible y reparto?",
+      "a": "Mi Inventario se centra en ventas, compras y existencias. El gasto de combustible se confirma si se puede anotar en la instalación."
+    },
+    {
+      "q": "¿Puedo preparar la carga del día desde la oficina?",
+      "a": "Sí. Revisas pedidos, si ya están anotados, y la existencia antes de que salga el camión. Distribuidora Krizar, en Managua, usa el sistema para stock y salidas."
+    },
+    {
+      "q": "¿Puedo organizar clientes por zonas de reparto de Managua?",
+      "a": "Puedes registrar al cliente y anotar su zona. Un agrupado automático por distrito se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo revisar qué productos tienen más salida en las rutas de Managua?",
+      "a": "Sí. El reporte de ventas muestra qué productos se movieron más."
     }
   ],
   "related": [
@@ -52,6 +80,10 @@
     {
       "slug": "sistema-para-distribuidoras-masatepe",
       "label": "Sistema para distribuidoras en Masatepe"
+    },
+    {
+      "slug": "sistema-para-distribuidoras-nicaragua",
+      "label": "Sistema para distribuidoras en Nicaragua"
     }
   ],
   "alternateSlug": "software-for-distributors-managua",

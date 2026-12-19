@@ -2,39 +2,67 @@
   "slug": "sistema-para-miscelaneas-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para misceláneas en Nicaragua | Resoria",
-    "description": "Sistema para misceláneas en Nicaragua. Muchos productos, un precio en caja e instalación en tu local."
+    "title": "Sistema POS para misceláneas en Nicaragua | Resoria",
+    "description": "Sistema POS para misceláneas en Nicaragua. Mi Inventario se configura con útiles, higiene, golosinas y accesorios, registra las ventas y mantiene el inventario organizado."
   },
   "title": "Sistema para misceláneas en Nicaragua",
-  "lede": "Las misceláneas en Nicaragua venden de todo un poco. Esta página es para instalar Mi Inventario en ese local, con tus productos, sin pretender que un video de otro rubro sea el tuyo.",
+  "lede": "Impulsa el control de tu comercio con un sistema POS para misceláneas en Nicaragua. Mi Inventario se configura con los productos que vendes, desde útiles escolares y artículos de higiene hasta golosinas y accesorios. Registra las ventas y mantén las existencias organizadas en un solo sistema.",
   "pains": [
     {
-      "title": "¿Demasiados productos para un cuaderno?",
-      "text": "Lo chico se vende y nadie anota que se acabó."
+      "title": "¿Vendes algunos productos por unidad y también por paquete, y se te complica llevar bien las existencias?",
+      "text": ""
     },
     {
-      "title": "¿Atiendes en un pueblo sin demo cerca?",
-      "text": "La instalación se coordina por WhatsApp en todo el país."
+      "title": "¿Te das cuenta de que se acabaron lápices, pilas o sobres hasta que un cliente llega a pedirlos?",
+      "text": ""
     },
     {
-      "title": "¿Dos personas cobran distinto?",
-      "text": "Con el precio en el sistema, caja cobra el mismo número."
+      "title": "Cuando cambias el precio de un producto, ¿también lo actualizas en caja para evitar cobrar el precio anterior?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Lo dejan en mi miscelánea?",
-      "a": "Sí. Cargamos o te acompañamos a cargar productos y precios."
+      "q": "¿Puedo vender útiles escolares por unidad y por paquete?",
+      "a": "Sí. La unidad y el paquete se registran como presentaciones distintas, cada una con su precio y su cantidad."
     },
     {
-      "q": "¿Puedo buscar sin código de barras?",
-      "a": "Sí. Por nombre o por código si lo tiene."
+      "q": "¿Puedo manejar productos de temporada como artículos navideños o escolares?",
+      "a": "Sí. Los pones en su categoría y revisas las ventas de esa temporada."
     },
     {
-      "q": "¿Hay video de miscelánea?",
-      "a": "Todavía no. Por eso no mostramos locales de otro negocio aquí."
+      "q": "¿Cómo evito confundir artículos que se parecen?",
+      "a": "Cada uno lleva nombre, código y categoría. En caja buscas el correcto antes de cobrar."
+    },
+    {
+      "q": "¿Puedo controlar mercancía de diferentes proveedores?",
+      "a": "Sí. Registras la compra y la existencia queda actualizada."
+    },
+    {
+      "q": "¿Puedo vender a crédito a clientes frecuentes?",
+      "a": "Sí. La venta a crédito queda con el nombre del cliente."
+    },
+    {
+      "q": "¿Puedo saber qué productos debo reponer antes de que se terminen?",
+      "a": "Sí. Ves la existencia y las alertas de stock bajo."
+    },
+    {
+      "q": "¿Puedo usar una computadora que ya tengo?",
+      "a": "Primero se revisa si ese equipo sirve para instalar el sistema."
+    },
+    {
+      "q": "¿Puedo imprimir recibos para mis clientes?",
+      "a": "Sí, con una impresora térmica compatible."
+    },
+    {
+      "q": "¿Puedo preparar el inventario para la temporada de útiles escolares?",
+      "a": "Sí. Revisas qué útiles se vendieron y cuánto queda, antes de volver a comprar."
+    },
+    {
+      "q": "¿Puedo registrar artículos importados con códigos diferentes?",
+      "a": "Sí. Cada producto guarda su código y su nombre, y en caja se busca por cualquiera de los dos."
     }
   ],
   "related": [

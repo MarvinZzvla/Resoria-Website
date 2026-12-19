@@ -39,7 +39,7 @@ export interface LandingPage {
   proofTitle: string;
   videos: LandingVideo[];
   proofNote?: string;
-  faqs: [LandingFaq, LandingFaq, LandingFaq];
+  faqs: LandingFaq[];
   related: LandingLink[];
   alternateSlug: string;
   whatsappText: string;

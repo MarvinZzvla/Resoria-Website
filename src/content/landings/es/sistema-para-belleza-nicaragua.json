@@ -2,39 +2,67 @@
   "slug": "sistema-para-belleza-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para belleza en Nicaragua | Resoria",
-    "description": "Sistema para belleza en Nicaragua. El salón cobra el servicio y descuenta el producto. La tienda de maquillaje es otro rubro."
+    "title": "Sistema POS para salones de belleza en Nicaragua | Resoria",
+    "description": "Sistema POS para salones de belleza en Nicaragua. Cobra servicios y productos de cuidado personal. La instalación se coordina por WhatsApp según tu ciudad."
   },
   "title": "Sistema para belleza en Nicaragua",
-  "lede": "Para salones en Nicaragua que cobran el servicio y el producto del estante. La instalación se coordina por WhatsApp en la ciudad que atiendas.",
+  "lede": "Gestiona los cobros de tu salón con un sistema POS para salones de belleza en Nicaragua. Registra los servicios realizados y las ventas de productos de cuidado personal desde el punto de venta. La instalación se coordina por WhatsApp según la ciudad donde se encuentre tu negocio.",
   "pains": [
     {
-      "title": "¿El producto del servicio no se anota?",
-      "text": "Sale del estante y el conteo de la semana no lo explica."
+      "title": "¿Cómo llevas el control de los productos que utilizas en tus clientas y los que vendes directamente?",
+      "text": ""
     },
     {
-      "title": "¿Tu salón no tiene un video cerca?",
-      "text": "Igual se instala. El caso filmado de Boaco es una tienda de maquillaje, no un salón."
+      "title": "Si cada estilista anota sus citas y cobros por separado, ¿no se vuelve complicado juntar todas las cuentas al final del día?",
+      "text": ""
     },
     {
-      "title": "¿El precio del kit cambió?",
-      "text": "Caja tiene que cobrar el de hoy."
+      "title": "¿Te ha pasado que estás atendiendo a una clienta y te das cuenta de que ya se terminó el tinte que necesitabas?",
+      "text": ""
     }
   ],
   "proofTitle": "Salones en Nicaragua",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Hay un salón filmado en Nicaragua?",
-      "a": "No. En Boaco está Maquillarte Cardova, una tienda de maquillaje."
+      "q": "¿Puedo llevar el control de citas y cobros en el mismo lugar?",
+      "a": "El cobro del servicio sí queda en el sistema. No hay agenda de citas. Si el salón necesita citas, eso se confirma aparte."
     },
     {
-      "q": "¿Instalan en mi ciudad?",
-      "a": "Sí. Coordinamos por WhatsApp."
+      "q": "¿Puedo registrar productos que se usan en el salón y no se venden?",
+      "a": "Sí. Registras la salida del producto usado para que no se confunda con una venta."
     },
     {
-      "q": "¿Puedo marcar vencimiento en tintes?",
-      "a": "Sí. Lote y fecha van en el producto que lo necesite."
+      "q": "¿Puedo manejar varios estilistas?",
+      "a": "Sí. Los servicios se cobran igual con varios estilistas. El corte por persona se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar los pagos que hacen las clientas por adelantado?",
+      "a": "Un anticipo se confirma al instalar. El sistema cobra el servicio; el adelanto no es un flujo ya publicado."
+    },
+    {
+      "q": "¿Puedo saber cuánto gastamos en tintes y tratamientos?",
+      "a": "Sí. Registras la compra y el costo del producto, y ves lo que queda."
+    },
+    {
+      "q": "¿Puedo vender tratamientos en paquetes?",
+      "a": "Sí. El paquete se registra con su precio y lo que incluye se deja escrito en el nombre o la nota."
+    },
+    {
+      "q": "¿Puedo revisar los ingresos por estilista?",
+      "a": "El servicio puede llevar comisión. El total por estilista se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo imprimir un comprobante por un tratamiento?",
+      "a": "Sí, con una impresora compatible."
+    },
+    {
+      "q": "¿Puedo configurar servicios de salón con precios en córdobas?",
+      "a": "Sí. Cargas los tratamientos y los precios en córdobas del salón."
+    },
+    {
+      "q": "¿Puedo llevar control de tintes y tratamientos profesionales que compro a proveedores nacionales?",
+      "a": "Sí. Registras la compra y la existencia. El producto puede llevar vencimiento si lo necesita."
     }
   ],
   "related": [

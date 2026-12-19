@@ -2,23 +2,23 @@
   "slug": "software-for-distributors-masatepe",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for distributors in Masatepe | Resoria",
-    "description": "Distributor software in Masatepe. Distribuidora Cristal uses Mi Inventario in the warehouse and at checkout."
+    "title": "Inventory Software for Distributors in Masatepe | Resoria",
+    "description": "Stock control for distributors in Masatepe. Distribuidora Cristal uses Mi Inventario; this page shows its local experience, not a case from another city."
   },
   "title": "Software for distributors in Masatepe",
-  "lede": "In Masatepe, Distribuidora Cristal keeps stock with Mi Inventario. It is not the Managua case: the video and the example here are from this municipality.",
+  "lede": "Distributors in Masatepe can improve stock control with inventory software for distribution businesses. Distribuidora Cristal uses Mi Inventario to manage inventory; this page features its local experience rather than a case from another city.",
   "pains": [
     {
-      "title": "Does the Masatepe warehouse mix with the day’s sales?",
-      "text": "If the issue is not recorded, the next order leaves short."
+      "title": "Do the day’s sales sometimes get mixed with the goods that are still in the warehouse?",
+      "text": ""
     },
     {
-      "title": "Does the customer ask and you have to go count?",
-      "text": "The code saves you from opening cases to see if it is there."
+      "title": "When a customer asks if you have a product, can you check the stock without opening several boxes?",
+      "text": ""
     },
     {
-      "title": "Do you want the local example?",
-      "text": "Cristal is the distributor on this page."
+      "title": "When the truck comes back from the route with goods, is it clear whether it was a return, a damaged product, or something that did not sell?",
+      "text": ""
     }
   ],
   "proofTitle": "A distributor in Masatepe",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Which distributor in Masatepe uses it?",
-      "a": "Distribuidora Cristal."
+      "q": "Can I control deliveries to pulperías and shops in Masatepe?",
+      "a": "Yes. Each sale can stay with the customer’s name. Distribuidora Cristal, in Masatepe, already uses the system."
     },
     {
-      "q": "Is that video from Masatepe?",
-      "a": "Yes. It is Cristal, in Masatepe."
+      "q": "Can I track goods that leave for nearby communities?",
+      "a": "Yes. You record the exit or the sale, and stock drops."
     },
     {
-      "q": "Can I separate a wholesale price?",
-      "a": "Yes. The product can carry a counter price and a wholesale price."
+      "q": "How do I record returnable containers or products?",
+      "a": "A returnable container can be tracked as a product with its quantity. Delivery and return of the container is defined at installation."
+    },
+    {
+      "q": "Can I review each customer’s frequent orders?",
+      "a": "Sales are recorded. History by customer is confirmed at installation."
+    },
+    {
+      "q": "Can I charge part of an invoice and leave a balance pending?",
+      "a": "The sale can stay on credit with the customer. Charging part and leaving the rest is confirmed at installation."
+    },
+    {
+      "q": "Can I control goods damaged during transport?",
+      "a": "Yes. Damaged goods are removed from inventory so they are not confused with a sale."
+    },
+    {
+      "q": "Can I prepare a route with several customers?",
+      "a": "Yes. You review stock and record each customer’s sales when charging."
+    },
+    {
+      "q": "Can I check stock before going out to sell?",
+      "a": "Yes. Stock is checked in the system before loading."
+    },
+    {
+      "q": "Can I record deliveries to pulperías and small shops in Masatepe?",
+      "a": "Yes. Each shop can stay as a customer and its sales stay recorded."
+    },
+    {
+      "q": "Can I control returns when the truck comes back from delivering in Masatepe and nearby communities?",
+      "a": "Yes. What comes back is recorded and returns to stock."
     }
   ],
   "related": [
@@ -52,6 +80,10 @@
     {
       "slug": "software-for-distributors-managua",
       "label": "Software for distributors in Managua"
+    },
+    {
+      "slug": "software-for-distributors-nicaragua",
+      "label": "Software for distributors in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-distribuidoras-masatepe",

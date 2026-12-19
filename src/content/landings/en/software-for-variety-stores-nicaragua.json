@@ -2,39 +2,67 @@
   "slug": "software-for-variety-stores-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for variety stores in Nicaragua | Resoria",
-    "description": "Variety-store software for Nicaragua. Many products, one register price, and installation in your shop."
+    "title": "POS System for Variety Stores in Nicaragua | Resoria",
+    "description": "POS system for variety stores in Nicaragua. Mi Inventario is set up with school supplies, care items, candy and accessories, records sales and keeps inventory organized."
   },
   "title": "Software for variety stores in Nicaragua",
-  "lede": "Variety stores in Nicaragua sell a bit of everything. This page is about installing Mi Inventario in that shop, with your products, without pretending another trade’s video is yours.",
+  "lede": "Improve retail control with a POS system for variety stores in Nicaragua. Mi Inventario can be configured with the products you sell, from school supplies and personal care items to candy and accessories. Record sales and keep stock organized in one system.",
   "pains": [
     {
-      "title": "Too many products for one notebook?",
-      "text": "The small item sells and nobody notes that it ran out."
+      "title": "Do you sell some products by the unit and also by the pack, and find it hard to keep the stock straight?",
+      "text": ""
     },
     {
-      "title": "Do you sell in a town with no nearby demo?",
-      "text": "Installation is arranged on WhatsApp across the country."
+      "title": "Do you notice that pencils, batteries, or envelopes ran out only when a customer comes to ask for them?",
+      "text": ""
     },
     {
-      "title": "Do two people charge different prices?",
-      "text": "With the price in the system, the register uses the same number."
+      "title": "When you change the price of a product, do you also update it at the register to avoid charging the previous price?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Do you leave it in my variety store?",
-      "a": "Yes. We load products or help you load them with prices."
+      "q": "Can I sell school supplies by the unit and by the pack?",
+      "a": "Yes. The unit and the pack are recorded as different sizes, each with its price and quantity."
     },
     {
-      "q": "Can I search without a barcode?",
-      "a": "Yes. By name, or by code if it has one."
+      "q": "Can I handle seasonal products such as Christmas or school items?",
+      "a": "Yes. You put them in their category and review sales for that season."
     },
     {
-      "q": "Is there a variety-store video?",
-      "a": "Not yet. That is why we do not show another business here."
+      "q": "How do I avoid mixing up items that look alike?",
+      "a": "Each one has a name, code, and category. At the register you search for the right one before charging."
+    },
+    {
+      "q": "Can I control goods from different suppliers?",
+      "a": "Yes. You record the purchase and stock stays updated."
+    },
+    {
+      "q": "Can I sell on credit to regular customers?",
+      "a": "Yes. A credit sale stays with the customer’s name."
+    },
+    {
+      "q": "Can I see which products I should restock before they run out?",
+      "a": "Yes. You see stock and the low-stock alerts."
+    },
+    {
+      "q": "Can I use a computer I already have?",
+      "a": "That computer is reviewed first to confirm it can run the system."
+    },
+    {
+      "q": "Can I print receipts for my customers?",
+      "a": "Yes, with a compatible thermal printer."
+    },
+    {
+      "q": "Can I prepare inventory for the school-supplies season?",
+      "a": "Yes. You review which supplies sold and how many are left before buying again."
+    },
+    {
+      "q": "Can I record imported items with different codes?",
+      "a": "Yes. Each product stores its code and name, and at the register you search by either one."
     }
   ],
   "related": [

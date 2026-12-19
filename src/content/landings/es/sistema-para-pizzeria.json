@@ -2,23 +2,23 @@
   "slug": "sistema-para-pizzeria",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para pizzería | Resoria",
-    "description": "Sistema para pizzería. Tamaño, extras y si la pizza es de mesa o para llevar, en la misma comanda."
+    "title": "Sistema POS para pizzerías | Easy Restaurant",
+    "description": "Organiza tamaños, extras y pedidos de mesa o para llevar con un sistema POS para pizzerías. Easy Restaurant deja cada orden asociada a su forma de servicio hasta el cobro."
   },
   "title": "Sistema para pizzería",
-  "lede": "Una pizzería mezcla mesa y para llevar. Easy Restaurant anota el tamaño, lo que va encima y si esa orden se come ahí o sale en caja.",
+  "lede": "Gestiona pedidos, tamaños y extras con un sistema POS para pizzerías. Easy Restaurant registra los ingredientes adicionales y permite identificar si cada orden corresponde a una mesa o es para llevar. Mantén el pedido asociado a la forma de servicio desde que se toma hasta que se cobra.",
   "pains": [
     {
-      "title": "¿El tamaño o el extra se pierde?",
-      "text": "Mitad y mitad o un ingrediente de más no cabe bien en un papel mojado."
+      "title": "Cuando alguien pide una pizza de dos sabores, ¿te cuesta dejar claro qué ingredientes van en cada mitad?",
+      "text": ""
     },
     {
-      "title": "¿Para llevar y mesa se cruzan?",
-      "text": "La pizza que espera en caja no es la misma que la de la mesa 4."
+      "title": "¿Alguna vez se ha confundido una pizza para llevar con el pedido de una mesa?",
+      "text": ""
     },
     {
-      "title": "¿La cocina no sabe cuál sale primero?",
-      "text": "Sin orden en pantalla, sale la que gritaron último."
+      "title": "¿Te ha pasado que agregan extra de queso u otro ingrediente, pero al cobrar se les olvida incluirlo?",
+      "text": ""
     }
   ],
   "proofTitle": "Recorrido de Easy Restaurant",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Puedo anotar tamaño y extras?",
-      "a": "Sí. La comanda lleva el detalle que cocina tiene que ver."
+      "q": "¿Puedo registrar pizzas de diferentes tamaños?",
+      "a": "Sí. Cada tamaño se carga como producto con su precio."
     },
     {
-      "q": "¿Separo para llevar de la mesa?",
-      "a": "Sí. Cada orden queda marcada con su destino."
+      "q": "¿Cómo manejo una pizza de dos sabores?",
+      "a": "La nota del pedido deja escrito qué va en cada mitad, para que cocina lo vea. Una opción automática de mitad y mitad se confirma al instalar."
     },
     {
-      "q": "¿Cocina ve cuál sigue?",
-      "a": "Sí. La pantalla muestra la cola, no un montón de papeles."
+      "q": "¿Puedo agregar ingredientes extra al pedido?",
+      "a": "Sí. El extra puede ir como producto con su precio o como nota en la orden."
+    },
+    {
+      "q": "¿Puedo diferenciar una pizza para llevar de una que se consume en el local?",
+      "a": "Sí. El pedido se marca para llevar o queda en la mesa."
+    },
+    {
+      "q": "¿Puedo controlar los pedidos pendientes de preparación?",
+      "a": "Sí. Cocina ve la cola de pedidos y marca cuando están listos."
+    },
+    {
+      "q": "¿Puedo vender bebidas y acompañamientos junto con la pizza?",
+      "a": "Sí. Bebidas, salsas y acompañamientos van en el mismo menú."
+    },
+    {
+      "q": "¿Cómo reviso cuáles sabores se venden más?",
+      "a": "Si cada sabor o pizza está como producto, el reporte muestra cuáles se venden más."
+    },
+    {
+      "q": "¿Puedo imprimir las órdenes para el área de preparación?",
+      "a": "Cocina ve la orden en pantalla. Imprimir en preparación se confirma con las impresoras de la pizzería."
     }
   ],
   "related": [

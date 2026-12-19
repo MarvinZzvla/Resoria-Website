@@ -2,23 +2,23 @@
   "slug": "sistema-para-distribuidoras-masatepe",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para distribuidoras en Masatepe | Resoria",
-    "description": "Sistema para distribuidoras en Masatepe. Distribuidora Cristal usa Mi Inventario en bodega y caja."
+    "title": "Software de inventario para distribuidoras en Masatepe | Resoria",
+    "description": "Control de existencias para distribuidoras en Masatepe. Distribuidora Cristal usa Mi Inventario; esta página muestra su experiencia local, no un caso de otra ciudad."
   },
   "title": "Sistema para distribuidoras en Masatepe",
-  "lede": "En Masatepe, Distribuidora Cristal lleva el stock con Mi Inventario. No es el mismo caso que una distribuidora de Managua: aquí el video y el ejemplo son de este municipio.",
+  "lede": "Las distribuidoras de Masatepe pueden llevar un mejor control de existencias con un sistema de inventario para distribuidoras. Distribuidora Cristal utiliza Mi Inventario para gestionar su stock; esta página presenta su experiencia local y no un caso de otra ciudad.",
   "pains": [
     {
-      "title": "¿La bodega de Masatepe se mezcla con la venta del día?",
-      "text": "Si la salida no se anota, el pedido siguiente sale incompleto."
+      "title": "¿A veces se mezclan las ventas del día con la mercancía que todavía está en bodega?",
+      "text": ""
     },
     {
-      "title": "¿El cliente pide y hay que ir a contar?",
-      "text": "El código evita abrir cajas para saber si queda."
+      "title": "Cuando un cliente pregunta si tienes un producto, ¿puedes revisar la existencia sin tener que abrir varias cajas?",
+      "text": ""
     },
     {
-      "title": "¿Quieres el ejemplo local?",
-      "text": "Cristal es la distribuidora de esta página."
+      "title": "Cuando el camión regresa de la ruta con mercancía, ¿queda claro si fue una devolución, un producto dañado o algo que no se vendió?",
+      "text": ""
     }
   ],
   "proofTitle": "Una distribuidora en Masatepe",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Qué distribuidora de Masatepe lo usa?",
-      "a": "Distribuidora Cristal."
+      "q": "¿Puedo controlar entregas a pulperías y comercios de Masatepe?",
+      "a": "Sí. Cada venta puede quedar con el nombre del cliente. Distribuidora Cristal, en Masatepe, ya usa el sistema."
     },
     {
-      "q": "¿Ese video es de Masatepe?",
-      "a": "Sí. Es de Cristal, en Masatepe."
+      "q": "¿Puedo llevar control de la mercancía que sale hacia comunidades cercanas?",
+      "a": "Sí. Registras la salida o la venta, y la existencia baja."
     },
     {
-      "q": "¿Puedo separar precio de mayoreo?",
-      "a": "Sí. El producto puede llevar precio de mostrador y de mayorista."
+      "q": "¿Cómo registro los envases o productos retornables?",
+      "a": "El envase retornable se puede llevar como producto con su cantidad. El control de entrega y devolución del envase se define al instalar."
+    },
+    {
+      "q": "¿Puedo revisar los pedidos frecuentes de cada cliente?",
+      "a": "Las ventas quedan registradas. El historial por cliente se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo cobrar una parte de una factura y dejar saldo pendiente?",
+      "a": "La venta puede quedar a crédito con el cliente. Cobrar una parte y dejar el resto se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar la mercancía que se daña durante el transporte?",
+      "a": "Sí. Lo dañado se baja del inventario para que no se confunda con una venta."
+    },
+    {
+      "q": "¿Puedo preparar una ruta con varios clientes?",
+      "a": "Sí. Revisas existencia y registras las ventas de cada cliente al cobrar."
+    },
+    {
+      "q": "¿Puedo consultar las existencias antes de salir a vender?",
+      "a": "Sí. La existencia se consulta en el sistema antes de cargar."
+    },
+    {
+      "q": "¿Puedo registrar entregas a pulperías y pequeños comercios de Masatepe?",
+      "a": "Sí. Cada comercio puede quedar como cliente y sus ventas quedan registradas."
+    },
+    {
+      "q": "¿Puedo controlar las devoluciones cuando el camión vuelve de repartir en Masatepe y comunidades cercanas?",
+      "a": "Sí. Lo que regresa se registra y vuelve a la existencia."
     }
   ],
   "related": [
@@ -52,6 +80,10 @@
     {
       "slug": "sistema-para-distribuidoras-managua",
       "label": "Sistema para distribuidoras en Managua"
+    },
+    {
+      "slug": "sistema-para-distribuidoras-nicaragua",
+      "label": "Sistema para distribuidoras en Nicaragua"
     }
   ],
   "alternateSlug": "software-for-distributors-masatepe",

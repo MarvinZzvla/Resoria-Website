@@ -2,23 +2,23 @@
   "slug": "sistema-para-panaderias-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para panaderías en Nicaragua | Resoria",
-    "description": "Sistema para panaderías en Nicaragua. Cobro por pieza en barra y mesas si las tienes."
+    "title": "Sistema POS para panaderías en Nicaragua | Easy Restaurant",
+    "description": "Sistema POS para panaderías en Nicaragua: cobro por pieza y ventas de primera hora. Easy Restaurant registra el mostrador y las mesas si también ofreces café."
   },
   "title": "Sistema para panaderías en Nicaragua",
-  "lede": "Para panaderías en Nicaragua que abren temprano y cobran por pieza. Easy Restaurant registra la venta de la mañana; si hay mesas para café, esas cuentas van aparte.",
+  "lede": "Equipa tu panadería en Nicaragua con un sistema POS para panaderías que facilita el cobro de pan por pieza y las ventas de primera hora. Easy Restaurant registra los pedidos en mostrador y permite separar las cuentas de las mesas cuando también ofreces café para consumir en el local.",
   "pains": [
     {
-      "title": "¿La mañana se cobra de memoria?",
-      "text": "Pan suelto y docena se anotan mal cuando la fila no para."
+      "title": "Cuando llega la fila de la mañana, ¿se te mezclan las cantidades de pan por unidad, media docena y docena?",
+      "text": ""
     },
     {
-      "title": "¿No hay un video de panadería cerca?",
-      "text": "Igual se instala. No usamos un restaurante como prueba falsa."
+      "title": "¿A veces preparas demasiado pan y al final del día te queda producto sin vender?",
+      "text": ""
     },
     {
-      "title": "¿Quieres el cierre de la mañana?",
-      "text": "El día queda en caja, no en un cuaderno de panes."
+      "title": "¿Llevas control de los descuentos del pan del día anterior o a veces se te olvida registrarlos al cobrar?",
+      "text": ""
     }
   ],
   "proofTitle": "Recorrido de Easy Restaurant",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Instalan en mi panadería?",
-      "a": "Sí. Coordinamos por WhatsApp y lo dejamos cobrando."
+      "q": "¿Puedo registrar el precio del pan por unidad y por bolsa?",
+      "a": "Sí. Cada forma de venta lleva su precio en córdobas."
     },
     {
-      "q": "¿Sirve solo con mostrador?",
-      "a": "Sí. Las mesas son opcionales."
+      "q": "¿Cómo puedo llevar control del pan que se queda al final del día?",
+      "a": "Las ventas del día quedan en el cierre. El pan producido y el que se descarta no se lleva como receta de producción; eso se confirma si la panadería lo necesita."
     },
     {
-      "q": "¿Es Easy Restaurant?",
-      "a": "Sí. Esta página está pensada para panadería, no para un salón de cena."
+      "q": "¿Puedo controlar pedidos de pan para pulperías o clientes mayoristas?",
+      "a": "La venta se puede registrar a nombre del cliente. Un pedido mayorista con entrega posterior se define con la panadería al instalar."
+    },
+    {
+      "q": "¿Puedo manejar precios diferentes para clientes mayoristas?",
+      "a": "Easy Restaurant cobra el precio del menú, con descuento o cupón si aplica. Un precio de mayoreo fijo por cliente es propio de Mi Inventario, no de este sistema de panadería."
+    },
+    {
+      "q": "¿Puedo saber cuánto se vendió de repostería frente al pan tradicional?",
+      "a": "Sí, si cada grupo está en su categoría. El reporte por categoría lo muestra."
+    },
+    {
+      "q": "¿Puedo registrar devoluciones de producto?",
+      "a": "Una devolución se corrige en la venta o en el inventario del programa completo. El procedimiento exacto se confirma al instalar."
+    },
+    {
+      "q": "¿El sistema sirve para una panadería que también tiene una pequeña tienda?",
+      "a": "Sí, si lo que vende la tienda se cobra como producto del menú. Si además necesitas stock, lotes y mayoreo de abarrotes, eso es Mi Inventario."
+    },
+    {
+      "q": "¿Puedo usarlo aunque mi negocio tenga una sola caja?",
+      "a": "Sí. Una panadería con una sola caja puede usarlo."
+    },
+    {
+      "q": "¿Puedo manejar precios de pan por unidad, bolsa y docena en córdobas?",
+      "a": "Sí. Cada presentación se carga con su precio en córdobas."
+    },
+    {
+      "q": "¿Puedo registrar pedidos grandes para pulperías, comedores o actividades?",
+      "a": "Sí. El pedido se registra y se cobra. El seguimiento de entrega se anota con el local."
     }
   ],
   "related": [

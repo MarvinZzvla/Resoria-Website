@@ -2,23 +2,23 @@
   "slug": "software-for-bakery",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for a bakery | Resoria",
-    "description": "Bakery software. Pieces, dozens, and a table check, in the same shift."
+    "title": "POS System for Bakeries | Easy Restaurant",
+    "description": "Charge bread by the piece and coffee tables with a POS system for bakeries. Easy Restaurant separates quick counter sales from tabs for customers who sit down."
   },
   "title": "Software for a bakery",
-  "lede": "A bakery sells by the piece at dawn and sometimes has tables for coffee. Easy Restaurant rings the bread at the counter and opens a separate check if someone sits down.",
+  "lede": "Speed up bread and pastry sales with a POS system for bakeries. Easy Restaurant lets you ring up items individually at the counter and manage separate tabs for customers who sit down for coffee. A solution for bakeries offering quick counter sales and table service.",
   "pains": [
     {
-      "title": "Are a single piece and a dozen written the same way?",
-      "text": "Charging loose bread from memory leaves small gaps that add up by noon."
+      "title": "Is a single piece of bread sometimes charged the same as a dozen because the prices are kept from memory?",
+      "text": ""
     },
     {
-      "title": "Does the table mix with the counter?",
-      "text": "A seated breakfast is not the same ticket as bread to go."
+      "title": "Do the orders of people having breakfast in the shop get mixed at the register with the orders of people who only buy bread to go?",
+      "text": ""
     },
     {
-      "title": "Do you notice what ran out mid-morning?",
-      "text": "Without a record, you restock by eye after the case is empty."
+      "title": "Has it happened that a customer asks for something from the display and only then you notice it is already gone?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "Can I charge by the piece?",
-      "a": "Yes. Each bread or portion has a price and lands in the register."
+      "q": "Can I sell bread by the piece, half dozen, and dozen?",
+      "a": "Yes. Each size is recorded with its price. There is no automatic conversion from the piece to the dozen."
     },
     {
-      "q": "What if I also serve tables?",
-      "a": "The table stays open. The counter keeps charging on its own."
+      "q": "Can I handle bakery and café products in the same system?",
+      "a": "Yes. Bread, pastry, and drinks can go on the same menu, by category."
     },
     {
-      "q": "Can I see the morning sales?",
-      "a": "The day sits in the close, not in a bread notebook."
+      "q": "How do I record products that are prepared every day?",
+      "a": "They stay on the menu and each sale is recorded, so you can see which ones move the most."
+    },
+    {
+      "q": "Can I discount yesterday’s bread?",
+      "a": "Yes. You can lower the price or apply a discount when charging."
+    },
+    {
+      "q": "Can I see which products sell more in the early hours?",
+      "a": "Reports show what sold in the period. The cut by exact morning hour is reviewed in the time report."
+    },
+    {
+      "q": "Can I control packaged products?",
+      "a": "Yes. The packaged item is recorded as its own product, with a price."
+    },
+    {
+      "q": "Can a small receipt be printed?",
+      "a": "Yes, with a compatible thermal printer."
+    },
+    {
+      "q": "Can I record counter sales and large orders?",
+      "a": "Yes. Both are charged in the system. A large order can carry a note to identify it."
     }
   ],
   "related": [

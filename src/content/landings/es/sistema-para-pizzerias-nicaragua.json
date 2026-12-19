@@ -2,23 +2,23 @@
   "slug": "sistema-para-pizzerias-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para pizzerías en Nicaragua | Resoria",
-    "description": "Sistema para pizzerías en Nicaragua. Mesa o para llevar, tamaño y extras en la comanda."
+    "title": "Sistema POS para pizzerías en Nicaragua | Easy Restaurant",
+    "description": "Sistema POS para pizzerías en Nicaragua: mesa, para llevar, tamaños y extras. Easy Restaurant se instala en tu local y el acompañamiento continúa por WhatsApp."
   },
   "title": "Sistema para pizzerías en Nicaragua",
-  "lede": "Si tu pizzería está en Nicaragua, Easy Restaurant anota tamaño, extras y si la orden es de mesa o para llevar. Lo instalamos en el local y el soporte sigue por WhatsApp.",
+  "lede": "Si tienes una pizzería en Nicaragua, organiza los pedidos de mesa y para llevar con un sistema POS para pizzerías. Easy Restaurant permite registrar tamaños y extras, instalar el sistema en tu local y continuar recibiendo acompañamiento por WhatsApp.",
   "pains": [
     {
-      "title": "¿Mesa y para llevar se cruzan en hora pico?",
-      "text": "Sin marcar el destino, cocina saca primero lo que gritaron más fuerte."
+      "title": "En las horas de más trabajo, ¿se te mezclan los pedidos de las mesas con los que son para llevar?",
+      "text": ""
     },
     {
-      "title": "¿El extra se pierde en el papel?",
-      "text": "Mitad y mitad o un queso de más no sobrevive a una comanda mojada."
+      "title": "¿Alguna vez una orden llega a cocina con el tamaño o tipo de masa poco claro y tienen que preguntarle otra vez al cliente?",
+      "text": ""
     },
     {
-      "title": "¿Quieres instalación en tu ciudad?",
-      "text": "Coordinamos por WhatsApp sin importar el departamento."
+      "title": "Cuando hay varios pedidos pendientes, ¿te cuesta saber cuál pizza debe salir primero?",
+      "text": ""
     }
   ],
   "proofTitle": "Recorrido de Easy Restaurant",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Lo dejan funcionando en mi pizzería?",
-      "a": "Sí. Instalamos y te acompañamos por WhatsApp."
+      "q": "¿Puedo manejar pedidos a domicilio y para recoger en el local?",
+      "a": "El pedido se puede marcar para llevar. Un flujo completo de domicilio, con repartidor, se confirma al instalar. No es una app de delivery."
     },
     {
-      "q": "¿Puedo marcar para llevar aparte de la mesa?",
-      "a": "Sí. Cada orden lleva su destino."
+      "q": "¿Puedo registrar la dirección y el teléfono del cliente?",
+      "a": "Puedes crear un pedido a nombre del cliente. Guardar dirección y teléfono como ficha de entrega se confirma si la pizzería lo necesita."
     },
     {
-      "q": "¿Hay un video de pizzería?",
-      "a": "Todavía no. Por eso aquí solo mostramos el recorrido del sistema, no un local de otro rubro."
+      "q": "¿Cómo controlo los pedidos que salen con repartidores?",
+      "a": "La venta queda registrada. El control de qué repartidor salió con cada pedido se define con el local; el sistema no asigna repartidores."
+    },
+    {
+      "q": "¿Puedo configurar precios diferentes por tamaño y especialidad?",
+      "a": "Sí. Cada tamaño y cada pizza lleva su precio."
+    },
+    {
+      "q": "¿Puedo agregar promociones de dos pizzas?",
+      "a": "Puedes cargar la promoción como producto con su precio, o aplicar un descuento al cobrar."
+    },
+    {
+      "q": "¿Puedo saber cuánto vendí en entregas frente a ventas en el local?",
+      "a": "Los pedidos para llevar quedan marcados. Un reporte separado de domicilio se confirma si esa marca alcanza para lo que necesitas ver."
+    },
+    {
+      "q": "¿El sistema puede funcionar en la red local de la pizzería?",
+      "a": "El pago único se instala en el equipo del local. Varios equipos en la misma red se revisan al instalar. El pago mensual usa internet."
+    },
+    {
+      "q": "¿Puedo recibir ayuda para instalar impresoras de cocina?",
+      "a": "Sí. En la instalación se revisa si las impresoras son compatibles. El plan con equipos incluye impresoras térmicas."
+    },
+    {
+      "q": "¿Puedo registrar pedidos a domicilio para diferentes barrios o municipios?",
+      "a": "La venta se puede registrar. Organizar pedidos por barrio o municipio no es un módulo aparte; se anota en el pedido si el local lo necesita."
+    },
+    {
+      "q": "¿Puedo configurar combos familiares y promociones de fin de semana?",
+      "a": "Sí. El combo se carga con su precio, y el precio se puede cambiar el fin de semana."
     }
   ],
   "related": [

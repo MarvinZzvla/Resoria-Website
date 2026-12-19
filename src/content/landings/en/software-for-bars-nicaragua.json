@@ -2,23 +2,23 @@
   "slug": "software-for-bars-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for bars in Nicaragua | Resoria",
-    "description": "Bar software for Nicaragua. Open tabs, rounds to the bar, and installation in your venue."
+    "title": "POS System for Bars in Nicaragua | Easy Restaurant",
+    "description": "POS system for bars in Nicaragua: tables, open tabs and orders to the bar. Easy Restaurant is installed at the venue, with continued support through WhatsApp."
   },
   "title": "Software for bars in Nicaragua",
-  "lede": "For bars in Nicaragua that charge by the round and leave the tab open until the end. Easy Restaurant is installed on site; support continues on WhatsApp.",
+  "lede": "Find a POS system for bars in Nicaragua that helps manage tables and open tabs. Easy Restaurant lets staff add rounds to each table's bill and send orders to the bar. On-site installation is available, with continued support through WhatsApp.",
   "pains": [
     {
-      "title": "Is your bar outside a city with a video?",
-      "text": "You do not need a filmed case in the same trade to leave it charging."
+      "title": "Has it happened that a group leaves and an unpaid check is left that nobody reviewed?",
+      "text": ""
     },
     {
-      "title": "Are tabs still open at close?",
-      "text": "Without a list in the system, a check can stay unpaid."
+      "title": "Is a premium drink sometimes charged as a regular one because not everyone remembers the prices?",
+      "text": ""
     },
     {
-      "title": "Do the bar and the floor miss each other?",
-      "text": "The ticket has to hit a screen, not only a shout."
+      "title": "When the bar is full, do orders reach the bar by word of mouth and end up being prepared differently?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Do you install in my city?",
-      "a": "Yes. We arrange the visit or remote start and WhatsApp support."
+      "q": "Can I set different prices for local and imported drinks?",
+      "a": "Yes. Each drink has its price and can go in its category."
     },
     {
-      "q": "Can a table stay open all night?",
-      "a": "Yes. Add rounds and charge when the guest closes."
+      "q": "How do I avoid forgetting drinks when charging?",
+      "a": "Each drink is added to the table check. Before charging, you review what was ordered."
     },
     {
-      "q": "Is this different from restaurant software?",
-      "a": "It is Easy Restaurant. This page is about bar tabs, not a lunch menu."
+      "q": "Can I handle happy hour promotions?",
+      "a": "You can change the price or apply a discount or coupon when charging. A price that changes by itself according to the hour is confirmed at installation."
+    },
+    {
+      "q": "Can I control beer and liquor stock?",
+      "a": "The full program keeps inventory by product: when the order is confirmed, the available quantity drops. It is not the same lot control as Mi Inventario."
+    },
+    {
+      "q": "Can I serve large groups on a single check?",
+      "a": "Yes. Consumption stays on the table, and tables can be joined if the group uses more than one."
+    },
+    {
+      "q": "Can orders be printed for the bar?",
+      "a": "The bar sees the order on screen. Printing at the bar is reviewed with the bar’s printers."
+    },
+    {
+      "q": "Can I review how much of each drink was sold?",
+      "a": "Yes. The best-selling products report shows the movement of each drink."
+    },
+    {
+      "q": "Does the system work for a bar that also serves food?",
+      "a": "Yes. Food and drinks go on the same menu, and the kitchen or the bar sees the order."
+    },
+    {
+      "q": "Can I set up the menu with local beers, imported drinks, and cocktails?",
+      "a": "Yes. The brands, sizes, and prices the bar sells in Nicaragua are recorded."
+    },
+    {
+      "q": "Can I handle special prices for events or promotion nights?",
+      "a": "You can update prices or apply a discount that night. The exact promotion rule is defined at installation."
     }
   ],
   "related": [

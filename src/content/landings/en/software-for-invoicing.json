@@ -2,23 +2,23 @@
   "slug": "software-for-invoicing",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for invoicing a sale in Nicaragua | Resoria",
-    "description": "Software to invoice the sale in your Nicaragua shop. Counter ticket or invoice. It does not send the invoice to the DGI."
+    "title": "Invoicing and POS System in Nicaragua | Resoria",
+    "description": "Charge sales at your business in Nicaragua, print receipts or invoices and record each day. A point-of-sale system, not DGI electronic invoicing."
   },
   "title": "Software for invoicing a sale in Nicaragua",
-  "lede": "Invoicing in Nicaragua, on this page, means charging the sale in the store, printing the ticket or invoice, and keeping the day’s record. It is not the DGI electronic invoice. The system changes if you charge tables or if you charge products.",
+  "lede": "Looking for a point-of-sale and invoicing system in Nicaragua? Process sales, print receipts or invoices, and keep a daily sales record from one checkout system. Choose the right setup for product sales at the counter or table service; this is not DGI electronic invoicing.",
   "pains": [
     {
-      "title": "Does the customer’s invoice come from a notebook?",
-      "text": "The paper is built by hand, with prices from memory."
+      "title": "Do you still make invoices by hand and have to look up the prices every time a customer buys?",
+      "text": ""
     },
     {
-      "title": "Do a restaurant and a shop invoice differently?",
-      "text": "At the table you charge the check. In the shop you charge the product and stock goes down."
+      "title": "If your business sells products and also offers services, can you keep the sales of both separately?",
+      "text": ""
     },
     {
-      "title": "Did someone ask for the DGI invoice?",
-      "text": "This system prints the invoice for the sale in the store. It does not send it to the DGI."
+      "title": "When a customer needs to review what they bought, can you give them a clear receipt without rebuilding the whole bill?",
+      "text": ""
     }
   ],
   "proofTitle": "Businesses already using it in Nicaragua",
@@ -86,16 +86,44 @@
   ],
   "faqs": [
     {
-      "q": "Is this the DGI electronic invoice?",
-      "a": "No. You print the ticket or the sale invoice. We do not send it to the DGI."
+      "q": "Can I create invoices with my business details?",
+      "a": "You can print the sale receipt. Which business details appear on that paper is confirmed when printing is set up."
     },
     {
-      "q": "Do a restaurant and a shop use the same system?",
-      "a": "No. Easy Restaurant is for food service. Mi Inventario is for products."
+      "q": "Can I record the customer’s name and details on the invoice?",
+      "a": "In Mi Inventario, a credit sale asks for the customer’s name. Other customer details on the receipt are confirmed at installation."
     },
     {
-      "q": "Can I see businesses that already invoice this way?",
-      "a": "Yes. This page has videos of restaurants and of shops in Nicaragua."
+      "q": "Can I add several products to the same invoice?",
+      "a": "Yes. A sale can include several products and quantities, and the receipt shows that detail."
+    },
+    {
+      "q": "Can I correct an invoice if I entered a product by mistake?",
+      "a": "A sale charged wrong is corrected with the system procedure. A closed record should not be changed without a trace. Permission to correct is confirmed at installation."
+    },
+    {
+      "q": "Can I review sales for a specific day or month?",
+      "a": "Yes. Reports show sales for the day or the period you choose."
+    },
+    {
+      "q": "Can I handle cash sales and credit sales?",
+      "a": "In Mi Inventario, yes: cash or credit with the customer’s name. Easy Restaurant charges the check for what was consumed."
+    },
+    {
+      "q": "Does the system generate tax invoices authorized by the DGI?",
+      "a": "No. The ticket or invoice for the sale in the shop is printed. Nothing is sent to the DGI, and it is not an electronic invoice."
+    },
+    {
+      "q": "Can I print receipts on a thermal printer?",
+      "a": "Yes, if the printer is compatible and printing is configured."
+    },
+    {
+      "q": "Does an invoice printed by the system automatically meet DGI requirements?",
+      "a": "No. Printing a receipt does not turn it into an authorized tax invoice. That has to be confirmed separately against DGI requirements."
+    },
+    {
+      "q": "Can I adapt receipts to my company’s business details in Nicaragua?",
+      "a": "The available printing can be configured. Tax requirements are checked before that paper is used as an official document."
     }
   ],
   "related": [

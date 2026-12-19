@@ -2,23 +2,23 @@
   "slug": "sistema-para-tiendas-de-ropa-boaco",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para tiendas de ropa en Boaco | Resoria",
-    "description": "Sistema para tiendas de ropa en Boaco. Cardova Kids usa Mi Inventario para cobrar la prenda."
+    "title": "Sistema POS para tiendas de ropa en Boaco | Resoria",
+    "description": "Sistema POS para tiendas de ropa en Boaco. Cardova Kids usa Mi Inventario para registrar prendas y actualizar existencias con cada venta de este comercio local."
   },
   "title": "Sistema para tiendas de ropa en Boaco",
-  "lede": "En Boaco, Cardova Kids lleva la ropa con Mi Inventario. El ejemplo de esta página es esa tienda, no un local de otra ciudad ni de otro rubro.",
+  "lede": "Si tienes una tienda de ropa en Boaco, conoce este sistema POS para tiendas de ropa. Cardova Kids utiliza Mi Inventario para registrar sus prendas y actualizar las existencias con cada venta. Esta página presenta el ejemplo de un comercio local de Boaco.",
   "pains": [
     {
-      "title": "¿En Boaco la talla se va y no se anota?",
-      "text": "El cliente pregunta y hay que adivinar si queda."
+      "title": "Cuando un cliente pregunta por una talla, ¿puedes saber rápido si todavía la tienes o te toca revisar todo el perchero?",
+      "text": ""
     },
     {
-      "title": "¿El precio de la etiqueta no es el de caja?",
-      "text": "Se discute el número con la prenda ya en la bolsa."
+      "title": "¿Te ha pasado que la etiqueta muestra un precio, pero en caja aparece otro?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver la tienda de Boaco?",
-      "text": "Cardova Kids es el video."
+      "title": "Cuando termina una temporada, ¿sabes qué tallas y modelos se quedaron sin vender para decidir qué hacer con ellos?",
+      "text": ""
     }
   ],
   "proofTitle": "Una tienda de ropa en Boaco",
@@ -32,22 +32,54 @@
   ],
   "faqs": [
     {
-      "q": "¿Qué tienda de Boaco lo usa?",
-      "a": "Cardova Kids."
+      "q": "¿Puedo saber si todavía tengo una talla específica sin revisar todo el perchero?",
+      "a": "Sí, si esa talla está registrada. Consultas la cantidad en el catálogo."
     },
     {
-      "q": "¿El video es de Boaco?",
-      "a": "Sí. Es de esa tienda de ropa."
+      "q": "¿Puedo registrar prendas que llegan en diferentes colores?",
+      "a": "Sí. Cada color va como producto aparte, con su cantidad."
     },
     {
-      "q": "¿Sirve si vendo pocas tallas?",
-      "a": "Sí. Cada pieza que cargues baja cuando se vende."
+      "q": "¿Cómo controlo los cambios entre tallas?",
+      "a": "Bajas la talla que entregas y subes la que el cliente devolvió."
+    },
+    {
+      "q": "¿Puedo identificar ropa que lleva meses sin venderse?",
+      "a": "Sí. El reporte de ventas muestra qué prendas casi no se movieron en ese período."
+    },
+    {
+      "q": "¿Puedo manejar precios especiales para liquidaciones?",
+      "a": "Sí. Cambias el precio de esas prendas mientras dure la liquidación."
+    },
+    {
+      "q": "¿Puedo registrar accesorios junto con la ropa?",
+      "a": "Sí. Bolsos, cinturones y gorras van como productos aparte."
+    },
+    {
+      "q": "¿Puedo revisar cuánto vendió cada empleado?",
+      "a": "Las ventas quedan registradas. El corte por empleado se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo comenzar con un inventario que ya tengo en Excel?",
+      "a": "Se revisa el archivo al instalar. Si las columnas sirven, se ve cómo cargar esos datos."
+    },
+    {
+      "q": "¿Puedo llevar el inventario de una tienda de ropa pequeña en Boaco sin comprar varios equipos?",
+      "a": "Sí. Puede empezar con un equipo. Cardova Kids, en Boaco, es la tienda de ropa que ya usa el sistema."
+    },
+    {
+      "q": "¿Puedo registrar prendas que compro a proveedores de Managua y otros departamentos?",
+      "a": "Sí. Registras la compra, el proveedor y la cantidad que llegó."
     }
   ],
   "related": [
     {
       "slug": "sistema-para-tienda-de-ropa",
       "label": "Sistema para tienda de ropa"
+    },
+    {
+      "slug": "sistema-para-tiendas-de-ropa-nicaragua",
+      "label": "Sistema para tiendas de ropa en Nicaragua"
     }
   ],
   "alternateSlug": "software-for-clothing-stores-boaco",

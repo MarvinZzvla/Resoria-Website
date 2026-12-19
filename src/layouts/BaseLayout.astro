@@ -10,6 +10,11 @@ import { whatsappUrl } from '../lib/whatsapp';
 import { genericWhatsAppMessage } from '../lib/whatsapp-message';
 import '../styles/global.css';
 
+interface BreadcrumbItem {
+  name: string;
+  path: string;
+}
+
 interface Props {
   content: SiteContent;
   pageSeo?: { title: string; description: string };
@@ -18,9 +23,21 @@ interface Props {
   hideHeader?: boolean;
   /** Prefilled WhatsApp message for this page. Defaults to a generic interest line. */
   whatsappText?: string;
+  /** Product IDs whose SoftwareApplication schema belongs on this page. */
+  softwareProductIds?: string[];
+  breadcrumbs?: BreadcrumbItem[];
 }
 
-const { content, pageSeo, canonicalPath, alternatePath, hideHeader = false, whatsappText } = Astro.props;
+const {
+  content,
+  pageSeo,
+  canonicalPath,
+  alternatePath,
+  hideHeader = false,
+  whatsappText,
+  softwareProductIds = [],
+  breadcrumbs = [],
+} = Astro.props;
 const siteUrl = Astro.site?.href.replace(/\/$/, '') ?? SITE_ORIGIN;
 const legalPaths = getLegalPaths(content.locale);
 const whatsappNumber = content.contactSection.contactInfo.whatsapp;
@@ -43,29 +60,45 @@ const organizationSchema = {
   sameAs: [],
 };
 
-const softwareSchemas = content.products.map((product) => ({
-  '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: product.name,
-  applicationCategory: 'BusinessApplication',
-  operatingSystem: 'Web, Windows',
-  description: product.description,
-  offers: product.plans.map((plan) => ({
-    '@type': 'Offer',
-    name: plan.name,
-    price: plan.price.replace(/[$,]/g, ''),
-    priceCurrency: 'USD',
-    description: plan.features.join('. '),
-    url: absoluteUrl(sitePath(`${content.locale}/#${content.contactSection.id}`), siteUrl),
-  })),
-  provider: {
-    '@type': 'Organization',
-    name: 'Resoria',
-    url: absoluteUrl(sitePath(`${content.locale}/`), siteUrl),
-  },
-}));
+const softwareSchemas = content.products
+  .filter((product) => softwareProductIds.includes(product.id))
+  .map((product) => ({
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: product.name,
+    applicationCategory: 'BusinessApplication',
+    operatingSystem: 'Web, Windows',
+    description: product.description,
+    offers: product.plans.map((plan) => ({
+      '@type': 'Offer',
+      name: plan.name,
+      price: plan.price.replace(/[$,]/g, ''),
+      priceCurrency: 'USD',
+      description: plan.features.join('. '),
+      url: absoluteUrl(sitePath(`${content.locale}/#${content.contactSection.id}`), siteUrl),
+    })),
+    provider: {
+      '@type': 'Organization',
+      name: 'Resoria',
+      url: absoluteUrl(sitePath(`${content.locale}/`), siteUrl),
+    },
+  }));
 
-const jsonLd = [organizationSchema, ...softwareSchemas];
+const breadcrumbSchema =
+  breadcrumbs.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: breadcrumbs.map((item, index) => ({
+          '@type': 'ListItem',
+          position: index + 1,
+          name: item.name,
+          item: absoluteUrl(item.path, siteUrl),
+        })),
+      }
+    : null;
+
+const jsonLd = [organizationSchema, ...softwareSchemas, ...(breadcrumbSchema ? [breadcrumbSchema] : [])];
 ---
 
 <!doctype html>

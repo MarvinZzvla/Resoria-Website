@@ -24,6 +24,7 @@ export interface SuccessStory {
   title: string;
   quote: string;
   author: string;
+  publishedAt?: string;
 }
 
 export interface CompareRow {

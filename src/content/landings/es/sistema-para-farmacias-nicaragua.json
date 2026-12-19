@@ -2,39 +2,67 @@
   "slug": "sistema-para-farmacias-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para farmacias en Nicaragua | Resoria",
-    "description": "Sistema para farmacias en Nicaragua. Lo instalamos en tu farmacia: stock, vencimiento y caja."
+    "title": "Sistema POS para farmacias en Nicaragua | Resoria",
+    "description": "Sistema POS para farmacias en Nicaragua. Mi Inventario se instala en tu local, se configura con tus productos y actualiza existencias al cobrar. El soporte sigue por WhatsApp."
   },
   "title": "Sistema para farmacias en Nicaragua",
-  "lede": "Esta página es para farmacias en cualquier ciudad de Nicaragua. Mi Inventario se instala en el local, con tus productos, y el acompañamiento sigue por WhatsApp después de dejarlo cobrando.",
+  "lede": "Moderniza el punto de venta de tu farmacia con un sistema POS para farmacias en Nicaragua. Mi Inventario se instala en tu local y se configura con tus productos para registrar las ventas y actualizar las existencias. La atención y el acompañamiento continúan por WhatsApp después de la instalación.",
   "pains": [
     {
-      "title": "¿Tu farmacia no está en una ciudad con video?",
-      "text": "No hace falta un caso filmado en tu municipio para instalar el mismo sistema."
+      "title": "¿Tienes medicamentos del mismo tipo con fechas de vencimiento diferentes y te cuesta identificar cuál deberías vender primero?",
+      "text": ""
     },
     {
-      "title": "¿Quieres que quede cargado, no solo instalado?",
-      "text": "Coordinamos la carga inicial de productos y precios."
+      "title": "Cuando un cliente pregunta por un medicamento, ¿puedes confirmar rápido si hay existencia o tienes que ir a revisar a bodega?",
+      "text": ""
     },
     {
-      "title": "¿El personal de turno cambia?",
-      "text": "Cada venta queda en caja, aunque cobre otra persona."
+      "title": "¿Al cambiar de turno sabes exactamente qué medicamentos se vendieron y cuáles quedan disponibles?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Lo instalan en mi ciudad?",
-      "a": "Sí. Coordinamos por WhatsApp y lo dejamos funcionando en la farmacia."
+      "q": "¿Puedo controlar medicamentos por lote?",
+      "a": "Sí. Mi Inventario registra lote y fecha de vencimiento en el producto que lo necesita."
     },
     {
-      "q": "¿Es el mismo sistema en todo el país?",
-      "a": "Sí. Cambian tus productos, no el programa."
+      "q": "¿Cómo puedo evitar vender primero un medicamento que vence después?",
+      "a": "Ves qué está por vencer y despachas con ese dato a la vista. El sistema no elige solo el lote que vence primero."
     },
     {
-      "q": "¿Puedo llevar vencimiento desde el primer día?",
-      "a": "Sí. Lote y fecha se registran en el producto que lo necesite."
+      "q": "¿Puedo consultar existencias desde el mostrador?",
+      "a": "Sí. Buscas el producto y ves la cantidad disponible, sin ir a contar a bodega para cada consulta."
+    },
+    {
+      "q": "¿Puedo manejar medicamentos genéricos y de marca?",
+      "a": "Sí. Cada uno se registra por separado, con su presentación, precio y código."
+    },
+    {
+      "q": "¿Puedo imprimir comprobantes de venta?",
+      "a": "Sí, con una impresora compatible. No es la factura electrónica de la DGI."
+    },
+    {
+      "q": "¿Puedo controlar productos próximos a agotarse?",
+      "a": "Sí. Las alertas de stock bajo muestran lo que hay que reponer."
+    },
+    {
+      "q": "¿Puedo registrar diferentes usuarios para los turnos?",
+      "a": "Sí. El pago mensual permite varios dispositivos. Usuarios separados por turno se confirman al instalar."
+    },
+    {
+      "q": "¿El sistema garantiza el cumplimiento de la regulación farmacéutica nicaragüense?",
+      "a": "No. La farmacia confirma sus requisitos con la autoridad. El sistema apoya la venta y el inventario."
+    },
+    {
+      "q": "¿Puedo registrar medicamentos con nombres comerciales y genéricos que se venden en Nicaragua?",
+      "a": "Sí. Cada nombre y presentación queda en su propio registro. La farmacia valida que el dato del producto sea el correcto."
+    },
+    {
+      "q": "¿El sistema reemplaza los libros o reportes que exige el MINSA?",
+      "a": "No. Hay que confirmar con el MINSA qué registro exige. Mi Inventario no se presenta como reemplazo de esos libros."
     }
   ],
   "related": [

@@ -2,23 +2,23 @@
   "slug": "sistema-para-cafeteria",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para cafetería | Resoria",
-    "description": "Sistema para cafetería. Cobras en barra, anotas la mesa de adentro y ves el cierre de la mañana."
+    "title": "Sistema POS para cafeterías | Easy Restaurant",
+    "description": "Atiende mostrador y mesas con un sistema POS para cafeterías. Easy Restaurant cobra café y repostería en caja y deja abierta la cuenta de quien se sienta en el local."
   },
   "title": "Sistema para cafetería",
-  "lede": "En una cafetería el ritmo es de barra: café, repostería y alguna mesa adentro. Easy Restaurant cobra el mostrador y, si hay mesa, deja esa cuenta abierta aparte.",
+  "lede": "Atiende mostrador y mesas con un sistema POS para cafeterías. Easy Restaurant registra las ventas de café y repostería en caja y permite mantener una cuenta separada cuando el cliente consume en una mesa. Así puedes gestionar pedidos para llevar y consumo en el local.",
   "pains": [
     {
-      "title": "¿La fila de la mañana no espera?",
-      "text": "Anotar en papel con gente en la barra hace más lenta la caja."
+      "title": "En las mañanas, cuando se llena la cafetería, ¿te cuesta atender rápido mientras anotas cada café y sus extras?",
+      "text": ""
     },
     {
-      "title": "¿La mesa de adentro se mezcla con el mostrador?",
-      "text": "El café para llevar y la cuenta de la mesa no deberían ir en el mismo papel."
+      "title": "¿Se te mezclan los pedidos para llevar con los de las personas que están sentadas en las mesas?",
+      "text": ""
     },
     {
-      "title": "¿No sabes qué se vendió antes del mediodía?",
-      "text": "Sin cierre, el turno de la mañana se pierde en el del almuerzo."
+      "title": "¿Te gustaría saber cuánto vendiste en el turno de la mañana sin tener que revisar todas las cuentas al final del día?",
+      "text": ""
     }
   ],
   "proofTitle": "Recorrido de Easy Restaurant",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Sirve si casi todo se cobra en barra?",
-      "a": "Sí. El mostrador es la venta rápida y la mesa queda aparte cuando la hay."
+      "q": "¿Puedo registrar tamaños diferentes de una misma bebida?",
+      "a": "Sí. Cada tamaño se carga como un producto con su precio."
     },
     {
-      "q": "¿Puedo cargar un menú corto?",
-      "a": "Sí. Café, desayuno y lo que vendas, con su precio."
+      "q": "¿Se pueden agregar extras como leche, sirope o crema?",
+      "a": "Sí. El extra puede ir como producto o como nota en el pedido, según cómo lo cobre la cafetería."
     },
     {
-      "q": "¿El cierre separa la mañana?",
-      "a": "Ves las ventas del día. El turno queda registrado al cobrar."
+      "q": "¿Puedo separar pedidos para llevar de los que se consumen en el local?",
+      "a": "Sí. El pedido se puede marcar para llevar, aparte de la mesa."
+    },
+    {
+      "q": "¿Puedo atender rápido durante la hora del desayuno?",
+      "a": "Sí. Los productos y precios ya están cargados, así no hay que escribir ni sumar cada café a mano."
+    },
+    {
+      "q": "¿Puedo registrar productos que se venden por unidad, como repostería?",
+      "a": "Sí. Cada producto lleva su precio y se cobra en caja."
+    },
+    {
+      "q": "¿Cómo reviso cuánto vendí de café frente a otros productos?",
+      "a": "Organizas el menú por categorías y revisas el reporte de productos y el de categorías."
+    },
+    {
+      "q": "¿Puedo usar una impresora para los recibos?",
+      "a": "Sí, con una impresora térmica compatible. El plan con equipos incluye impresoras."
+    },
+    {
+      "q": "¿Puedo actualizar el menú del día?",
+      "a": "Sí. Cambias productos y precios cuando cambie lo que vende la cafetería."
     }
   ],
   "related": [

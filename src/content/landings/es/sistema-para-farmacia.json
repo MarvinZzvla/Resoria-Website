@@ -2,39 +2,59 @@
   "slug": "sistema-para-farmacia",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para farmacia | Resoria",
-    "description": "Sistema para farmacia. Existencia, vencimiento y precio de mostrador en cada venta."
+    "title": "Sistema POS para farmacias | Mi Inventario",
+    "description": "Controla ventas y existencias con un sistema POS para farmacias. Mi Inventario registra el producto, el precio de mostrador y descuenta del stock la unidad cobrada."
   },
   "title": "Sistema para farmacia",
-  "lede": "En una farmacia el mostrador no puede vender de memoria: el producto baja, la fecha importa y el precio tiene que ser el de hoy. Mi Inventario registra esa salida en el momento de cobrar.",
+  "lede": "Controla las ventas y existencias de tu farmacia con un sistema POS para farmacias. Mi Inventario registra cada producto vendido y su precio al momento del cobro, para que el personal consulte la información disponible y descuente del inventario la unidad que sale del mostrador.",
   "pains": [
     {
-      "title": "¿El estante y la caja no coinciden?",
-      "text": "Se vende una caja y el cuaderno sigue diciendo que hay."
+      "title": "¿Te ha pasado que vendes una caja de medicamento, pero en tus apuntes todavía aparece como disponible?",
+      "text": ""
     },
     {
-      "title": "¿Hay producto por vencer detrás de otro?",
-      "text": "Sin fecha registrada, te enteras cuando el cliente lo devuelve."
+      "title": "¿Llevas control de las fechas de vencimiento para vender primero los medicamentos que están próximos a vencer?",
+      "text": ""
     },
     {
-      "title": "¿El precio del antibiótico cambió y caja no?",
-      "text": "Cobrar el precio viejo se come el margen de esa venta."
+      "title": "Cuando cambia el precio de un medicamento, ¿actualizas la información para que en caja no sigan cobrando el precio anterior?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Puedo marcar vencimiento?",
-      "a": "Sí. Registras lote y fecha, y ves qué se acerca."
+      "q": "¿Puedo registrar la fecha de vencimiento de los medicamentos?",
+      "a": "Sí. El producto puede llevar lote y fecha de vencimiento, y ves lo que está por vencer."
     },
     {
-      "q": "¿La venta baja la existencia al cobrar?",
-      "a": "Sí. No hace falta un conteo aparte para esa salida."
+      "q": "¿Puedo diferenciar medicamentos con la misma marca pero distinta presentación?",
+      "a": "Sí. Cada presentación se registra como producto aparte, con su precio y su cantidad."
     },
     {
-      "q": "¿Sirve con código de barras?",
-      "a": "Sí. Pasas el código o buscas por nombre."
+      "q": "¿Puedo buscar un medicamento por nombre o código?",
+      "a": "Sí. Buscas por nombre o por código."
+    },
+    {
+      "q": "¿Puedo controlar medicamentos que requieren refrigeración?",
+      "a": "Puedes ponerlos en su categoría para encontrarlos. El control de temperatura del refrigerador sigue siendo un procedimiento de la farmacia."
+    },
+    {
+      "q": "¿Puedo registrar compras de diferentes laboratorios?",
+      "a": "Sí. Registras la compra y el proveedor, y la existencia sube."
+    },
+    {
+      "q": "¿Puedo saber cuáles medicamentos se venden con más frecuencia?",
+      "a": "Sí. El reporte de ventas muestra los productos con más movimiento."
+    },
+    {
+      "q": "¿Puedo manejar productos de cuidado personal además de medicamentos?",
+      "a": "Sí. El catálogo puede incluir higiene, cuidado personal y lo demás que venda la farmacia."
+    },
+    {
+      "q": "¿El sistema sustituye los controles sanitarios de la farmacia?",
+      "a": "No. Es una herramienta de ventas e inventario. La farmacia sigue cumpliendo los controles sanitarios que le corresponden."
     }
   ],
   "related": [

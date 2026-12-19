@@ -2,23 +2,23 @@
   "slug": "sistema-para-tienda-de-maquillaje",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para tienda de maquillaje | Resoria",
-    "description": "Sistema para tienda de maquillaje. Base, labial y brocha bajan de existencia al cobrar."
+    "title": "Sistema POS para tiendas de maquillaje | Resoria",
+    "description": "Administra ventas y existencias con un sistema POS para tiendas de maquillaje. Mi Inventario descuenta bases, labiales y brochas. Maquillarte Cardova, en Boaco, ya lo usa."
   },
   "title": "Sistema para tienda de maquillaje",
-  "lede": "Una tienda de maquillaje cobra el producto, no el servicio del salón. Mi Inventario baja la base, el labial o la brocha en el momento de la venta. Maquillarte Cardova, en Boaco, ya lo hace.",
+  "lede": "Administra las ventas y existencias de tu tienda con un sistema POS para tiendas de maquillaje. Mi Inventario descuenta cada producto vendido, desde bases y labiales hasta brochas y accesorios. Maquillarte Cardova, en Boaco, ya utiliza el sistema para gestionar sus productos en el punto de venta.",
   "pains": [
     {
-      "title": "¿El tono se vendió y sigue en el conteo?",
-      "text": "Ofreces un labial o una base que ya salió del estante."
+      "title": "¿Te ha pasado que una clienta pregunta por un tono de base y ya se terminó, aunque todavía aparece en tu inventario?",
+      "text": ""
     },
     {
-      "title": "¿Dos presentaciones se cobran al mismo precio?",
-      "text": "El mini y el tamaño grande no pueden vivir como un solo producto."
+      "title": "¿Llevas por separado los precios y las existencias de las presentaciones pequeñas y grandes de un mismo producto?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver la tienda, no un salón?",
-      "text": "Maquillarte Cardova es el caso. El video es de esa tienda en Boaco."
+      "title": "Cuando cambias los precios del maquillaje, ¿se actualizan también en caja para evitar cobrar los anteriores?",
+      "text": ""
     }
   ],
   "proofTitle": "Una tienda de maquillaje en Boaco",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Cada producto baja al venderse?",
-      "a": "Sí. La existencia de esa referencia se descuenta en caja."
+      "q": "¿Puedo llevar inventario por tono de base o labial?",
+      "a": "Sí. Cada tono se registra como producto aparte, con su cantidad y su precio."
     },
     {
-      "q": "¿Hay una tienda de maquillaje?",
-      "a": "Sí. Maquillarte Cardova, en Boaco, es el ejemplo."
+      "q": "¿Cómo diferencio tamaños pequeños y grandes de un cosmético?",
+      "a": "Cada presentación va como producto distinto, con su precio y su existencia."
     },
     {
-      "q": "¿Sirve si también vendo brochas y esponjas?",
-      "a": "Sí. Accesorio y cosmético van en el mismo inventario, cada uno con su precio."
+      "q": "¿Puedo controlar fechas de vencimiento de cosméticos?",
+      "a": "Sí. El producto puede llevar lote y fecha de vencimiento."
+    },
+    {
+      "q": "¿Puedo registrar marcas diferentes de maquillaje?",
+      "a": "Sí. La marca, el tono y la presentación quedan en el nombre o la categoría."
+    },
+    {
+      "q": "¿Puedo saber cuáles tonos se venden más?",
+      "a": "Sí. Si cada tono está registrado, el reporte muestra cuáles se venden más."
+    },
+    {
+      "q": "¿Puedo vender brochas, accesorios y productos para el cuidado de la piel?",
+      "a": "Sí. Todo eso puede ir en el mismo catálogo, cada uno con su precio."
+    },
+    {
+      "q": "¿Puedo utilizar un lector de códigos de barras?",
+      "a": "Sí, con un lector compatible."
+    },
+    {
+      "q": "¿Puedo actualizar precios cuando cambia el proveedor?",
+      "a": "Sí. Actualizas costo y precio de venta en la ficha."
     }
   ],
   "related": [

@@ -2,23 +2,23 @@
   "slug": "software-for-restaurant",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for a restaurant | Resoria",
-    "description": "Restaurant software: tables, kitchen tickets, and the shift close. Easy Restaurant on your floor."
+    "title": "POS System for Restaurants | Easy Restaurant",
+    "description": "Manage tables, kitchen tickets and checkout with Easy Restaurant, a POS system for restaurants that organizes orders and helps close each shift."
   },
   "title": "Software for a restaurant",
-  "lede": "A restaurant depends on a full dining room and a check that matches the order. Easy Restaurant keeps the ticket on the table, sends it to the kitchen, and closes the shift without a notebook.",
+  "lede": "Improve table, order, and checkout management with a POS system for restaurants. Easy Restaurant keeps each order linked to its table, sends tickets to the kitchen, and helps staff close checks and shifts. Manage service without adding orders by hand in a notebook.",
   "pains": [
     {
-      "title": "Does the kitchen get a different order?",
-      "text": "The waiter says one dish and the kitchen cooks another. At lunch that becomes a complaint."
+      "title": "Has it happened that the waiter takes the order to the kitchen and it is not clear what the customer asked for?",
+      "text": ""
     },
     {
-      "title": "Does a large table need a split check?",
-      "text": "Splitting plates by hand holds people who are ready to leave."
+      "title": "When a table asks to split the bill, do you end up adding by hand and taking longer to serve them?",
+      "text": ""
     },
     {
-      "title": "Does the drawer miss the shift?",
-      "text": "Several people charging without one record leave a gap at close."
+      "title": "At the end of the day, do you check the cash and not know where the missing or extra money came from?",
+      "text": ""
     }
   ],
   "proofTitle": "Restaurants already using it",
@@ -56,16 +56,36 @@
   ],
   "faqs": [
     {
-      "q": "If a waiter picks the wrong table, does the kitchen see it?",
-      "a": "The order stays on the table. A correction shows up in the kitchen."
+      "q": "Can I send orders straight to the kitchen?",
+      "a": "Yes. The order stays with the table and the kitchen sees it on the screen, without a handwritten ticket."
     },
     {
-      "q": "Can I split one table’s bill?",
-      "a": "Yes. Charge by person or by dish without rewriting the ticket."
+      "q": "Can I handle several tables at the same time?",
+      "a": "Yes. Each table can keep its check open, with what was ordered, until it is paid."
     },
     {
-      "q": "Do I know what the shift sold?",
-      "a": "Yes. The close shows the day’s sales, not a total from memory."
+      "q": "Can the bill be split among several people?",
+      "a": "Yes. When charging, you can split the bill into several payments, without redoing the total by hand."
+    },
+    {
+      "q": "Can I add special notes to a dish?",
+      "a": "Yes. You can note a change, such as removing an ingredient, so the kitchen sees it on the order."
+    },
+    {
+      "q": "Does the system track each waiter’s sales?",
+      "a": "The one-time payment does not limit users. A sales report split by waiter is confirmed at installation, depending on how the restaurant works."
+    },
+    {
+      "q": "Can I see which dishes sell the most?",
+      "a": "Yes. Reports show the products with the most movement in the period you choose."
+    },
+    {
+      "q": "How do I avoid charging different prices for the same dish?",
+      "a": "The price stays on the menu. The register charges that price, not one from memory."
+    },
+    {
+      "q": "Can I review how much was sold during a shift?",
+      "a": "Yes. The cash close and the reports show the sales for the day or the period."
     }
   ],
   "related": [

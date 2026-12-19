@@ -2,23 +2,23 @@
   "slug": "sistema-para-barberias-masaya",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para barberías en Masaya | Resoria",
-    "description": "Sistema para barberías en Masaya. Barbershop Benthi cobra con Mi Inventario."
+    "title": "Sistema POS para barberías en Masaya | Resoria",
+    "description": "Gestiona cobros por cortes y productos en tu barbería en Masaya. Barbershop Benthi ya utiliza Mi Inventario para registrar sus ventas."
   },
   "title": "Sistema para barberías en Masaya",
-  "lede": "En Masaya, Barbershop Benthi ya cobra con Mi Inventario. Esta página es de ese municipio: el video es de Benthi, no de otro tipo de negocio.",
+  "lede": "¿Tienes una barbería en Masaya? Conoce este sistema POS para barberías y gestiona en caja los cobros por cortes y productos de cuidado personal. Barbershop Benthi, en Masaya, utiliza Mi Inventario; el ejemplo de esta página corresponde a un negocio real del municipio.",
   "pains": [
     {
-      "title": "¿En Masaya el sábado se llena la silla?",
-      "text": "Cobrar en un cuaderno con la fila afuera deja servicios sin anotar."
+      "title": "Los sábados, cuando se llena la barbería, ¿se te acumulan los cobros y cuesta llevar el control de cada servicio?",
+      "text": ""
     },
     {
-      "title": "¿Vendes producto además del corte?",
-      "text": "Esa salida tiene que bajar del estante el mismo día."
+      "title": "Además de los cortes, ¿vendes ceras o shampoos y a veces se te olvida registrar esas ventas?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver la barbería, no un catálogo genérico?",
-      "text": "El video de esta página es Benthi."
+      "title": "¿Cada barbero lleva sus propias cuentas y después tienes que juntar todos los números para cerrar el día?",
+      "text": ""
     }
   ],
   "proofTitle": "Una barbería en Masaya",
@@ -32,22 +32,54 @@
   ],
   "faqs": [
     {
-      "q": "¿Qué barbería de Masaya lo usa?",
-      "a": "Barbershop Benthi."
+      "q": "¿Puedo registrar varios barberos trabajando al mismo tiempo?",
+      "a": "Sí. Los servicios se cobran en el sistema. Identificar a cada barbero en cada cobro se confirma al instalar."
     },
     {
-      "q": "¿El video es de Masaya?",
-      "a": "Sí. Es de ese local."
+      "q": "¿Puedo manejar precios diferentes según el tipo de corte?",
+      "a": "Sí. Cada tipo de corte lleva su precio."
     },
     {
-      "q": "¿Me sirve si mi barbería es de una sola silla?",
-      "a": "Sí. Cajas y productos se registran igual."
+      "q": "¿Puedo controlar las ventas de ceras, pomadas y shampoos?",
+      "a": "Sí. Esos productos bajan del inventario al venderse."
+    },
+    {
+      "q": "¿Puedo revisar cuánto produjo cada silla durante el sábado?",
+      "a": "Las ventas del sábado quedan registradas. El corte por silla o por barbero se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo llevar un registro de gastos de la barbería?",
+      "a": "Las compras de producto quedan registradas. Un registro de otros gastos se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo actualizar los precios cuando sube el costo de los productos?",
+      "a": "Sí. Cambias el precio de venta en el catálogo."
+    },
+    {
+      "q": "¿Puedo usar una impresora pequeña para los recibos?",
+      "a": "Sí, con una impresora térmica compatible."
+    },
+    {
+      "q": "¿Puedo agregar nuevos servicios sin perder los registros anteriores?",
+      "a": "Sí. Agregas el servicio nuevo y las ventas anteriores se quedan en el historial."
+    },
+    {
+      "q": "¿Puedo organizar los servicios de varios barberos en una barbería de Masaya?",
+      "a": "Sí. Barbershop Benthi, en Masaya, usa Mi Inventario para productos y ventas del día."
+    },
+    {
+      "q": "¿Puedo registrar productos de barbería que vendo a mis clientes en Masaya?",
+      "a": "Sí. Esos productos se cargan en el catálogo y la existencia baja cuando se venden."
     }
   ],
   "related": [
     {
       "slug": "sistema-para-barberia",
       "label": "Sistema para barbería"
+    },
+    {
+      "slug": "sistema-para-barberias-nicaragua",
+      "label": "Sistema para barberías en Nicaragua"
     }
   ],
   "alternateSlug": "software-for-barbershops-masaya",

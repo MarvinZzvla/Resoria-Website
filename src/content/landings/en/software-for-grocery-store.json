@@ -2,39 +2,59 @@
   "slug": "software-for-grocery-store",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a grocery store | Resoria",
-    "description": "Grocery software. Rice, oil, and soap with a price and a quantity when you charge."
+    "title": "POS System for Grocery Stores | Mi Inventario",
+    "description": "Manage sales and stock with a POS system for grocery stores. Mi Inventario stores the selling price and deducts the quantity charged for goods sold by the bag, pound or unit."
   },
   "title": "Software for a grocery store",
-  "lede": "A grocery store buys by the sack and sells by the bag, the pound, or the unit. Mi Inventario stores the price of what you actually charge and lowers that quantity on each sale.",
+  "lede": "Manage grocery sales and stock with a POS system for grocery stores. Track goods purchased by the sack and sold by the bag, pound, or unit; Mi Inventario stores each selling price and deducts the quantity sold whenever you check out a customer.",
   "pains": [
     {
-      "title": "Does the sack come in and the bag leave with no record?",
-      "text": "The notebook cannot keep up with the shelf."
+      "title": "Is it hard to keep track of what comes in by the sack and goes out by the bag or by the unit?",
+      "text": ""
     },
     {
-      "title": "Do sugar or oil run out with the customer in front of you?",
-      "text": "The gap shows up late, when there is nothing left to hand over."
+      "title": "Has it happened that a customer asks for rice, oil, or another product and you no longer have it in stock?",
+      "text": ""
     },
     {
-      "title": "Did the staple go up and the register did not?",
-      "text": "Last week’s price gets charged and the margin leaves with that sale."
+      "title": "If the supplier changes their prices, can you easily update the selling price so you do not lose margin?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "I buy the sack and sell the pound. How do I track it?",
-      "a": "Record the unit you sell, with its price. Each sale lowers that quantity."
+      "q": "Can I control products I buy by the sack and sell by the pound?",
+      "a": "You record the pound or the bag you charge, with its price. Automatic conversion from sack to pounds is confirmed when the product is loaded."
     },
     {
-      "q": "Can oil or soap have a wholesale price?",
-      "a": "Yes. Counter and wholesale sit on the same product."
+      "q": "Can I record products sold by weight?",
+      "a": "You can charge the quantity you sell. A connected scale is confirmed according to the grocery store’s equipment."
     },
     {
-      "q": "Will I know if sugar is low?",
-      "a": "Yes. You see what to restock before the shelf is empty."
+      "q": "How do I control bulk purchases?",
+      "a": "You record the purchase entry and the available quantity. Each sale lowers that stock."
+    },
+    {
+      "q": "Can I handle different brands of the same product?",
+      "a": "Yes. Each brand or size goes as a separate product, with its price and quantity."
+    },
+    {
+      "q": "Can I see how much capital I have in goods?",
+      "a": "Yes. With cost, price, and quantity, the report shows inventory value and the profit on sales."
+    },
+    {
+      "q": "Can I detect products that sell little?",
+      "a": "Yes. The sales report shows which products moved and which barely did."
+    },
+    {
+      "q": "Can I update costs when the supplier changes them?",
+      "a": "Yes. You update the purchase price and the selling price on the product record."
+    },
+    {
+      "q": "Can I handle wholesale and retail sales?",
+      "a": "Yes. The same product can have a counter price and a wholesale price."
     }
   ],
   "related": [

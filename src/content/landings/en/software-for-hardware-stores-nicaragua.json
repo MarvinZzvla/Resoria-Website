@@ -2,39 +2,67 @@
   "slug": "software-for-hardware-stores-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for hardware stores in Nicaragua | Resoria",
-    "description": "Hardware-store software for Nicaragua. We install inventory and checkout in your store, wherever it is."
+    "title": "Inventory System for Hardware Stores in Nicaragua | Resoria",
+    "description": "Inventory system for hardware stores in Nicaragua. Mi Inventario organizes products by code, records warehouse receipts and counter sales, and can be installed at your store."
   },
   "title": "Software for hardware stores in Nicaragua",
-  "lede": "If your hardware store is in Nicaragua and there is still no hardware-store video, Mi Inventario is still installed: parts by code, warehouse receipts, and counter sales.",
+  "lede": "If you own a hardware store in Nicaragua, organize products by code and track warehouse receipts and counter sales with a POS system for hardware stores. Mi Inventario can be installed at your business to help check prices and stock at checkout.",
   "pains": [
     {
-      "title": "You do not want a system aimed at a clothing shop?",
-      "text": "Here the focus is the part, the code, and hardware restocking."
+      "title": "When a customer asks for a specific size, do you have to search drawers and shelves to confirm you have it?",
+      "text": ""
     },
     {
-      "title": "Is the warehouse behind the counter?",
-      "text": "Receipts are recorded so the counter and the back room share one number."
+      "title": "Do you sell some materials by the meter, by the piece, or by the box, and need to keep the quantities separately?",
+      "text": ""
     },
     {
-      "title": "Do you sell in a town with no nearby install to watch?",
-      "text": "Installation is arranged on WhatsApp. It does not depend on a filmed store next door."
+      "title": "Has it happened that a product shows as available at the counter, but when you look in the back room it is already gone?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Is there a hardware-store video?",
-      "a": "Not yet. This page does not show businesses from another trade."
+      "q": "Can I control rebar, pipes, and cables by length?",
+      "a": "You can record meter, piece, or the unit you charge. How length is deducted is defined when the product is loaded."
     },
     {
-      "q": "Do you still install it?",
-      "a": "Yes. We leave it charging in your store and support stays on WhatsApp."
+      "q": "How do I handle products sold by the box, bag, and unit?",
+      "a": "Each size is recorded separately, with its quantity and price."
     },
     {
-      "q": "Does it handle hundreds of references?",
-      "a": "Yes. Each one has a code, a quantity, and prices."
+      "q": "Can I handle different prices for contractors and individual customers?",
+      "a": "Yes. You can use a counter price and a wholesale price on the same product."
+    },
+    {
+      "q": "Can I see whether a product is in the warehouse or at the counter?",
+      "a": "The system keeps one stock figure per product. Separating warehouse and counter as two locations is confirmed at installation."
+    },
+    {
+      "q": "Can I record special orders I do not have yet?",
+      "a": "You can note the customer’s request outside the charged sale. A formal hold is confirmed if the hardware store needs it."
+    },
+    {
+      "q": "Can I control tools that are rented?",
+      "a": "No. Mi Inventario controls sales and stock. Tool rental is not a function of this system."
+    },
+    {
+      "q": "Can I print labels with codes for the products?",
+      "a": "You can search by code. Printing labels depends on the printer and is confirmed beforehand."
+    },
+    {
+      "q": "Does the system work for a hardware store with a counter and a warehouse?",
+      "a": "Yes, if both use the same product stock. If warehouse and counter must be seen separately, that is confirmed at installation."
+    },
+    {
+      "q": "Can I record construction materials sold by the meter, rebar, pound, or unit?",
+      "a": "Yes. Each material is loaded with the unit you charge and its price."
+    },
+    {
+      "q": "Can I handle special prices for masons, site leads, or regular customers?",
+      "a": "Yes. The wholesale price works for someone who buys on those terms. A different price for each customer is confirmed at installation."
     }
   ],
   "related": [

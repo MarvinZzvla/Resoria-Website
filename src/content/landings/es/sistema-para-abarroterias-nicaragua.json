@@ -2,39 +2,67 @@
   "slug": "sistema-para-abarroterias-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para abarroterías en Nicaragua | Resoria",
-    "description": "Sistema para abarroterías en Nicaragua. Instalamos inventario y caja con tus básicos y tus precios."
+    "title": "Sistema POS para abarroterías en Nicaragua | Resoria",
+    "description": "Sistema POS para abarroterías en Nicaragua. Mi Inventario se configura con arroz, aceite, jabón y tus básicos, registra cada venta y actualiza las existencias."
   },
   "title": "Sistema para abarroterías en Nicaragua",
-  "lede": "Si tu abarrotería está en Nicaragua, Mi Inventario se instala con el arroz, el aceite y el jabón que ya vendes. No hace falta un video del mismo rubro para dejarlo cobrando.",
+  "lede": "Si buscas un sistema POS para abarroterías en Nicaragua, Mi Inventario se configura con los productos que ya vendes, desde arroz y aceite hasta jabón y artículos de consumo diario. Registra cada venta en caja y actualiza las existencias para ayudarte a mantener el inventario bajo control.",
   "pains": [
     {
-      "title": "¿Compras bulto y vendes bolsa en varios municipios?",
-      "text": "El programa es el mismo; cambian tus productos y precios."
+      "title": "Cuando llega el repartidor, ¿anotas lo que recibiste para después no tener problemas al revisar la factura?",
+      "text": ""
     },
     {
-      "title": "¿Quieres reponer antes de que el estante quede vacío?",
-      "text": "Ves lo bajo y pides al distribuidor a tiempo."
+      "title": "¿En tu negocio se llevan productos para la casa y a veces se olvidan de anotarlos?",
+      "text": ""
     },
     {
-      "title": "¿No hay un caso filmado de abarrotería?",
-      "text": "Por eso esta página no muestra una barbería ni una tienda de ropa."
+      "title": "Cuando un producto vence o se daña, ¿registras esa pérdida o sigue apareciendo como disponible en el inventario?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Lo instalan en mi ciudad?",
-      "a": "Sí. Coordinamos por WhatsApp y lo dejamos funcionando."
+      "q": "¿Puedo registrar mercancía que llega de distintos proveedores?",
+      "a": "Sí. Registras proveedores y compras, y la existencia sube con lo recibido."
     },
     {
-      "q": "¿Puedo tener precio de mayoreo?",
-      "a": "Sí. Mostrador y mayorista van en el mismo producto."
+      "q": "¿Cómo llevo el control de productos dañados o vencidos?",
+      "a": "Puedes marcar lote y vencimiento, y ajustar la cantidad para que no siga apareciendo lo que ya no se vende."
     },
     {
-      "q": "¿Es distinto a la página general de abarrotería?",
-      "a": "Sí. Aquí el foco es instalación y cobertura en Nicaragua."
+      "q": "¿Puedo manejar productos en cajas, paquetes y unidades?",
+      "a": "Sí. Cada presentación se registra con su cantidad. Las equivalencias se dejan claras al cargar el producto."
+    },
+    {
+      "q": "¿Puedo consultar cuánto le debo a cada proveedor?",
+      "a": "Puedes registrar proveedores y compras. Un saldo de cuentas por pagar se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar la mercancía que se consume en mi casa?",
+      "a": "Puedes bajar esa cantidad del inventario para que no se confunda con una venta. El motivo de la salida se deja anotado al ajustar."
+    },
+    {
+      "q": "¿Puedo revisar cuáles productos dejan mejor margen?",
+      "a": "Sí. Cada producto tiene costo y precio de venta, y el reporte muestra la ganancia."
+    },
+    {
+      "q": "¿Puedo hacer inventario físico y corregir diferencias?",
+      "a": "Sí. Ajustas la cantidad registrada para que coincida con lo que hay en el estante."
+    },
+    {
+      "q": "¿Puedo imprimir etiquetas o comprobantes?",
+      "a": "El comprobante de venta se imprime con una impresora compatible. Imprimir etiquetas depende de la impresora y se confirma antes."
+    },
+    {
+      "q": "¿Puedo manejar precios de venta por libra, kilo, bolsa y saco?",
+      "a": "Sí. Cada unidad que cobras se registra con su precio. La equivalencia entre ellas se define al cargar el producto."
+    },
+    {
+      "q": "¿Puedo revisar el movimiento de productos básicos cuando cambian los precios de los proveedores?",
+      "a": "Sí. Actualizas el costo y el precio, y el reporte de ventas muestra si ese básico se sigue vendiendo."
     }
   ],
   "related": [

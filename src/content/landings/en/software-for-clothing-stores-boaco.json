@@ -2,23 +2,23 @@
   "slug": "software-for-clothing-stores-boaco",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for clothing stores in Boaco | Resoria",
-    "description": "Clothing-store software in Boaco. Cardova Kids uses Mi Inventario to charge the piece."
+    "title": "POS System for Clothing Stores in Boaco | Resoria",
+    "description": "POS system for clothing stores in Boaco. Cardova Kids uses Mi Inventario to record garments and update stock with each sale at this local shop."
   },
   "title": "Software for clothing stores in Boaco",
-  "lede": "In Boaco, Cardova Kids runs clothing with Mi Inventario. The example on this page is that store, not a shop in another city or another trade.",
+  "lede": "If you own a clothing store in Boaco, explore this POS system for clothing stores. Cardova Kids uses Mi Inventario to record garments and update stock with each sale. This page features a local clothing retailer in Boaco.",
   "pains": [
     {
-      "title": "In Boaco, does a size leave without a note?",
-      "text": "The customer asks and you have to guess if it is still there."
+      "title": "When a customer asks for a size, can you quickly know if you still have it, or do you have to check the whole rack?",
+      "text": ""
     },
     {
-      "title": "Does the tag price miss the register?",
-      "text": "You argue the number with the piece already in the bag."
+      "title": "Has it happened that the tag shows one price, but the register shows another?",
+      "text": ""
     },
     {
-      "title": "Do you want the Boaco store?",
-      "text": "Cardova Kids is the video."
+      "title": "When a season ends, do you know which sizes and styles were left unsold so you can decide what to do with them?",
+      "text": ""
     }
   ],
   "proofTitle": "A clothing store in Boaco",
@@ -32,22 +32,54 @@
   ],
   "faqs": [
     {
-      "q": "Which store in Boaco uses it?",
-      "a": "Cardova Kids."
+      "q": "Can I know if I still have a specific size without checking the whole rack?",
+      "a": "Yes, if that size is recorded. You check the quantity in the catalog."
     },
     {
-      "q": "Is the video from Boaco?",
-      "a": "Yes. It is that clothing store."
+      "q": "Can I record garments that arrive in different colors?",
+      "a": "Yes. Each color goes as a separate product, with its quantity."
     },
     {
-      "q": "Does it fit if I carry few sizes?",
-      "a": "Yes. Each piece you load drops when it sells."
+      "q": "How do I control exchanges between sizes?",
+      "a": "You lower the size you hand over and add the one the customer returned."
+    },
+    {
+      "q": "Can I identify clothing that has gone months without selling?",
+      "a": "Yes. The sales report shows which garments barely moved in that period."
+    },
+    {
+      "q": "Can I handle special prices for clearances?",
+      "a": "Yes. You change the price of those garments while the clearance lasts."
+    },
+    {
+      "q": "Can I record accessories together with the clothing?",
+      "a": "Yes. Bags, belts, and caps go as separate products."
+    },
+    {
+      "q": "Can I review how much each employee sold?",
+      "a": "Sales are recorded. The breakdown by employee is confirmed at installation."
+    },
+    {
+      "q": "Can I start with inventory I already have in Excel?",
+      "a": "The file is reviewed at installation. If the columns work, loading that data is reviewed."
+    },
+    {
+      "q": "Can I keep inventory for a small clothing store in Boaco without buying several devices?",
+      "a": "Yes. It can start with one computer. Cardova Kids, in Boaco, is the clothing store that already uses the system."
+    },
+    {
+      "q": "Can I record garments I buy from suppliers in Managua and other departments?",
+      "a": "Yes. You record the purchase, the supplier, and the quantity that arrived."
     }
   ],
   "related": [
     {
       "slug": "software-for-clothing-store",
       "label": "Software for a clothing store"
+    },
+    {
+      "slug": "software-for-clothing-stores-nicaragua",
+      "label": "Software for clothing stores in Nicaragua"
     }
   ],
   "alternateSlug": "sistema-para-tiendas-de-ropa-boaco",

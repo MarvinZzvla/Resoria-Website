@@ -2,23 +2,23 @@
   "slug": "sistema-para-panaderia",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Sistema para panadería | Resoria",
-    "description": "Sistema para panadería. Piezas, docenas y lo que se come en mesa, cobrado en el mismo turno."
+    "title": "Sistema POS para panaderías | Easy Restaurant",
+    "description": "Cobra pan por pieza y las mesas de café con un sistema POS para panaderías. Easy Restaurant separa la venta rápida de mostrador de las cuentas de quien se sienta."
   },
   "title": "Sistema para panadería",
-  "lede": "La panadería vende por pieza al amanecer y a veces tiene mesas para café. Easy Restaurant cobra el pan en barra y, si alguien se sienta, abre esa cuenta aparte.",
+  "lede": "Agiliza las ventas de pan y repostería con un sistema POS para panaderías. Easy Restaurant permite cobrar productos por pieza en mostrador y manejar por separado las cuentas de clientes que se sientan a tomar café. Una opción para panaderías con venta rápida y servicio de mesa.",
   "pains": [
     {
-      "title": "¿La pieza y la docena se anotan igual?",
-      "text": "Cobrar de memoria el pan suelto deja diferencias chicas que al día suman."
+      "title": "¿A veces se cobra lo mismo por una pieza de pan que por una docena porque los precios se llevan de memoria?",
+      "text": ""
     },
     {
-      "title": "¿Lo de la mesa se mezcla con la barra?",
-      "text": "El desayuno sentado no es el mismo ticket que el pan para llevar."
+      "title": "¿Se te mezclan en caja los pedidos de quienes desayunan en el local con los de quienes solo compran pan para llevar?",
+      "text": ""
     },
     {
-      "title": "¿No sabes qué se acabó a media mañana?",
-      "text": "Sin registro, repones de ojo cuando la vitrina ya está vacía."
+      "title": "¿Te ha pasado que un cliente pide algo de la vitrina y hasta entonces te das cuenta de que ya se terminó?",
+      "text": ""
     }
   ],
   "proofTitle": "Recorrido de Easy Restaurant",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Sirve para cobrar por pieza?",
-      "a": "Sí. Cada pan o porción lleva su precio y se suma en caja."
+      "q": "¿Puedo vender pan por unidad, media docena y docena?",
+      "a": "Sí. Cada presentación se registra con su precio. No hay una conversión automática de la unidad a la docena."
     },
     {
-      "q": "¿Y si también sirvo en mesa?",
-      "a": "La mesa queda abierta. La barra sigue cobrando aparte."
+      "q": "¿Puedo manejar productos de panadería y cafetería en el mismo sistema?",
+      "a": "Sí. Pan, repostería y bebidas pueden ir en el mismo menú, por categorías."
     },
     {
-      "q": "¿Veo lo vendido en la mañana?",
-      "a": "El día queda en el cierre, no en un cuaderno de panes."
+      "q": "¿Cómo registro productos que se preparan todos los días?",
+      "a": "Quedan en el menú y cada venta queda registrada, para ver cuáles se mueven más."
+    },
+    {
+      "q": "¿Puedo aplicar descuentos al pan del día anterior?",
+      "a": "Sí. Puedes bajar el precio o aplicar un descuento al cobrar."
+    },
+    {
+      "q": "¿Puedo saber qué productos se venden más temprano?",
+      "a": "Los reportes muestran qué se vendió en el período. El corte por hora exacta de la mañana se revisa en el reporte de tiempo."
+    },
+    {
+      "q": "¿Puedo controlar los productos empacados?",
+      "a": "Sí. El empacado se registra como su propio producto, con precio."
+    },
+    {
+      "q": "¿Se puede imprimir un recibo pequeño?",
+      "a": "Sí, con una impresora térmica compatible."
+    },
+    {
+      "q": "¿Puedo registrar ventas de mostrador y pedidos grandes?",
+      "a": "Sí. Ambos se cobran en el sistema. Un pedido grande puede llevar una nota para identificarlo."
     }
   ],
   "related": [

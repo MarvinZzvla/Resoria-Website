@@ -1,6 +1,5 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
-import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 import { SITE_ORIGIN, SITE_BASE_PATH } from './site.config.mjs';
 
@@ -11,7 +10,6 @@ export default defineConfig({
   site: SITE_URL,
   base: BASE_PATH,
   output: 'static',
-  integrations: [sitemap()],
 
   i18n: {
     defaultLocale: 'es',

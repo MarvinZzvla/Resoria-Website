@@ -32,6 +32,8 @@ const alternateUrl = alternatePath
   ? absoluteUrl(alternatePath, siteUrl)
   : absoluteUrl(`/${alternateLocale}/`, siteUrl);
 const ogImageUrl = ogImage.startsWith('http') ? ogImage : absoluteUrl(ogImage, siteUrl);
+const llmsUrl = absoluteUrl('/llms.txt', siteUrl);
+const sitemapUrl = absoluteUrl('/sitemap-index.xml', siteUrl);
 ---
 
 <title>{title}</title>
@@ -39,7 +41,9 @@ const ogImageUrl = ogImage.startsWith('http') ? ogImage : absoluteUrl(ogImage, s
 <link rel="canonical" href={canonical} />
 <link rel="alternate" hreflang={locale} href={canonical} />
 <link rel="alternate" hreflang={alternateLocale} href={alternateUrl} />
-<link rel="alternate" hreflang="x-default" href={canonicalPath?.startsWith('/en/') ? alternateUrl : canonical} />
+<link rel="alternate" hreflang="x-default" href={locale === 'en' ? alternateUrl : canonical} />
+<link rel="describedby" href={llmsUrl} />
+<link rel="sitemap" type="application/xml" href={sitemapUrl} />
 
 <meta property="og:type" content="website" />
 <meta property="og:url" content={canonical} />

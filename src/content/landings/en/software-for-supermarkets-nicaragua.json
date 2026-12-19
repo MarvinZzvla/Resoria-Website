@@ -2,39 +2,67 @@
   "slug": "software-for-supermarkets-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for supermarkets in Nicaragua | Resoria",
-    "description": "Supermarket software for Nicaragua. Several registers, barcodes, and shared stock."
+    "title": "POS System for Supermarkets in Nicaragua | Resoria",
+    "description": "POS system for supermarkets in Nicaragua. Mi Inventario is set up with your products, records checkout sales and helps keep stock updated."
   },
   "title": "Software for supermarkets in Nicaragua",
-  "lede": "For supermarkets in Nicaragua that need more than one cashier and one shared stock. Mi Inventario is installed with your products; WhatsApp support continues after go-live.",
+  "lede": "Manage supermarket sales and inventory with a POS system for supermarkets in Nicaragua. Mi Inventario is configured with your products and helps keep stock updated as sales are recorded. Explore a solution for businesses that need organized checkout and merchandise management.",
   "pains": [
     {
-      "title": "Do two registers sell the same product?",
-      "text": "Without one stock count, quantity doubles or vanishes."
+      "title": "When you receive goods, do you check that the invoice quantities are the same as what arrived?",
+      "text": ""
     },
     {
-      "title": "Does the aisle empty before you reorder?",
-      "text": "You see what is low before the customer walks past."
+      "title": "Has it happened that a product runs out over the weekend and the new order does not arrive until Monday?",
+      "text": ""
     },
     {
-      "title": "Do you want coverage in your city?",
-      "text": "We arrange installation wherever the store is."
+      "title": "When products are damaged or expire, do you deduct them from inventory so the stock stays correct?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Does it work with several people charging?",
-      "a": "Yes. The sale stays in the system and stock is shared."
+      "q": "Can I track products with an expiration date?",
+      "a": "Yes. The product can carry a lot and an expiration date, and you see what is about to expire."
     },
     {
-      "q": "Do you install in Nicaragua?",
-      "a": "Yes. In the supermarket you name."
+      "q": "How do I control waste of fresh products?",
+      "a": "You remove damaged or expired items from inventory so they stop showing as available."
     },
     {
-      "q": "Is there a supermarket video?",
-      "a": "Not yet. This page does not fill in with another trade’s videos."
+      "q": "Can I handle several branches?",
+      "a": "The Mi Inventario product page covers several points of sale. How inventory is shared among branches is confirmed before purchase."
+    },
+    {
+      "q": "Can I record purchases from a supplier invoice?",
+      "a": "Yes. You record the purchase and compare what arrived with what you ordered."
+    },
+    {
+      "q": "Can I control products sold by weight?",
+      "a": "You can record the quantity sold. Connection to the scale is confirmed with the supermarket’s equipment."
+    },
+    {
+      "q": "Can I review sales by department?",
+      "a": "Yes. Products are organized by category, and the report shows the movement of each group."
+    },
+    {
+      "q": "How can I prepare restock orders?",
+      "a": "You review what is low and what sells the most, and you buy that."
+    },
+    {
+      "q": "Can I use it with several registers during busy hours?",
+      "a": "It can be planned with several devices. The network, the main computer, and the plan are reviewed first."
+    },
+    {
+      "q": "Can I organize inventory of perishable products sold in Nicaragua?",
+      "a": "Yes. Those products can carry an expiration date, and removals are recorded when they spoil or expire."
+    },
+    {
+      "q": "Can I prepare sales reports to compare payday weeks and the end of the month?",
+      "a": "Yes. You choose the date range and compare sales for those periods."
     }
   ],
   "related": [

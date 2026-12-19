@@ -2,23 +2,23 @@
   "slug": "sistema-para-tiendas-de-ropa-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para tiendas de ropa en Nicaragua | Resoria",
-    "description": "Sistema para tiendas de ropa en Nicaragua. Talla, precio y existencia. Hay un caso en Boaco."
+    "title": "Sistema POS para tiendas de ropa en Nicaragua | Resoria",
+    "description": "Sistema POS para tiendas de ropa en Nicaragua. Mi Inventario descuenta cada prenda al cobrar. Cardova Kids, en Boaco, ya lo usa; otras ciudades se coordinan por WhatsApp."
   },
   "title": "Sistema para tiendas de ropa en Nicaragua",
-  "lede": "Para tiendas de ropa en Nicaragua. Mi Inventario baja la prenda al cobrar. Cardova Kids, en Boaco, ya lo usa; en otras ciudades la instalación se coordina por WhatsApp.",
+  "lede": "Gestiona las ventas y existencias de tu tienda con un sistema POS para tiendas de ropa en Nicaragua. Mi Inventario descuenta cada prenda al cobrar y ayuda a mantener el inventario actualizado. Cardova Kids, en Boaco, ya lo utiliza; la instalación en otras ciudades se coordina por WhatsApp.",
   "pains": [
     {
-      "title": "¿Ofreces una talla que ya salió?",
-      "text": "Sin registro, el perchero de la cabeza miente."
+      "title": "¿Llevas el inventario de cada prenda por talla o registras la blusa como un solo producto?",
+      "text": ""
     },
     {
-      "title": "¿Tu tienda no está en Boaco?",
-      "text": "Igual se instala. Boaco es un ejemplo local, no el límite."
+      "title": "Cuando quedan pocas tallas de un modelo, ¿puedes identificar cuáles todavía se venden bien antes de aplicar descuentos?",
+      "text": ""
     },
     {
-      "title": "¿El precio de temporada no llega a caja?",
-      "text": "Actualizas el precio y el sistema cobra el nuevo."
+      "title": "Si un cliente devuelve una prenda, ¿la registras nuevamente para que aparezca disponible en el inventario?",
+      "text": ""
     }
   ],
   "proofTitle": "Una tienda de ropa en Boaco",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Hay una tienda de ropa en Nicaragua?",
-      "a": "Sí. Cardova Kids, en Boaco."
+      "q": "¿Puedo controlar prendas por talla, color y modelo?",
+      "a": "Sí. Cada combinación se carga como producto aparte, con su cantidad y su precio."
     },
     {
-      "q": "¿Instalan en mi ciudad?",
-      "a": "Sí. Coordinamos por WhatsApp."
+      "q": "¿Cómo registro una devolución cuando una clienta cambia de opinión?",
+      "a": "Si la prenda vuelve en condiciones de venta, la sumas otra vez al inventario."
     },
     {
-      "q": "¿Cada prenda baja al venderse?",
-      "a": "Sí. La existencia de esa pieza se descuenta en caja."
+      "q": "¿Puedo manejar precios en córdobas y dólares?",
+      "a": "Los precios se manejan en córdobas y también se puede cobrar en dólares, con la tasa del momento."
+    },
+    {
+      "q": "¿Puedo controlar ropa que compro por docena y vendo por unidad?",
+      "a": "Registras la cantidad de piezas que recibes y vendes por unidad. La docena como empaque se anota al cargar la compra."
+    },
+    {
+      "q": "¿Puedo identificar las tallas que más se venden?",
+      "a": "Sí, si cada talla es un producto. El reporte muestra cuáles se vendieron más."
+    },
+    {
+      "q": "¿Puedo manejar promociones de temporada escolar o navideña?",
+      "a": "Sí. Cambias el precio de las prendas en promoción y luego lo regresas."
+    },
+    {
+      "q": "¿Puedo registrar ventas a crédito?",
+      "a": "Sí. La venta a crédito queda con el nombre del cliente."
+    },
+    {
+      "q": "¿Puedo usar códigos de barras en las etiquetas de la ropa?",
+      "a": "Puedes guardar el código y cobrar con lector. Imprimir la etiqueta se confirma según la impresora."
+    },
+    {
+      "q": "¿Puedo registrar ropa importada con diferentes tallas y códigos de proveedor?",
+      "a": "Sí. Cada talla lleva su código, su nombre y su cantidad. Cardova Kids, en Boaco, es el ejemplo de tienda de ropa en Nicaragua."
+    },
+    {
+      "q": "¿Puedo preparar promociones para temporadas como Navidad, regreso a clases o días festivos?",
+      "a": "Sí. Actualizas los precios de esas prendas y después revisas qué se vendió."
     }
   ],
   "related": [

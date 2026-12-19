@@ -2,23 +2,23 @@
   "slug": "software-for-bar",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for a bar | Resoria",
-    "description": "Bar software. Open tabs, rounds to the bar, and the bill at the end of the night."
+    "title": "POS System for Bars | Easy Restaurant",
+    "description": "Manage open tabs and rounds with a POS system for bars. Easy Restaurant keeps each table tab open and sends orders to the bar until the customer pays."
   },
   "title": "Software for a bar",
-  "lede": "A bar does not charge dish by dish. The tab stays open and rounds get added until the guest asks for the check. Easy Restaurant keeps that table open and sends the order to the bar.",
+  "lede": "Manage open tabs and orders with a POS system for bars. Easy Restaurant keeps a table's tab open as guests add rounds and sends orders to the bar, so each item stays on the account until the customer asks to pay.",
   "pains": [
     {
-      "title": "Do drinks stay off the tab?",
-      "text": "If the round never hits the table, the bill comes up short."
+      "title": "When a table asks for another round, has it happened that a drink is not written down and later does not show up on the check?",
+      "text": ""
     },
     {
-      "title": "Is the bar working from memory?",
-      "text": "The floor orders and the bar never sees a ticket."
+      "title": "Does the bartender sometimes understand something different because orders are shouted from the dining room?",
+      "text": ""
     },
     {
-      "title": "Are tabs still open at close?",
-      "text": "Without a list, you cannot tell which check was never paid."
+      "title": "When you close the bar, is it hard to review which tables still have open checks?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "Can a table stay open all night?",
-      "a": "Yes. Add rounds and charge when the guest closes."
+      "q": "Can I keep an open tab for each table?",
+      "a": "Yes. The table stays open and drinks are added until the customer asks to pay."
     },
     {
-      "q": "Does the bar see the floor’s order?",
-      "a": "Yes. The ticket hits the screen instead of staying in the waiter’s head."
+      "q": "How do I record extra rounds of drinks?",
+      "a": "Each round is added to the table check and is included when charging."
     },
     {
-      "q": "Does close show what actually came in?",
-      "a": "Yes. You see the sales collected that night."
+      "q": "Can I handle drinks in different sizes?",
+      "a": "Yes. Each size is recorded with its price."
+    },
+    {
+      "q": "Can I track sales for each bartender or waiter?",
+      "a": "Sales are recorded. A breakdown for each bartender is confirmed at installation."
+    },
+    {
+      "q": "Can I record food as well as drinks?",
+      "a": "Yes. The menu can include drinks, food, and anything else the bar sells."
+    },
+    {
+      "q": "How do I identify checks that are still open?",
+      "a": "Tables with an open check stay on the floor until they are charged."
+    },
+    {
+      "q": "Can I close by shift?",
+      "a": "Yes. You open and close the register, and the day summary shows what was charged in that shift."
+    },
+    {
+      "q": "Can I change drink prices when needed?",
+      "a": "Yes. You update the price and later sales use the new one."
     }
   ],
   "related": [

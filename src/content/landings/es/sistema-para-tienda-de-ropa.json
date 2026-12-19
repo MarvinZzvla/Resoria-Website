@@ -2,23 +2,23 @@
   "slug": "sistema-para-tienda-de-ropa",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para tienda de ropa | Resoria",
-    "description": "Sistema para tienda de ropa. Talla, precio y existencia por prenda al cobrar."
+    "title": "Sistema POS para tiendas de ropa | Mi Inventario",
+    "description": "Controla prendas y ventas con un sistema POS para tiendas de ropa. Mi Inventario descuenta cada pieza al cobrar. Cardova Kids, en Boaco, ya utiliza el sistema."
   },
   "title": "Sistema para tienda de ropa",
-  "lede": "Una tienda de ropa no puede contar prendas el domingo. Mi Inventario baja la pieza vendida y guarda el precio. Cardova Kids, en Boaco, ya lo hace.",
+  "lede": "Controla tallas, prendas y ventas con un sistema POS para tiendas de ropa. Mi Inventario registra los productos y descuenta cada pieza cuando se vende, para que las existencias reflejen el movimiento del negocio. Cardova Kids, en Boaco, ya utiliza Mi Inventario.",
   "pains": [
     {
-      "title": "¿La talla se vendió y sigue en el perchero de la cabeza?",
-      "text": "Sin registro, ofreces una talla que ya salió."
+      "title": "¿Te ha pasado que un cliente pregunta por una talla y resulta que ya se vendió, aunque todavía aparece disponible?",
+      "text": ""
     },
     {
-      "title": "¿Temporada y el precio viejo conviven?",
-      "text": "La prenda rebajada se cobra al precio anterior."
+      "title": "Cuando haces descuentos en la ropa, ¿se actualizan los precios en caja para que no haya confusiones al cobrar?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver una tienda, no una distribuidora?",
-      "text": "Cardova Kids es el caso de ropa. Boaco tiene su propia página."
+      "title": "Si un cliente cambia una prenda por otra talla, ¿actualizas las existencias para que no se te desordene el inventario?",
+      "text": ""
     }
   ],
   "proofTitle": "Una tienda de ropa en Boaco",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Cada prenda baja al venderse?",
-      "a": "Sí. La existencia de esa pieza se descuenta en caja."
+      "q": "¿Puedo llevar inventario por talla y color?",
+      "a": "Sí. Cada talla y color se registra como producto aparte, con su cantidad. No hay una matriz automática de tallas."
     },
     {
-      "q": "¿Hay una tienda de ropa?",
-      "a": "Sí. Cardova Kids, en Boaco, es un ejemplo."
+      "q": "¿Cómo registro un cambio de talla?",
+      "a": "La prenda que vuelve sube otra vez y la talla nueva baja al entregarla."
     },
     {
-      "q": "¿Puedo cambiar precios de temporada?",
-      "a": "Sí. Actualizas el precio y caja cobra el nuevo."
+      "q": "¿Puedo manejar descuentos por temporada?",
+      "a": "Sí. Cambias el precio de las prendas que entran en descuento."
+    },
+    {
+      "q": "¿Puedo buscar una prenda por código?",
+      "a": "Sí. Buscas por código o por nombre, y puedes usar un lector compatible."
+    },
+    {
+      "q": "¿Puedo saber qué modelos se venden más?",
+      "a": "Sí. El reporte de ventas muestra los productos con más movimiento."
+    },
+    {
+      "q": "¿Puedo registrar compras por proveedor?",
+      "a": "Sí. Registras la compra y la existencia sube."
+    },
+    {
+      "q": "¿Puedo manejar ropa de diferentes marcas?",
+      "a": "Sí. La marca puede ir en el nombre o en la categoría."
+    },
+    {
+      "q": "¿Puedo imprimir recibos de venta?",
+      "a": "Sí, con una impresora compatible."
     }
   ],
   "related": [

@@ -2,39 +2,59 @@
   "slug": "software-for-auto-parts",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for auto parts | Resoria",
-    "description": "Auto-parts software. Each part with a code, a quantity, and a price at the counter."
+    "title": "POS System for Auto Parts Stores | Resoria",
+    "description": "Track codes, prices and stock for spare parts. Mi Inventario makes counter lookups easier and records each part sold in your shop."
   },
   "title": "Software for auto parts",
-  "lede": "An auto-parts shop loses the sale when nobody knows if that part is there. Mi Inventario stores the code, the quantity, and the price so the counter can answer without opening boxes.",
+  "lede": "Spend less time searching for parts with a POS system for auto parts stores. Mi Inventario organizes each item by code, quantity, and price, so you can check availability at the counter and record stock deductions when a sale is made.",
   "pains": [
     {
-      "title": "Is the part in stock and nobody can find it?",
-      "text": "The customer leaves while you search the shelf."
+      "title": "Do you have parts in the shop, but sometimes find it hard to locate them when a customer needs them?",
+      "text": ""
     },
     {
-      "title": "Do two similar codes get confused?",
-      "text": "You charge one part and hand over another."
+      "title": "Has it happened that you mix up two parts with similar codes and hand over the wrong one?",
+      "text": ""
     },
     {
-      "title": "Do you reorder the part you remember, not the one that sold?",
-      "text": "What actually left never makes the next order."
+      "title": "When you are about to place a new order, do you know which parts sold the most, or do you buy based on what you remember?",
+      "text": ""
     }
   ],
   "proofTitle": "How it looks in real businesses",
   "videos": [],
   "faqs": [
     {
-      "q": "Does each part get its own code?",
-      "a": "Yes. Code, quantity, and prices sit on the item."
+      "q": "Can I record the part number of each spare part?",
+      "a": "Yes. The code and the name stay on the record, and at the register you search by either one."
     },
     {
-      "q": "Can I keep a shop price and a counter price?",
-      "a": "Yes. Wholesale and counter can live on the same product."
+      "q": "How do I tell apart parts that fit different vehicle models?",
+      "a": "You put brand, model, or reference in the product name or description, so the person selling can confirm the part."
     },
     {
-      "q": "Does the sale lower that part?",
-      "a": "Yes. Charging it drops the quantity on that code."
+      "q": "Can I search for a part by original or alternate code?",
+      "a": "You search by the code that was recorded. A second alternate code on the same record is confirmed when the catalog is loaded."
+    },
+    {
+      "q": "Can I control small parts that are hard to count?",
+      "a": "Yes. Each sale lowers the quantity, and you can adjust the count when you check the shelf."
+    },
+    {
+      "q": "Can I record purchases from several suppliers?",
+      "a": "Yes. You record suppliers and purchases."
+    },
+    {
+      "q": "How do I identify parts that have gone a long time without selling?",
+      "a": "The sales report shows what moved. What does not appear in the period is what has gone a long time without leaving."
+    },
+    {
+      "q": "Can I handle new and used parts separately?",
+      "a": "Yes. They go as different products or categories, with their price and quantity."
+    },
+    {
+      "q": "Can I print an invoice with the detail of each part?",
+      "a": "Yes. The sale receipt shows the items charged, if there is a compatible printer. It is not a DGI invoice."
     }
   ],
   "related": [

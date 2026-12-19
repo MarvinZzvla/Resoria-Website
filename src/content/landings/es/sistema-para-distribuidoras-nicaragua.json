@@ -2,23 +2,23 @@
   "slug": "sistema-para-distribuidoras-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para distribuidoras en Nicaragua | Resoria",
-    "description": "Sistema para distribuidoras en Nicaragua. Ya hay casos en Managua y Masatepe. Ruta, bodega y factura."
+    "title": "Software de inventario para distribuidoras en Nicaragua | Resoria",
+    "description": "Software de inventario para distribuidoras en Nicaragua. Mi Inventario ya se usa en Managua con Krizar y en Masatepe con Cristal, de bodega a despacho."
   },
   "title": "Sistema para distribuidoras en Nicaragua",
-  "lede": "Las distribuidoras en Nicaragua mueven cajas a ruta. Mi Inventario ya corre en Managua y Masatepe; esta página junta la cobertura del país y te lleva a esos ejemplos locales.",
+  "lede": "Gestiona el inventario y las salidas a ruta con un sistema para distribuidoras en Nicaragua. Mi Inventario ya se utiliza en Managua, con Distribuidora Krizar, y en Masatepe, con Distribuidora Cristal. Conoce ejemplos locales de control de mercancía desde bodega hasta despacho.",
   "pains": [
     {
-      "title": "¿La ruta sale y la carga queda en una hoja?",
-      "text": "Al regreso, bodega y camión no cuadran."
+      "title": "¿Tus vendedores o choferes tienen que recordar los precios de cada producto cuando salen a visitar clientes?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver un caso real en el país?",
-      "text": "Krizar en Managua y Cristal en Masatepe tienen su página."
+      "title": "Cuando un cliente devuelve mercancía, ¿queda registrada para que las cuentas del camión y la bodega cuadren?",
+      "text": ""
     },
     {
-      "title": "¿Facturación y bodega ven distinto?",
-      "text": "Con un solo stock, la salida se descuenta al cobrar."
+      "title": "¿Al regresar de la ruta te cuesta separar lo que cobraste por ventas nuevas de los pagos de deudas anteriores?",
+      "text": ""
     }
   ],
   "proofTitle": "Distribuidoras en Nicaragua",
@@ -38,16 +38,44 @@
   ],
   "faqs": [
     {
-      "q": "¿En qué ciudades ya hay distribuidoras?",
-      "a": "Hay ejemplos en Managua y Masatepe."
+      "q": "¿Puedo registrar cobros de clientes durante una ruta?",
+      "a": "La venta cobrada se registra. Cobrar desde el camión, sin estar en la bodega, se confirma según el equipo y la modalidad."
     },
     {
-      "q": "¿Instalan en otras ciudades?",
-      "a": "Sí. Coordinamos por WhatsApp donde esté la bodega."
+      "q": "¿Cómo diferencio una venta nueva de un abono a una deuda?",
+      "a": "La venta nueva y el crédito quedan registrados. El abono a una deuda anterior se confirma al instalar, para no mezclarlo con una venta."
     },
     {
-      "q": "¿Puedo facturar con código de barras?",
-      "a": "Sí. Pasas el código, cobras y baja la existencia."
+      "q": "¿Puedo manejar vendedores que visitan diferentes municipios?",
+      "a": "Sí. Cada venta queda registrada. El nombre de la ruta o del municipio se puede anotar con el cliente."
+    },
+    {
+      "q": "¿Puedo llevar control de productos que regresan en el camión?",
+      "a": "Sí. Lo que regresa se vuelve a sumar a la existencia."
+    },
+    {
+      "q": "¿Puedo consultar la deuda de un cliente antes de entregarle más producto?",
+      "a": "Las ventas a crédito quedan con el nombre del cliente. El saldo acumulado se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo establecer precios por volumen?",
+      "a": "Puedes usar precio de mayoreo. Un precio distinto por cada cantidad se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo comparar lo que salió en ruta con lo que regresó?",
+      "a": "Si registras la salida, las ventas y lo que vuelve, puedes cuadrar la mercancía. Ese cierre de ruta se arma con esos registros."
+    },
+    {
+      "q": "¿Puedo imprimir facturas durante la visita al cliente?",
+      "a": "Imprimir fuera del local requiere revisar equipo portátil e impresora. No se promete facturación en ruta sin esa revisión."
+    },
+    {
+      "q": "¿Puedo registrar ventas y cobros cuando mis vendedores visitan pulperías de distintos departamentos?",
+      "a": "Sí. Cada cliente y cada venta pueden quedar registrados. Cómo cobra el vendedor fuera de la bodega se define al instalar."
+    },
+    {
+      "q": "¿Puedo manejar listas de precios para pulperías, tiendas y supermercados?",
+      "a": "Puedes usar precio de mostrador y de mayoreo. Más de dos listas de precio se confirman al instalar."
     }
   ],
   "related": [

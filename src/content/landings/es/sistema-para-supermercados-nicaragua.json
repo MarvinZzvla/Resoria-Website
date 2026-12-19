@@ -2,39 +2,67 @@
   "slug": "sistema-para-supermercados-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para supermercados en Nicaragua | Resoria",
-    "description": "Sistema para supermercados en Nicaragua. Varias cajas, código de barras y stock compartido."
+    "title": "Sistema POS para supermercados en Nicaragua | Resoria",
+    "description": "Sistema POS para supermercados en Nicaragua. Mi Inventario se configura con tus productos, registra las ventas de caja y ayuda a mantener el stock actualizado."
   },
   "title": "Sistema para supermercados en Nicaragua",
-  "lede": "Para supermercados en Nicaragua que necesitan más de un cajero y un solo stock. Mi Inventario se instala con tus productos; el soporte sigue por WhatsApp después del arranque.",
+  "lede": "Administra las ventas y el inventario de tu supermercado con un sistema POS para supermercados en Nicaragua. Mi Inventario se configura con tus productos y ayuda a mantener el stock actualizado mientras registras las ventas. Consulta una solución para negocios que necesitan organizar la operación de caja y mercancía.",
   "pains": [
     {
-      "title": "¿Dos cajas venden el mismo producto?",
-      "text": "Sin un stock único, la existencia se duplica o desaparece."
+      "title": "Cuando recibes mercancía, ¿revisas que las cantidades de la factura sean las mismas que llegaron?",
+      "text": ""
     },
     {
-      "title": "¿El pasillo se vacía y compras tarde?",
-      "text": "Ves lo bajo antes de que el cliente dé la vuelta."
+      "title": "¿Te ha pasado que un producto se agota durante el fin de semana y el nuevo pedido no llega hasta el lunes?",
+      "text": ""
     },
     {
-      "title": "¿Quieres cobertura en tu ciudad?",
-      "text": "Coordinamos la instalación donde esté el local."
+      "title": "Cuando se dañan o vencen productos, ¿los descuentas del inventario para que las existencias sigan siendo correctas?",
+      "text": ""
     }
   ],
   "proofTitle": "Así se ve en negocios reales",
   "videos": [],
   "faqs": [
     {
-      "q": "¿Sirve con varias personas cobrando?",
-      "a": "Sí. La venta queda en el sistema y la existencia es compartida."
+      "q": "¿Puedo llevar control de productos con fecha de vencimiento?",
+      "a": "Sí. El producto puede llevar lote y fecha de vencimiento, y ves lo que está por vencer."
     },
     {
-      "q": "¿Lo instalan en Nicaragua?",
-      "a": "Sí. En el supermercado que indiques."
+      "q": "¿Cómo controlo la merma de productos frescos?",
+      "a": "Bajas del inventario lo dañado o vencido, para que no siga apareciendo como disponible."
     },
     {
-      "q": "¿Hay video de supermercado?",
-      "a": "Todavía no. Esta página no rellena con videos de otro rubro."
+      "q": "¿Puedo manejar varias sucursales?",
+      "a": "La ficha de Mi Inventario contempla varios puntos de venta. Cómo se comparte el inventario entre sucursales se confirma antes de contratar."
+    },
+    {
+      "q": "¿Puedo registrar compras por factura de proveedor?",
+      "a": "Sí. Registras la compra y comparas lo que llegó con lo que pediste."
+    },
+    {
+      "q": "¿Puedo controlar productos que se venden por peso?",
+      "a": "Puedes registrar la cantidad vendida. La conexión con la báscula se confirma con el equipo del supermercado."
+    },
+    {
+      "q": "¿Puedo consultar ventas por departamento?",
+      "a": "Sí. Los productos se organizan por categoría, y el reporte muestra el movimiento de cada grupo."
+    },
+    {
+      "q": "¿Cómo puedo preparar pedidos de reposición?",
+      "a": "Revisas lo que está bajo y lo que más se vende, y compras eso."
+    },
+    {
+      "q": "¿Puedo usarlo con varias cajas durante horas de mucha demanda?",
+      "a": "Se puede plantear con varios equipos. Antes se revisa la red, el equipo principal y la modalidad."
+    },
+    {
+      "q": "¿Puedo organizar el inventario de productos perecederos que se venden en Nicaragua?",
+      "a": "Sí. Esos productos pueden llevar vencimiento, y las bajas se registran cuando se dañan o vencen."
+    },
+    {
+      "q": "¿Puedo preparar reportes de ventas para comparar semanas de quincena y fin de mes?",
+      "a": "Sí. Eliges el rango de fechas y comparas las ventas de esos períodos."
     }
   ],
   "related": [

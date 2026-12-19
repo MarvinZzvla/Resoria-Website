@@ -2,23 +2,23 @@
   "slug": "sistema-para-mi-negocio",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para mi negocio | Resoria",
-    "description": "Sistema para tu negocio: Easy Restaurant si cobras mesas, Mi Inventario si vendes productos."
+    "title": "Sistema POS para tu negocio: mesas o mostrador | Resoria",
+    "description": "Elige el sistema POS para tu negocio según cómo vendes. Easy Restaurant gestiona mesas y pedidos; Mi Inventario registra ventas de productos y descuenta existencias."
   },
   "title": "Sistema para mi negocio",
-  "lede": "Si todavía no sabes cuál sistema te toca, aquí están las dos vías. Una cobra lo que se sirve en mesa. La otra cobra el producto y baja la existencia.",
+  "lede": "Encuentra el sistema POS adecuado para tu negocio según la forma en que vendes. Easy Restaurant gestiona pedidos y cuentas de mesas; Mi Inventario registra ventas de productos y descuenta existencias. Identifica si tu operación se basa en servicio de mesa o en ventas de mostrador.",
   "pains": [
     {
-      "title": "¿Comida y tienda no se administran igual?",
-      "text": "La mesa acumula un consumo. El estante descuenta una pieza."
+      "title": "¿En tu negocio vendes diferentes tipos de productos o servicios y se te complica llevar todas las cuentas en un solo lugar?",
+      "text": ""
     },
     {
-      "title": "¿Quieres ver precios de las dos antes de escribir?",
-      "text": "Cada sistema tiene pago mensual y pago único."
+      "title": "Cuando termina el día, ¿puedes ver fácilmente qué vendiste o tienes que revisar tus apuntes?",
+      "text": ""
     },
     {
-      "title": "¿Quieres casos, no un demo vacío?",
-      "text": "En esta página están los videos de restaurantes y de negocios que ya usan Mi Inventario."
+      "title": "¿Te ha pasado que dos personas cobran el mismo producto o servicio a precios diferentes?",
+      "text": ""
     }
   ],
   "proofTitle": "Negocios que ya lo usan",
@@ -86,16 +86,36 @@
   ],
   "faqs": [
     {
-      "q": "¿Cuál elijo si tengo restaurante?",
-      "a": "Easy Restaurant. Mesas, cocina y caja."
+      "q": "¿El sistema sirve si vendo productos y también ofrezco servicios?",
+      "a": "Depende. Si cobras mesas y comandas, es Easy Restaurant. Si vendes productos o cobras servicios con inventario, es Mi Inventario. Un local puede necesitar uno u otro, no los dos mezclados en la misma caja."
     },
     {
-      "q": "¿Y si vendo productos?",
-      "a": "Mi Inventario. Precio, existencia y factura de la venta en el local."
+      "q": "¿Puedo adaptar el catálogo a mi tipo de negocio?",
+      "a": "Sí. Se cargan los productos o el menú, las categorías y los precios de tu local."
     },
     {
-      "q": "¿Puedo escribir sin haber elegido?",
-      "a": "Sí. Cuéntanos qué vendes y te decimos cuál corresponde."
+      "q": "¿Puedo saber cuánto vendí y cuánto gasté?",
+      "a": "Las ventas quedan en los reportes. Easy Restaurant registra gastos de caja. En Mi Inventario, el gasto se ve en el costo de las compras; otros gastos se confirman al instalar."
+    },
+    {
+      "q": "¿Puedo controlar el inventario aunque tenga muchos productos diferentes?",
+      "a": "Sí, con Mi Inventario. Cada venta baja la existencia. Easy Restaurant también lleva stock por producto en el programa completo, pensado para el menú."
+    },
+    {
+      "q": "¿Puedo registrar a mis clientes?",
+      "a": "En Mi Inventario, la venta a crédito pide el nombre del cliente. En Easy Restaurant, un pedido puede ir a nombre del cliente."
+    },
+    {
+      "q": "¿Puedo utilizar el sistema en una computadora que ya tengo?",
+      "a": "Se revisa el equipo antes de instalar. Si hace falta, hay planes que incluyen computadora y periféricos."
+    },
+    {
+      "q": "¿Puedo agregar nuevos productos y cambiar precios cuando quiera?",
+      "a": "Sí. El catálogo se actualiza cuando cambia lo que vendes."
+    },
+    {
+      "q": "¿Recibo ayuda para aprender a utilizarlo?",
+      "a": "Sí. En la instalación se explica cómo cobrar y hacer las tareas principales."
     }
   ],
   "related": [

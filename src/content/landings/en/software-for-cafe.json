@@ -2,23 +2,23 @@
   "slug": "software-for-cafe",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for a cafe | Resoria",
-    "description": "Cafe software. Charge at the counter, keep an inside table open, and see the morning close."
+    "title": "POS System for Cafes | Easy Restaurant",
+    "description": "Serve the counter and tables with a POS system for cafes. Easy Restaurant rings up coffee and pastries and keeps a tab open when the customer sits down."
   },
   "title": "Software for a cafe",
-  "lede": "A cafe runs from the counter: coffee, pastry, and maybe a table inside. Easy Restaurant rings the counter and, when someone sits, keeps that check separate.",
+  "lede": "Handle counter service and table orders with a POS system for cafes. Easy Restaurant rings up coffee and pastries at the register and keeps a separate tab when customers sit down. Manage takeaway orders and dine-in service in one workflow.",
   "pains": [
     {
-      "title": "Does the morning line have to wait?",
-      "text": "Writing on paper with people at the counter slows the register."
+      "title": "In the mornings, when the café fills up, is it hard to serve quickly while you write down each coffee and its extras?",
+      "text": ""
     },
     {
-      "title": "Does the inside table mix with takeaway?",
-      "text": "A coffee to go and a table check should not share one scrap of paper."
+      "title": "Do takeaway orders get mixed with the orders of people sitting at the tables?",
+      "text": ""
     },
     {
-      "title": "Do you lose the morning sales before lunch?",
-      "text": "Without a close, the early shift disappears into the lunch shift."
+      "title": "Would you like to know how much you sold in the morning shift without reviewing every check at the end of the day?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "Does it work if almost everything is counter service?",
-      "a": "Yes. The counter is the fast sale. A table stays separate when you have one."
+      "q": "Can I record different sizes of the same drink?",
+      "a": "Yes. Each size is loaded as a product with its price."
     },
     {
-      "q": "Can I load a short menu?",
-      "a": "Yes. Coffee, breakfast, and whatever you sell, each with a price."
+      "q": "Can extras such as milk, syrup, or cream be added?",
+      "a": "Yes. The extra can be a product or a note on the order, depending on how the café charges it."
     },
     {
-      "q": "Does the close keep the morning?",
-      "a": "You see the day’s sales. The charge is what got recorded."
+      "q": "Can I separate takeaway orders from orders eaten in the café?",
+      "a": "Yes. The order can be marked for takeaway, apart from the table."
+    },
+    {
+      "q": "Can I serve quickly during the breakfast rush?",
+      "a": "Yes. Products and prices are already loaded, so each coffee does not have to be written and added by hand."
+    },
+    {
+      "q": "Can I record products sold by the unit, such as pastries?",
+      "a": "Yes. Each product has its price and is charged at the register."
+    },
+    {
+      "q": "How do I review how much coffee I sold compared with other products?",
+      "a": "You organize the menu by category and review the product report and the category report."
+    },
+    {
+      "q": "Can I use a printer for receipts?",
+      "a": "Yes, with a compatible thermal printer. The equipment plan includes printers."
+    },
+    {
+      "q": "Can I update the menu of the day?",
+      "a": "Yes. You change products and prices when what the café sells changes."
     }
   ],
   "related": [

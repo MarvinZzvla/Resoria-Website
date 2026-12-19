@@ -2,23 +2,23 @@
   "slug": "software-for-bakeries-nicaragua",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for bakeries in Nicaragua | Resoria",
-    "description": "Bakery software for Nicaragua. Charge by the piece at the counter and at tables if you have them."
+    "title": "POS System for Bakeries in Nicaragua | Easy Restaurant",
+    "description": "POS system for bakeries in Nicaragua: sales by the piece and early-morning checkout. Easy Restaurant records the counter and tables if you also serve coffee."
   },
   "title": "Software for bakeries in Nicaragua",
-  "lede": "For bakeries in Nicaragua that open early and charge by the piece. Easy Restaurant records the morning sale; if there are coffee tables, those checks stay separate.",
+  "lede": "Equip your bakery in Nicaragua with a POS system for bakeries that supports individual bread sales and early-morning checkout. Easy Restaurant records counter orders and keeps table tabs separate when you also serve coffee for dine-in customers.",
   "pains": [
     {
-      "title": "Is the morning charged from memory?",
-      "text": "Loose bread and a dozen get written wrong when the line never stops."
+      "title": "When the morning line arrives, do the bread quantities by unit, half dozen, and dozen get mixed up?",
+      "text": ""
     },
     {
-      "title": "Is there no bakery video nearby?",
-      "text": "It can still be installed. We do not use a restaurant as a fake proof."
+      "title": "Do you sometimes prepare too much bread and end the day with product left unsold?",
+      "text": ""
     },
     {
-      "title": "Do you want the morning close?",
-      "text": "The day sits in the register, not in a bread notebook."
+      "title": "Do you keep track of discounts on the previous day’s bread, or do you sometimes forget to record them when charging?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "Do you install in my bakery?",
-      "a": "Yes. We coordinate on WhatsApp and leave it charging."
+      "q": "Can I record the bread price by the piece and by the bag?",
+      "a": "Yes. Each way of selling has its price in córdobas."
     },
     {
-      "q": "Does counter-only work?",
-      "a": "Yes. Tables are optional."
+      "q": "How can I track the bread left at the end of the day?",
+      "a": "The day’s sales stay in the close. Bread produced and bread discarded is not tracked as a production recipe; that is confirmed if the bakery needs it."
     },
     {
-      "q": "Is this Easy Restaurant?",
-      "a": "Yes. This page is written for a bakery, not a dinner room."
+      "q": "Can I control bread orders for pulperías or wholesale customers?",
+      "a": "The sale can be recorded in the customer’s name. A wholesale order with later delivery is defined with the bakery at installation."
+    },
+    {
+      "q": "Can I handle different prices for wholesale customers?",
+      "a": "Easy Restaurant charges the menu price, with a discount or coupon if it applies. A fixed wholesale price by customer belongs to Mi Inventario, not to this bakery system."
+    },
+    {
+      "q": "Can I see how much pastry sold compared with traditional bread?",
+      "a": "Yes, if each group is in its category. The category report shows it."
+    },
+    {
+      "q": "Can I record product returns?",
+      "a": "A return is corrected on the sale or in the inventory of the full program. The exact procedure is confirmed at installation."
+    },
+    {
+      "q": "Does the system work for a bakery that also has a small shop?",
+      "a": "Yes, if what the shop sells is charged as a menu product. If you also need stock, lots, and wholesale for groceries, that is Mi Inventario."
+    },
+    {
+      "q": "Can I use it even if my business has only one register?",
+      "a": "Yes. A bakery with a single register can use it."
+    },
+    {
+      "q": "Can I handle bread prices by the piece, bag, and dozen in córdobas?",
+      "a": "Yes. Each size is loaded with its price in córdobas."
+    },
+    {
+      "q": "Can I record large orders for pulperías, diners, or events?",
+      "a": "Yes. The order is recorded and charged. Delivery follow-up is noted with the bakery."
     }
   ],
   "related": [

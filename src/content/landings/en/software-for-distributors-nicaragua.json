@@ -2,23 +2,23 @@
   "slug": "software-for-distributors-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for distributors in Nicaragua | Resoria",
-    "description": "Distributor software for Nicaragua. Cases already in Managua and Masatepe. Route, warehouse, and invoice."
+    "title": "Inventory Software for Distributors in Nicaragua | Resoria",
+    "description": "Inventory software for distributors in Nicaragua. Mi Inventario is already used in Managua by Krizar and in Masatepe by Cristal, from warehouse to dispatch."
   },
   "title": "Software for distributors in Nicaragua",
-  "lede": "Distributors in Nicaragua move cases onto the route. Mi Inventario already runs in Managua and Masatepe; this page covers the country and points you to those local examples.",
+  "lede": "Manage inventory and delivery dispatches with software for distributors in Nicaragua. Mi Inventario is already used in Managua by Distribuidora Krizar and in Masatepe by Distribuidora Cristal. Explore local examples of merchandise tracking from warehouse to dispatch.",
   "pains": [
     {
-      "title": "Does the route leave and the load stay on a sheet?",
-      "text": "When it returns, warehouse and truck do not match."
+      "title": "Do your salespeople or drivers have to remember the price of each product when they go out to visit customers?",
+      "text": ""
     },
     {
-      "title": "Do you want a real case in the country?",
-      "text": "Krizar in Managua and Cristal in Masatepe each have a page."
+      "title": "When a customer returns goods, is it recorded so the truck accounts and the warehouse match?",
+      "text": ""
     },
     {
-      "title": "Do billing and the warehouse disagree?",
-      "text": "With one stock count, the issue is deducted when you charge."
+      "title": "When you come back from the route, is it hard to separate what you collected from new sales from payments on earlier debts?",
+      "text": ""
     }
   ],
   "proofTitle": "Distributors in Nicaragua",
@@ -38,16 +38,44 @@
   ],
   "faqs": [
     {
-      "q": "Which cities already have distributors?",
-      "a": "There are examples in Managua and Masatepe."
+      "q": "Can I record customer payments during a route?",
+      "a": "A charged sale is recorded. Charging from the truck, without being at the warehouse, is confirmed according to the equipment and the plan."
     },
     {
-      "q": "Do you install in other cities?",
-      "a": "Yes. We coordinate on WhatsApp wherever the warehouse is."
+      "q": "How do I tell a new sale apart from a payment on a debt?",
+      "a": "The new sale and the credit stay recorded. A payment on an earlier debt is confirmed at installation, so it is not mixed with a sale."
     },
     {
-      "q": "Can I invoice with a barcode?",
-      "a": "Yes. Scan, charge, and stock goes down."
+      "q": "Can I handle salespeople who visit different towns?",
+      "a": "Yes. Each sale is recorded. The route or town name can be noted with the customer."
+    },
+    {
+      "q": "Can I track products that come back on the truck?",
+      "a": "Yes. What comes back is added to stock again."
+    },
+    {
+      "q": "Can I check a customer’s debt before giving them more product?",
+      "a": "Credit sales stay with the customer’s name. The combined balance is confirmed at installation."
+    },
+    {
+      "q": "Can I set prices by volume?",
+      "a": "You can use the wholesale price. A different price for each quantity is confirmed at installation."
+    },
+    {
+      "q": "Can I compare what left on the route with what came back?",
+      "a": "If you record the exit, the sales, and what returns, you can reconcile the goods. That route close is built from those records."
+    },
+    {
+      "q": "Can I print invoices during the customer visit?",
+      "a": "Printing away from the warehouse requires reviewing portable equipment and a printer. Route invoicing is not promised without that review."
+    },
+    {
+      "q": "Can I record sales and collections when my salespeople visit pulperías in different departments?",
+      "a": "Yes. Each customer and each sale can stay recorded. How the salesperson charges away from the warehouse is defined at installation."
+    },
+    {
+      "q": "Can I handle price lists for pulperías, shops, and supermarkets?",
+      "a": "You can use a counter price and a wholesale price. More than two price lists are confirmed at installation."
     }
   ],
   "related": [

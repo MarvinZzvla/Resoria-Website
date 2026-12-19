@@ -2,23 +2,23 @@
   "slug": "software-for-makeup-store",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for a makeup store | Resoria",
-    "description": "Makeup-store software. Foundation, lipstick, and brushes leave stock when you charge."
+    "title": "POS System for Makeup Stores | Mi Inventario",
+    "description": "Manage sales and stock with a POS system for makeup stores. Mi Inventario deducts foundation, lipstick and brushes. Maquillarte Cardova in Boaco already uses it."
   },
   "title": "Software for a makeup store",
-  "lede": "A makeup store charges the product on the shelf, not a salon service. Mi Inventario deducts the foundation, lipstick, or brush at the sale. Maquillarte Cardova, in Boaco, already runs that way.",
+  "lede": "Manage sales and stock with a POS system for makeup stores. Mi Inventario deducts each item sold, from foundation and lipstick to brushes and accessories. Maquillarte Cardova in Boaco already uses the system to manage products at the point of sale.",
   "pains": [
     {
-      "title": "Did the shade sell and stay on the count?",
-      "text": "You offer a lipstick or foundation that already left the shelf."
+      "title": "Has it happened that a client asks for a foundation shade and it is already gone, even though it still appears in your inventory?",
+      "text": ""
     },
     {
-      "title": "Are two sizes charged as one price?",
-      "text": "The mini and the full size cannot live as a single product."
+      "title": "Do you keep separately the prices and stock of the small and large presentations of the same product?",
+      "text": ""
     },
     {
-      "title": "Do you want the store, not a salon?",
-      "text": "Maquillarte Cardova is the case. The video is that makeup store in Boaco."
+      "title": "When you change makeup prices, do they also update at the register to avoid charging the previous ones?",
+      "text": ""
     }
   ],
   "proofTitle": "A makeup store in Boaco",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "Does each product leave stock when it sells?",
-      "a": "Yes. That item’s quantity drops at the register."
+      "q": "Can I keep inventory by foundation or lipstick shade?",
+      "a": "Yes. Each shade is recorded as a separate product, with its quantity and price."
     },
     {
-      "q": "Is there a makeup store to see?",
-      "a": "Yes. Maquillarte Cardova, in Boaco, is the example."
+      "q": "How do I tell small and large sizes of a cosmetic apart?",
+      "a": "Each size goes as a different product, with its price and stock."
     },
     {
-      "q": "Does it fit if I also sell brushes and sponges?",
-      "a": "Yes. Tools and cosmetics share the inventory, each with its own price."
+      "q": "Can I control expiration dates of cosmetics?",
+      "a": "Yes. The product can carry a lot and an expiration date."
+    },
+    {
+      "q": "Can I record different makeup brands?",
+      "a": "Yes. Brand, shade, and size stay in the name or the category."
+    },
+    {
+      "q": "Can I see which shades sell the most?",
+      "a": "Yes. If each shade is recorded, the report shows which ones sell the most."
+    },
+    {
+      "q": "Can I sell brushes, accessories, and skin-care products?",
+      "a": "Yes. All of that can go in the same catalog, each with its price."
+    },
+    {
+      "q": "Can I use a barcode scanner?",
+      "a": "Yes, with a compatible scanner."
+    },
+    {
+      "q": "Can I update prices when the supplier changes them?",
+      "a": "Yes. You update cost and selling price on the record."
     }
   ],
   "related": [

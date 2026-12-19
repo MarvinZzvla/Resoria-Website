@@ -2,23 +2,23 @@
   "slug": "sistema-para-barberias-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Sistema para barberías en Nicaragua | Resoria",
-    "description": "Sistema para barberías en Nicaragua. Cobro del corte y del producto. Hay un caso en Masaya."
+    "title": "Sistema POS para barberías en Nicaragua | Resoria",
+    "description": "Sistema POS para barberías en Nicaragua: cortes y productos en el mismo cobro. Mi Inventario ya se usa en Barbershop Benthi, Masaya; la instalación se coordina por WhatsApp."
   },
   "title": "Sistema para barberías en Nicaragua",
-  "lede": "Para barberías en Nicaragua que cobran el corte y a veces el producto del estante. Mi Inventario ya está en Masaya con Barbershop Benthi; en el resto del país la instalación se coordina igual.",
+  "lede": "Optimiza la caja de tu barbería con un sistema POS para barberías en Nicaragua. Mi Inventario permite registrar los servicios de corte y las ventas de productos en el mismo punto de cobro. Ya se utiliza en Barbershop Benthi, en Masaya, y la instalación en otras ciudades se coordina por WhatsApp.",
   "pains": [
     {
-      "title": "¿El producto sale y el corte sí se anota?",
-      "text": "El shampoo o la cera tienen que bajar del stock el mismo día."
+      "title": "Cuando vendes un producto, ¿se actualiza la cantidad disponible o tienes que acordarte de descontarlo después?",
+      "text": ""
     },
     {
-      "title": "¿Tu barbería no está en Masaya?",
-      "text": "Igual se instala. Benthi es un ejemplo, no el único municipio posible."
+      "title": "¿Al terminar el día tienes que sumar a mano cuánto atendió y vendió cada barbero?",
+      "text": ""
     },
     {
-      "title": "¿El cierre no separa servicios y productos?",
-      "text": "Cada cobro queda en caja, aunque atienda otro barbero."
+      "title": "Si cambias el precio del corte, ¿todos los barberos empiezan a cobrar el nuevo precio o alguno sigue usando el anterior?",
+      "text": ""
     }
   ],
   "proofTitle": "Una barbería en Masaya",
@@ -32,16 +32,44 @@
   ],
   "faqs": [
     {
-      "q": "¿Hay una barbería en Nicaragua para verla?",
-      "a": "Sí. Barbershop Benthi, en Masaya."
+      "q": "¿Puedo registrar los pagos de cada barbero por separado?",
+      "a": "El cobro del servicio queda registrado. Separar lo que le toca a cada barbero se confirma al instalar."
     },
     {
-      "q": "¿Instalan en mi ciudad?",
-      "a": "Sí. Coordinamos por WhatsApp."
+      "q": "¿Puedo manejar servicios con precios promocionales?",
+      "a": "Sí. Cambias el precio del servicio o cobras el precio de la promoción."
     },
     {
-      "q": "¿Sirve si solo cobro cortes?",
-      "a": "Sí. Los productos se agregan cuando los vendas."
+      "q": "¿Cómo controlo los productos que vendo en el mostrador?",
+      "a": "Cobras el producto y la existencia baja en ese momento."
+    },
+    {
+      "q": "¿Puedo saber cuánto dinero corresponde a servicios y cuánto a productos?",
+      "a": "Sí. Servicios y productos van separados, y el reporte muestra las ventas."
+    },
+    {
+      "q": "¿Puedo registrar clientes frecuentes?",
+      "a": "Si la venta es a crédito, queda el nombre del cliente. Una ficha de clientes frecuentes se confirma al instalar."
+    },
+    {
+      "q": "¿Puedo controlar los gastos de insumos?",
+      "a": "Registras la compra del insumo y la existencia. El gasto en dinero se ve en el costo de esa compra."
+    },
+    {
+      "q": "¿Puedo revisar las ventas de un día específico?",
+      "a": "Sí. El reporte permite revisar las ventas del período."
+    },
+    {
+      "q": "¿Puedo comenzar con el equipo que ya tiene mi barbería?",
+      "a": "Se revisa la computadora y los periféricos antes de instalar."
+    },
+    {
+      "q": "¿Puedo configurar los precios de corte, barba y otros servicios en córdobas?",
+      "a": "Sí. Cada servicio se carga con el precio en córdobas que cobra la barbería."
+    },
+    {
+      "q": "¿Puedo controlar las ventas de productos para el cuidado personal además de los cortes?",
+      "a": "Sí. Ceras, geles y shampoos van en el inventario y bajan cuando se venden. Barbershop Benthi, en Masaya, es un ejemplo en Nicaragua."
     }
   ],
   "related": [

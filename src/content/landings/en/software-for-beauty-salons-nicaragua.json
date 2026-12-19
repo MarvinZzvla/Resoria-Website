@@ -2,39 +2,67 @@
   "slug": "software-for-beauty-salons-nicaragua",
   "productId": "mi-inventario",
   "seo": {
-    "title": "Software for beauty salons in Nicaragua | Resoria",
-    "description": "Beauty-salon software for Nicaragua. Charge the service and deduct the product. A makeup store is a different trade."
+    "title": "POS System for Beauty Salons in Nicaragua | Resoria",
+    "description": "POS system for beauty salons in Nicaragua. Charge services and personal-care products at the point of sale. Installation is arranged on WhatsApp for your city."
   },
   "title": "Software for beauty salons in Nicaragua",
-  "lede": "For salons in Nicaragua that charge the service and the product on the shelf. Installation is arranged on WhatsApp in the city you serve.",
+  "lede": "Manage salon payments with a POS system for beauty salons in Nicaragua. Record completed services and retail sales of beauty products at the point of sale. Installation is arranged through WhatsApp based on the city where your business operates.",
   "pains": [
     {
-      "title": "Does the product used in a service go unrecorded?",
-      "text": "It leaves the shelf and the weekly count cannot explain it."
+      "title": "How do you keep track of the products you use on your clients and the ones you sell directly?",
+      "text": ""
     },
     {
-      "title": "Is there no salon video near you?",
-      "text": "It can still be installed. The filmed case in Boaco is a makeup store, not a salon."
+      "title": "If each stylist writes down appointments and charges separately, does it not become complicated to put all the accounts together at the end of the day?",
+      "text": ""
     },
     {
-      "title": "Did the kit price change?",
-      "text": "The register has to charge today’s price."
+      "title": "Has it happened that you are serving a client and realize the dye you needed is already gone?",
+      "text": ""
     }
   ],
   "proofTitle": "Salons in Nicaragua",
   "videos": [],
   "faqs": [
     {
-      "q": "Is there a filmed salon in Nicaragua?",
-      "a": "No. In Boaco, Maquillarte Cardova is a makeup store."
+      "q": "Can I keep appointments and charges in the same place?",
+      "a": "The service charge does stay in the system. There is no appointment calendar. If the salon needs appointments, that is confirmed separately."
     },
     {
-      "q": "Do you install in my city?",
-      "a": "Yes. We coordinate on WhatsApp."
+      "q": "Can I record products used in the salon and not sold?",
+      "a": "Yes. You record the exit of the product used so it is not confused with a sale."
     },
     {
-      "q": "Can I track expiration on dye?",
-      "a": "Yes. Lot and date go on the product that needs them."
+      "q": "Can I handle several stylists?",
+      "a": "Yes. Services are charged the same way with several stylists. The breakdown by person is confirmed at installation."
+    },
+    {
+      "q": "Can I control payments clients make in advance?",
+      "a": "A deposit is confirmed at installation. The system charges the service; an advance is not a published flow."
+    },
+    {
+      "q": "Can I see how much we spent on dyes and treatments?",
+      "a": "Yes. You record the purchase and the product cost, and you see what is left."
+    },
+    {
+      "q": "Can I sell treatments in packages?",
+      "a": "Yes. The package is recorded with its price, and what it includes is written in the name or the note."
+    },
+    {
+      "q": "Can I review income by stylist?",
+      "a": "The service can carry a commission. The total by stylist is confirmed at installation."
+    },
+    {
+      "q": "Can I print a receipt for a treatment?",
+      "a": "Yes, with a compatible printer."
+    },
+    {
+      "q": "Can I set up salon services with prices in córdobas?",
+      "a": "Yes. You load the salon’s treatments and prices in córdobas."
+    },
+    {
+      "q": "Can I track professional dyes and treatments I buy from national suppliers?",
+      "a": "Yes. You record the purchase and the stock. The product can carry an expiration date if it needs one."
     }
   ],
   "related": [

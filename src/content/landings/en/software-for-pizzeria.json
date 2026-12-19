@@ -2,23 +2,23 @@
   "slug": "software-for-pizzeria",
   "productId": "easy-restaurant",
   "seo": {
-    "title": "Software for a pizzeria | Resoria",
-    "description": "Pizzeria software. Size, extras, and whether the pizza is for the table or to go, on one ticket."
+    "title": "POS System for Pizzerias | Easy Restaurant",
+    "description": "Organize sizes, toppings and dine-in or takeaway orders with a POS system for pizzerias. Easy Restaurant keeps each order tied to its service type through checkout."
   },
   "title": "Software for a pizzeria",
-  "lede": "A pizzeria mixes dine-in and takeaway. Easy Restaurant records the size, the toppings, and whether that order is eaten there or paid at the counter.",
+  "lede": "Manage orders, sizes, and toppings with a POS system for pizzerias. Easy Restaurant records extras and identifies whether each order is for a table or takeaway. Keep the order linked to its service type from entry through checkout.",
   "pains": [
     {
-      "title": "Do size or extras get lost?",
-      "text": "Half-and-half or one extra topping does not survive a wet paper ticket."
+      "title": "When someone orders a pizza with two flavors, is it hard to make clear which ingredients go on each half?",
+      "text": ""
     },
     {
-      "title": "Do takeaway and tables get crossed?",
-      "text": "The pizza waiting at the counter is not the one for table 4."
+      "title": "Has a takeaway pizza ever been mixed up with a table order?",
+      "text": ""
     },
     {
-      "title": "Does the kitchen miss which one is next?",
-      "text": "Without a screen, the last shout gets cooked first."
+      "title": "Has it happened that they add extra cheese or another ingredient, but forget to include it when charging?",
+      "text": ""
     }
   ],
   "proofTitle": "Easy Restaurant tour",
@@ -32,16 +32,36 @@
   ],
   "faqs": [
     {
-      "q": "Can I note size and extras?",
-      "a": "Yes. The ticket carries the detail the kitchen has to see."
+      "q": "Can I record pizzas in different sizes?",
+      "a": "Yes. Each size is loaded as a product with its price."
     },
     {
-      "q": "Can I separate takeaway from the table?",
-      "a": "Yes. Each order is marked with where it goes."
+      "q": "How do I handle a pizza with two flavors?",
+      "a": "The order note states what goes on each half, so the kitchen sees it. An automatic half-and-half option is confirmed at installation."
     },
     {
-      "q": "Does the kitchen see the queue?",
-      "a": "Yes. The screen shows the line, not a pile of slips."
+      "q": "Can I add extra ingredients to the order?",
+      "a": "Yes. The extra can be a product with its price or a note on the order."
+    },
+    {
+      "q": "Can I tell a takeaway pizza apart from one eaten in the restaurant?",
+      "a": "Yes. The order is marked for takeaway or stays on the table."
+    },
+    {
+      "q": "Can I control orders that are still waiting to be prepared?",
+      "a": "Yes. The kitchen sees the queue of orders and marks them when they are ready."
+    },
+    {
+      "q": "Can I sell drinks and sides together with the pizza?",
+      "a": "Yes. Drinks, sauces, and sides go on the same menu."
+    },
+    {
+      "q": "How do I review which flavors sell the most?",
+      "a": "If each flavor or pizza is a product, the report shows which ones sell the most."
+    },
+    {
+      "q": "Can I print orders for the prep area?",
+      "a": "The kitchen sees the order on screen. Printing in prep is confirmed with the pizzeria’s printers."
     }
   ],
   "related": [
