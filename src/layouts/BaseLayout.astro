@@ -1,6 +1,7 @@
 ---
 import type { SiteContent } from '../types/content';
 import Seo from '../components/Seo.astro';
+import FaviconLinks from '../components/FaviconLinks.astro';
 import Header from '../components/Header.astro';
 import { SITE_ORIGIN } from '../../site.config.mjs';
 import { absoluteUrl, publicAsset, sitePath } from '../lib/assets';
@@ -106,7 +107,7 @@ const jsonLd = [organizationSchema, ...softwareSchemas, ...(breadcrumbSchema ? [
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href={publicAsset('/favicon.svg')} />
+    <FaviconLinks />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
