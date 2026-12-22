@@ -1,0 +1,94 @@
+{
+  "slug": "sistema-para-restaurantes-san-juan-del-sur",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "Sistema POS para restaurantes en San Juan del Sur | Easy Restaurant",
+    "description": "Sistema POS para restaurantes en San Juan del Sur. JKitchen, en Playa Majagual, usa Easy Restaurant para tomar pedidos en tablet y enviar las comandas a cocina."
+  },
+  "title": "Sistema para restaurantes en San Juan del Sur",
+  "lede": "Los restaurantes de San Juan del Sur pueden gestionar mesas, pedidos y cobros con un sistema POS para restaurantes. JKitchen, en Playa Majagual, utiliza Easy Restaurant para que los meseros tomen el pedido en tablet y la comanda llegue a cocina. Conoce este caso de uso local.",
+  "pains": [
+    {
+      "title": "En un restaurante frente al mar, ¿se te mezclan los pedidos de las mesas cuando hay más movimiento?",
+      "text": ""
+    },
+    {
+      "title": "¿Los meseros tienen que ir hasta caja para que cocina reciba la orden?",
+      "text": ""
+    },
+    {
+      "title": "¿Al cerrar te cuesta saber qué se vendió porque las cuentas quedaron en papel?",
+      "text": ""
+    }
+  ],
+  "proofTitle": "Un restaurante en San Juan del Sur",
+  "videos": [
+    {
+      "videoId": "XeshyohCPrA",
+      "title": "JKitchen",
+      "caption": "JKitchen, en Playa Majagual, San Juan del Sur.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Los meseros pueden tomar el pedido en tablet?",
+      "a": "Sí. El pedido se toma en tablet o en computadora y queda con la mesa. En JKitchen se instalaron tablets para que los meseros tomaran las órdenes más rápido."
+    },
+    {
+      "q": "¿La comanda puede llegar a cocina sin pasar primero por caja?",
+      "a": "Sí. Cocina ve el pedido al registrarlo. En JKitchen se instaló una impresora de comandas en cocina, para que la orden llegue ahí directo. En otro local se revisan las impresoras y la red al instalar."
+    },
+    {
+      "q": "¿Puedo manejar diferentes áreas, como salón y terraza?",
+      "a": "Sí. Las mesas se cargan según el local. Easy Restaurant está pensado para trabajar con varias zonas."
+    },
+    {
+      "q": "¿Qué hago si una mesa agrega más productos después de pedir la cuenta?",
+      "a": "Mientras la cuenta sigue abierta, se pueden agregar consumos antes de cobrar."
+    },
+    {
+      "q": "¿El sistema me ayuda a cerrar caja?",
+      "a": "Sí. El cierre muestra lo cobrado en el turno, separado en córdobas y dólares si hubo pagos en dólares."
+    },
+    {
+      "q": "¿Puedo consultar las ventas sin revisar cada factura?",
+      "a": "Sí. Los reportes resumen las ventas del período."
+    },
+    {
+      "q": "¿Qué pasa cuando cambia el menú?",
+      "a": "Actualizas platos y precios. El personal cobra con el menú vigente."
+    },
+    {
+      "q": "¿Puedo configurar el menú según los platos y bebidas que se ofrecen en San Juan del Sur?",
+      "a": "Sí. Se cargan los platos, bebidas y precios de tu restaurante. JKitchen, en Playa Majagual, ya trabaja así."
+    },
+    {
+      "q": "¿Puedo controlar pedidos de grupos que llegan a la playa o de visita?",
+      "a": "Sí. El consumo queda en la mesa o en las mesas juntadas, y la cuenta se revisa antes de cobrar."
+    },
+    {
+      "q": "¿Se puede capacitar al personal al instalar el sistema?",
+      "a": "Sí. En la instalación se explica cómo tomar el pedido, ver la cuenta y cobrar. En JKitchen el personal recibió esa capacitación."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sistema-para-restaurantes-nicaragua",
+      "label": "Sistema para restaurantes en Nicaragua"
+    },
+    {
+      "slug": "sistema-para-restaurante",
+      "label": "Sistema para restaurante"
+    }
+  ],
+  "alternateSlug": "software-for-restaurants-san-juan-del-sur",
+  "whatsappText": "Hola, quiero un sistema para mi restaurante en San Juan del Sur",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Pruébalo tú mismo",
+    "text": "Abre una mesa y cobra la cuenta en el navegador. Ves Mesas, Órdenes y Administración. No se instala nada.",
+    "hint": "Haz click para ver completo",
+    "note": "Esta es una versión liviana para probar en línea. Para ver todas las funciones, ábrelo en el programa descargado."
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "software-for-restaurants-san-juan-del-sur",
+  "productId": "easy-restaurant",
+  "seo": {
+    "title": "POS System for Restaurants in San Juan del Sur | Easy Restaurant",
+    "description": "POS system for restaurants in San Juan del Sur. JKitchen, at Playa Majagual, uses Easy Restaurant so waiters take orders on tablets and tickets reach the kitchen."
+  },
+  "title": "Software for restaurants in San Juan del Sur",
+  "lede": "Restaurants in San Juan del Sur can manage tables, orders, and payments with a restaurant POS system. JKitchen, at Playa Majagual, uses Easy Restaurant so waiters take the order on a tablet and the ticket reaches the kitchen. Explore this local business example.",
+  "pains": [
+    {
+      "title": "At a restaurant facing the sea, do table orders get mixed up when the place is busier?",
+      "text": ""
+    },
+    {
+      "title": "Do waiters have to walk to the register so the kitchen can receive the order?",
+      "text": ""
+    },
+    {
+      "title": "When you close, is it hard to know what sold because the checks stayed on paper?",
+      "text": ""
+    }
+  ],
+  "proofTitle": "A restaurant in San Juan del Sur",
+  "videos": [
+    {
+      "videoId": "XeshyohCPrA",
+      "title": "JKitchen",
+      "caption": "JKitchen, at Playa Majagual, San Juan del Sur.",
+      "aspect": "short"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can waiters take the order on a tablet?",
+      "a": "Yes. The order is taken on a tablet or a computer and stays with the table. At JKitchen, tablets were installed so waiters could take orders faster."
+    },
+    {
+      "q": "Can the ticket reach the kitchen without going through the register first?",
+      "a": "Yes. The kitchen sees the order when it is recorded. At JKitchen a kitchen ticket printer was installed so the order arrives there directly. At another restaurant, printers and the network are reviewed at installation."
+    },
+    {
+      "q": "Can I handle different areas, such as the dining room and the terrace?",
+      "a": "Yes. Tables are loaded to match the restaurant. Easy Restaurant is meant to work with several zones."
+    },
+    {
+      "q": "What do I do if a table adds more items after asking for the check?",
+      "a": "While the check is still open, more items can be added before charging."
+    },
+    {
+      "q": "Does the system help me close the register?",
+      "a": "Yes. The close shows what was charged in the shift, separated into córdobas and dollars if there were dollar payments."
+    },
+    {
+      "q": "Can I review sales without checking every invoice?",
+      "a": "Yes. Reports summarize the sales for the period."
+    },
+    {
+      "q": "What happens when the menu changes?",
+      "a": "You update dishes and prices. Staff charge with the current menu."
+    },
+    {
+      "q": "Can I set up the menu with the dishes and drinks offered in San Juan del Sur?",
+      "a": "Yes. The dishes, drinks, and prices of your restaurant are loaded. JKitchen, at Playa Majagual, already works this way."
+    },
+    {
+      "q": "Can I control orders from groups that arrive at the beach or on a visit?",
+      "a": "Yes. Consumption stays on the table, or on joined tables, and the check is reviewed before charging."
+    },
+    {
+      "q": "Can staff be trained when the system is installed?",
+      "a": "Yes. At installation, staff learn how to take the order, see the check, and charge. At JKitchen the staff received that training."
+    }
+  ],
+  "related": [
+    {
+      "slug": "software-for-restaurants-nicaragua",
+      "label": "Software for restaurants in Nicaragua"
+    },
+    {
+      "slug": "software-for-restaurant",
+      "label": "Software for a restaurant"
+    }
+  ],
+  "alternateSlug": "sistema-para-restaurantes-san-juan-del-sur",
+  "whatsappText": "Hi, I want a system for my restaurant in San Juan del Sur",
+  "demo": {
+    "href": "demos/easy-restaurant/index.html",
+    "label": "Try it yourself",
+    "text": "Open a table and charge the check in the browser. You get Tables, Orders, and Administration. Nothing to install.",
+    "hint": "Click to see the full demo",
+    "note": "This is a light version for an online try. The downloaded program includes every feature."
+  }
+}

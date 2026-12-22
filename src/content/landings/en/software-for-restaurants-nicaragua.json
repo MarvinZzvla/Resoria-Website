@@ -3,10 +3,10 @@
   "productId": "easy-restaurant",
   "seo": {
     "title": "POS System for Restaurants in Nicaragua | Easy Restaurant",
-    "description": "POS system for restaurants in Nicaragua: tables, kitchen and checkout. Easy Restaurant already runs in Masatepe, La Concepción and Juigalpa. See coverage and installation."
+    "description": "POS system for restaurants in Nicaragua: tables, kitchen and checkout. Easy Restaurant already runs in Masatepe, La Concepción, Juigalpa and San Juan del Sur. See coverage and installation."
   },
   "title": "Software for restaurants in Nicaragua",
-  "lede": "Find a restaurant POS system in Nicaragua that connects tables, kitchen orders, and checkout. Easy Restaurant is already used by businesses in Masatepe, La Concepción, and Juigalpa. Explore these local examples and manage dining-room orders and checks in one system.",
+  "lede": "Find a restaurant POS system in Nicaragua that connects tables, kitchen orders, and checkout. Easy Restaurant is already used by businesses in Masatepe, La Concepción, Juigalpa, and San Juan del Sur. Explore these local examples and manage dining-room orders and checks in one system.",
   "pains": [
     {
       "title": "Does the waiter sometimes tell the order to the kitchen and a detail gets lost, like a plate without onion?",
@@ -52,6 +52,12 @@
       "title": "Paris Rica Tentación",
       "caption": "Paris Rica Tentación, in Juigalpa.",
       "aspect": "short"
+    },
+    {
+      "videoId": "XeshyohCPrA",
+      "title": "JKitchen",
+      "caption": "JKitchen, at Playa Majagual, San Juan del Sur.",
+      "aspect": "short"
     }
   ],
   "faqs": [
@@ -89,7 +95,7 @@
     },
     {
       "q": "In which cities of Nicaragua are restaurants already using the system?",
-      "a": "There are restaurants in Masatepe, La Concepción, and Juigalpa. Each of those cities has its own page."
+      "a": "There are restaurants in Masatepe, La Concepción, Juigalpa, and San Juan del Sur. Each of those cities has its own page."
     },
     {
       "q": "Do you install Easy Restaurant outside those cities?",
@@ -112,6 +118,10 @@
     {
       "slug": "software-for-restaurants-juigalpa",
       "label": "Software for restaurants in Juigalpa"
+    },
+    {
+      "slug": "software-for-restaurants-san-juan-del-sur",
+      "label": "Software for restaurants in San Juan del Sur"
     }
   ],
   "alternateSlug": "sistema-para-restaurantes-nicaragua",

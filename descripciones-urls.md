@@ -224,6 +224,12 @@ Los restaurantes de Juigalpa pueden gestionar mesas, pedidos y cobros con un sis
 software-for-restaurants-juigalpa
 Restaurants in Juigalpa can manage tables, orders, and payments with a restaurant POS system. Paris Rica Tentación uses Easy Restaurant to record dining-room orders and charge customers for the items they actually ordered. Explore this local business example.
 
+sistema-para-restaurantes-san-juan-del-sur
+Los restaurantes de San Juan del Sur pueden gestionar mesas, pedidos y cobros con un sistema POS para restaurantes. JKitchen, en Playa Majagual, utiliza Easy Restaurant para que los meseros tomen el pedido en tablet y la comanda llegue a cocina. Conoce este caso de uso local.
+
+software-for-restaurants-san-juan-del-sur
+Restaurants in San Juan del Sur can manage tables, orders, and payments with a restaurant POS system. JKitchen, at Playa Majagual, uses Easy Restaurant so waiters take the order on a tablet and the ticket reaches the kitchen. Explore this local business example.
+
 sistema-para-restaurantes-la-concepcion
 ¿Buscas un sistema POS para restaurantes en La Concepción? OfeMarket ya trabaja con Easy Restaurant para registrar las órdenes y gestionar los cobros desde caja. Conoce cómo un negocio de la localidad utiliza el sistema para mantener los pedidos organizados durante el servicio.
 
@@ -237,10 +243,10 @@ software-for-restaurants-masatepe
 Manage tables and kitchen tickets at your restaurant in Masatepe with a restaurant POS system. Portico and Flor de Pochote use Easy Restaurant to send orders from the dining room to the kitchen and keep each order recorded during service, including busy days.
 
 sistema-para-restaurantes-nicaragua
-Encuentra un sistema POS para restaurantes en Nicaragua que conecte mesas, cocina y caja. Easy Restaurant ya se utiliza en negocios de Masatepe, La Concepción y Juigalpa. Conoce estos ejemplos locales y gestiona las comandas y cuentas del salón desde un mismo sistema.
+Encuentra un sistema POS para restaurantes en Nicaragua que conecte mesas, cocina y caja. Easy Restaurant ya se utiliza en negocios de Masatepe, La Concepción, Juigalpa y San Juan del Sur. Conoce estos ejemplos locales y gestiona las comandas y cuentas del salón desde un mismo sistema.
 
 software-for-restaurants-nicaragua
-Find a restaurant POS system in Nicaragua that connects tables, kitchen orders, and checkout. Easy Restaurant is already used by businesses in Masatepe, La Concepción, and Juigalpa. Explore these local examples and manage dining-room orders and checks in one system.
+Find a restaurant POS system in Nicaragua that connects tables, kitchen orders, and checkout. Easy Restaurant is already used by businesses in Masatepe, La Concepción, Juigalpa, and San Juan del Sur. Explore these local examples and manage dining-room orders and checks in one system.
 
 sistema-para-supermercado
 Controla cajas y existencias con un sistema POS para supermercados. Mi Inventario registra las ventas por código, descuenta los productos vendidos y facilita identificar qué mercancía necesita reposición. Una solución para comercios con variedad de productos y más movimiento que una tienda de un solo mostrador.

@@ -450,6 +450,12 @@ function locationFromSlug(slug: string, locale: Locale): { address: string; city
     locale === 'es' ? 'Costado norte del parque central' : 'North side of the central park';
   if (slug.includes('juigalpa')) return { address, city: 'Juigalpa, Chontales, Nicaragua' };
   if (slug.includes('la-concepcion')) return { address, city: 'La Concepción, Masaya, Nicaragua' };
+  if (slug.includes('san-juan-del-sur')) {
+    return {
+      address: locale === 'es' ? 'Playa Majagual' : 'Playa Majagual',
+      city: 'San Juan del Sur, Rivas, Nicaragua',
+    };
+  }
   if (slug.includes('managua')) return { address, city: 'Managua, Nicaragua' };
   if (slug.includes('masaya')) return { address, city: 'Masaya, Nicaragua' };
   if (slug.includes('boaco')) return { address, city: 'Boaco, Nicaragua' };

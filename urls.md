@@ -4,7 +4,7 @@ Listado de las URLs públicas del sitio y de qué trata cada una.
 
 Dominio: [https://resorias.com](https://resorias.com)
 
-- Páginas de contenido indexables: inicio ES/EN, 3 productos en cada idioma, 4 páginas legales y 46 landings en español + 46 en inglés.
+- Páginas de contenido indexables: inicio ES/EN, 3 productos en cada idioma, 4 páginas legales y 47 landings en español + 47 en inglés.
 - También hay demos en el navegador y archivos técnicos para buscadores.
 
 ## Entrada del sitio
@@ -171,14 +171,14 @@ Spanish version: https://resorias.com/es/sistema-para-panaderia/
 ### https://resorias.com/es/sistema-para-restaurantes-nicaragua/
 **Sistema para restaurantes en Nicaragua** · Easy Restaurant
 
-Encuentra un sistema POS para restaurantes en Nicaragua que conecte mesas, cocina y caja. Easy Restaurant ya se utiliza en negocios de Masatepe, La Concepción y Juigalpa. Conoce estos ejemplos locales y gestiona las comandas y cuentas del salón desde un mismo sistema.
+Encuentra un sistema POS para restaurantes en Nicaragua que conecte mesas, cocina y caja. Easy Restaurant ya se utiliza en negocios de Masatepe, La Concepción, Juigalpa y San Juan del Sur. Conoce estos ejemplos locales y gestiona las comandas y cuentas del salón desde un mismo sistema.
 
 Versión en inglés: https://resorias.com/en/software-for-restaurants-nicaragua/
 
 ### https://resorias.com/en/software-for-restaurants-nicaragua/
 **Software for restaurants in Nicaragua** · Easy Restaurant
 
-Find a restaurant POS system in Nicaragua that connects tables, kitchen orders, and checkout. Easy Restaurant is already used by businesses in Masatepe, La Concepción, and Juigalpa. Explore these local examples and manage dining-room orders and checks in one system.
+Find a restaurant POS system in Nicaragua that connects tables, kitchen orders, and checkout. Easy Restaurant is already used by businesses in Masatepe, La Concepción, Juigalpa, and San Juan del Sur. Explore these local examples and manage dining-room orders and checks in one system.
 
 Spanish version: https://resorias.com/es/sistema-para-restaurantes-nicaragua/
 
@@ -279,6 +279,20 @@ Versión en inglés: https://resorias.com/en/software-for-restaurants-juigalpa/
 Restaurants in Juigalpa can manage tables, orders, and payments with a restaurant POS system. Paris Rica Tentación uses Easy Restaurant to record dining-room orders and charge customers for the items they actually ordered. Explore this local business example.
 
 Spanish version: https://resorias.com/es/sistema-para-restaurantes-juigalpa/
+
+### https://resorias.com/es/sistema-para-restaurantes-san-juan-del-sur/
+**Sistema para restaurantes en San Juan del Sur** · Easy Restaurant
+
+Los restaurantes de San Juan del Sur pueden gestionar mesas, pedidos y cobros con un sistema POS para restaurantes. JKitchen, en Playa Majagual, utiliza Easy Restaurant para que los meseros tomen el pedido en tablet y la comanda llegue a cocina. Conoce este caso de uso local.
+
+Versión en inglés: https://resorias.com/en/software-for-restaurants-san-juan-del-sur/
+
+### https://resorias.com/en/software-for-restaurants-san-juan-del-sur/
+**Software for restaurants in San Juan del Sur** · Easy Restaurant
+
+Restaurants in San Juan del Sur can manage tables, orders, and payments with a restaurant POS system. JKitchen, at Playa Majagual, uses Easy Restaurant so waiters take the order on a tablet and the ticket reaches the kitchen. Explore this local business example.
+
+Spanish version: https://resorias.com/es/sistema-para-restaurantes-san-juan-del-sur/
 
 ## Landings de Mi Inventario
 

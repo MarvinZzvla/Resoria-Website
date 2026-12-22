@@ -55,6 +55,7 @@ const menuOrder: Record<
         'sistema-para-restaurantes-masatepe',
         'sistema-para-restaurantes-la-concepcion',
         'sistema-para-restaurantes-juigalpa',
+        'sistema-para-restaurantes-san-juan-del-sur',
       ],
     },
     'mi-inventario': {
@@ -115,6 +116,7 @@ const menuOrder: Record<
         'software-for-restaurants-masatepe',
         'software-for-restaurants-la-concepcion',
         'software-for-restaurants-juigalpa',
+        'software-for-restaurants-san-juan-del-sur',
       ],
     },
     'mi-inventario': {

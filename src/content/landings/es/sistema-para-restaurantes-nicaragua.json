@@ -3,10 +3,10 @@
   "productId": "easy-restaurant",
   "seo": {
     "title": "Sistema POS para restaurantes en Nicaragua | Easy Restaurant",
-    "description": "Sistema POS para restaurantes en Nicaragua: mesas, cocina y caja. Easy Restaurant ya opera en Masatepe, La Concepción y Juigalpa. Consulta cobertura e instalación."
+    "description": "Sistema POS para restaurantes en Nicaragua: mesas, cocina y caja. Easy Restaurant ya opera en Masatepe, La Concepción, Juigalpa y San Juan del Sur. Consulta cobertura e instalación."
   },
   "title": "Sistema para restaurantes en Nicaragua",
-  "lede": "Encuentra un sistema POS para restaurantes en Nicaragua que conecte mesas, cocina y caja. Easy Restaurant ya se utiliza en negocios de Masatepe, La Concepción y Juigalpa. Conoce estos ejemplos locales y gestiona las comandas y cuentas del salón desde un mismo sistema.",
+  "lede": "Encuentra un sistema POS para restaurantes en Nicaragua que conecte mesas, cocina y caja. Easy Restaurant ya se utiliza en negocios de Masatepe, La Concepción, Juigalpa y San Juan del Sur. Conoce estos ejemplos locales y gestiona las comandas y cuentas del salón desde un mismo sistema.",
   "pains": [
     {
       "title": "¿A veces el mesero le dice la orden a cocina y se pierde algún detalle, como pedir un plato sin cebolla?",
@@ -52,6 +52,12 @@
       "title": "Paris Rica Tentación",
       "caption": "Paris Rica Tentación, en Juigalpa.",
       "aspect": "short"
+    },
+    {
+      "videoId": "XeshyohCPrA",
+      "title": "JKitchen",
+      "caption": "JKitchen, en Playa Majagual, San Juan del Sur.",
+      "aspect": "short"
     }
   ],
   "faqs": [
@@ -89,7 +95,7 @@
     },
     {
       "q": "¿En qué ciudades de Nicaragua ya hay restaurantes con el sistema?",
-      "a": "Hay locales en Masatepe, La Concepción y Juigalpa. Cada una de esas ciudades tiene su página."
+      "a": "Hay locales en Masatepe, La Concepción, Juigalpa y San Juan del Sur. Cada una de esas ciudades tiene su página."
     },
     {
       "q": "¿Instalan Easy Restaurant fuera de esas ciudades?",
@@ -112,6 +118,10 @@
     {
       "slug": "sistema-para-restaurantes-juigalpa",
       "label": "Sistema para restaurantes en Juigalpa"
+    },
+    {
+      "slug": "sistema-para-restaurantes-san-juan-del-sur",
+      "label": "Sistema para restaurantes en San Juan del Sur"
     }
   ],
   "alternateSlug": "software-for-restaurants-nicaragua",
